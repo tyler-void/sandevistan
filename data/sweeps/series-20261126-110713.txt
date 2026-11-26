@@ -1,0 +1,8 @@
+11:07:14 start T1 settings: 
+11:23:42 T1 -> RESULT done sweep-20261126-110714
+11:23:42 start L settings: DLSS_BackendPreset=Legacy
+11:40:12 L -> RESULT done sweep-20261126-112342
+11:40:12 start T2 settings: DLSS_BackendPreset=Transformer2
+11:56:42 T2 -> RESULT done sweep-20261126-114012
+11:56:42 start T1b settings: 
+12:13:11 T1b -> RESULT done sweep-20261126-115642

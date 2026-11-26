@@ -1,0 +1,5 @@
+block|pass|idx|kind|name|state|actual|frames|mean_ms|p50_ms|p95_ms|p99_ms|max_ms|rain|gametime
+# t0=5493936.5 variants=4 passes=3 measure=10 settle=3
+1|1|1|toggle|toggle:Bloom=true|baseline|true|543|18.446|18.451|19.037|19.448|19.858|0.000|5494042
+2|1|1|toggle|toggle:Bloom=true|variant|true|532|18.820|18.764|19.746|20.047|20.319|0.000|5494042
+3|1|2|setting|setting:DLSS=Balanced|baseline|Quality|524|19.103|19.028|20.022|20.354|20.587|0.000|5494066

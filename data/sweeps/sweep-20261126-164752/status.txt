@@ -1,0 +1,75 @@
+0.0 armed run=sweep-20261126-164752
+0.0 note sweep plan: 2 variants, 2 passes, measure 10 s
+0.1 note saves offered: AutoSave-9,AutoSave-8,AutoSave-7,AutoSave-6,AutoSave-5,AutoSave-4,AutoSave-2,AutoSave-1,AutoSave-0,AutoSave-3,AutoSave-19,AutoSave-18,AutoSave-17,AutoSave-16,AutoSave-15,AutoSave-14,AutoSave-13,AutoSave-12,AutoSave-11,AutoSave-10,ManualSave-5,ManualSave-3,ManualSave-1,ManualSave-2,ManualSave-0
+0.1 note runtime list DLSS|index=5|values=Auto,DLAA,Quality,Balanced,Performance,Ultra Performance,Dynamic
+0.1 note runtime list DLSS_BackendPreset|index=0|values=Transformer,Transformer2,Legacy
+0.1 note runtime list Resolution|index=20|values=1024x768,1152x864,1280x720,1280x768,1280x800,1280x960,1280x1024,1360x768,1366x768,1400x1050,1440x900,1440x1080,1600x900,1600x1024,1600x1200,1680x1050,1920x1080,1920x1200,1920x1440,2560x1440,3440x1440,3840x2160
+0.1 note runtime list WindowMode|index=1|values=Windowed,BorderlessWindowed,Fullscreen
+0.1 loading_save ManualSave-3 (index 21)
+2.1 note load call issued: LoadModdedSave(21)
+6.9 in_world settling 40 s
+46.9 note time lock: GetGameTimeStamp=5493984
+46.9 note loading-screen detector self-check: nothing detected in gameplay (ok)
+46.9 sweep_begin 2 variants, 3 location(s)
+46.9 location 1 jp_jigjig_street (hopping)
+46.9 note hop to jp_jigjig_street: 1727 m at 40 m/s (~43 s)
+90.1 location 1 jp_jigjig_street (settling 45 s)
+135.1 note at jp_jigjig_street: player -641.4 858.1 18.9
+135.1 shot p0_001_world_jp_jigjig_street
+140.6 measuring L1_p1_001_baseline_Bloom
+150.7 shot L1_p1_001_baseline_Bloom
+153.2 note applied toggle:Bloom=true -> engine now true
+156.2 measuring L1_p1_001_variant_Bloom
+166.2 shot L1_p1_001_variant_Bloom
+193.7 measuring L1_p1_002_baseline_CrowdDensity
+203.7 shot L1_p1_002_baseline_CrowdDensity
+206.2 note settings apply path: hud controller -> RequestSaveUserSettings
+206.2 note applied setting:CrowdDensity=High -> engine now High
+231.2 measuring L1_p1_002_variant_CrowdDensity
+241.2 shot L1_p1_002_variant_CrowdDensity
+268.8 measuring L1_p2_002_variant_CrowdDensity
+304.4 measuring L1_p2_002_baseline_CrowdDensity
+318.0 measuring L1_p2_001_variant_Bloom
+331.6 measuring L1_p2_001_baseline_Bloom
+345.3 measuring L1_p2_000_baseline_final
+355.9 location 2 cc_arasaka_tower_ft (hopping)
+355.9 note hop to cc_arasaka_tower_ft: 1149 m at 40 m/s (~29 s)
+384.6 location 2 cc_arasaka_tower_ft (settling 45 s)
+429.6 note at cc_arasaka_tower_ft: player -1444.6 36.3 16.1
+429.6 shot p0_002_world_cc_arasaka_tower_ft
+435.1 measuring L2_p1_001_baseline_Bloom
+445.2 shot L2_p1_001_baseline_Bloom
+447.7 note applied toggle:Bloom=true -> engine now true
+450.7 measuring L2_p1_001_variant_Bloom
+460.7 shot L2_p1_001_variant_Bloom
+488.2 measuring L2_p1_002_baseline_CrowdDensity
+498.2 shot L2_p1_002_baseline_CrowdDensity
+500.7 note applied setting:CrowdDensity=High -> engine now High
+525.7 measuring L2_p1_002_variant_CrowdDensity
+535.7 shot L2_p1_002_variant_CrowdDensity
+563.2 measuring L2_p2_002_variant_CrowdDensity
+598.9 measuring L2_p2_002_baseline_CrowdDensity
+612.5 measuring L2_p2_001_variant_Bloom
+626.1 measuring L2_p2_001_baseline_Bloom
+639.7 measuring L2_p2_000_baseline_final
+650.3 location 3 kb_kabuki_market_ft (hopping)
+650.3 note hop to kb_kabuki_market_ft: 1995 m at 40 m/s (~50 s)
+700.2 location 3 kb_kabuki_market_ft (settling 45 s)
+745.2 note at kb_kabuki_market_ft: player -1159.1 2010.5 12.1
+745.2 shot p0_003_world_kb_kabuki_market_ft
+750.7 measuring L3_p1_001_baseline_Bloom
+760.7 shot L3_p1_001_baseline_Bloom
+763.2 note applied toggle:Bloom=true -> engine now true
+766.3 measuring L3_p1_001_variant_Bloom
+776.3 shot L3_p1_001_variant_Bloom
+803.8 measuring L3_p1_002_baseline_CrowdDensity
+813.8 shot L3_p1_002_baseline_CrowdDensity
+816.3 note applied setting:CrowdDensity=High -> engine now High
+841.3 measuring L3_p1_002_variant_CrowdDensity
+851.3 shot L3_p1_002_variant_CrowdDensity
+878.8 measuring L3_p2_002_variant_CrowdDensity
+914.5 measuring L3_p2_002_baseline_CrowdDensity
+928.1 measuring L3_p2_001_variant_Bloom
+941.7 measuring L3_p2_001_baseline_Bloom
+955.3 measuring L3_p2_000_baseline_final
+966.0 sweep_done 30 blocks

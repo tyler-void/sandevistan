@@ -1,0 +1,31 @@
+2026-11-26T14:07:30.850|0.0 armed run=sweep-20261126-140711
+2026-11-26T14:07:30.883|0.0 note sweep plan: 0 variants, 3 passes, measure 8 s
+2026-11-26T14:07:30.887|0.1 note saves offered: AutoSave-3,AutoSave-19,AutoSave-18,AutoSave-17,AutoSave-16,AutoSave-15,AutoSave-14,AutoSave-13,AutoSave-12,AutoSave-11,AutoSave-10,AutoSave-9,AutoSave-8,AutoSave-7,AutoSave-6,AutoSave-5,AutoSave-4,AutoSave-2,AutoSave-1,AutoSave-0,ManualSave-5,ManualSave-3,ManualSave-1,ManualSave-2,ManualSave-0
+2026-11-26T14:07:31.331|0.1 note runtime list DLSS|index=2|values=Auto,DLAA,Quality,Balanced,Performance,Ultra Performance,Dynamic
+2026-11-26T14:07:31.345|0.1 note runtime list DLSS_BackendPreset|index=0|values=Transformer,Transformer2,Legacy
+2026-11-26T14:07:31.349|0.1 loading_save ManualSave-3 (index 21)
+2026-11-26T14:07:33.095|2.1 note load call issued: LoadModdedSave(21)
+2026-11-26T14:07:37.761|6.6 in_world settling 40 s
+2026-11-26T14:08:17.560|46.6 note time lock: GetGameTimeStamp=5493994
+2026-11-26T14:08:17.562|46.6 note time dilation 0.01: set
+2026-11-26T14:08:17.564|46.6 sweep_begin savestall: 6 saves + control, 20 s cycles (request at 3 s), 0 plan variants x 2 reps
+2026-11-26T14:08:17.994|47.1 measuring save_00_none_-
+2026-11-26T14:08:38.404|67.7 note fix A false -> true
+2026-11-26T14:08:39.253|68.2 measuring save_01_forced_fixA_false
+2026-11-26T14:08:42.220|71.2 note save_01_forced_fixA_false: request returned true
+2026-11-26T14:08:59.617|88.7 note fix A false -> true
+2026-11-26T14:09:00.037|89.2 measuring save_02_forced_fixA_false
+2026-11-26T14:09:03.040|92.2 note save_02_forced_fixA_false: request returned true
+2026-11-26T14:09:20.491|109.7 note fix A true -> true
+2026-11-26T14:09:21.345|110.2 measuring save_03_forced_fixA_true
+2026-11-26T14:09:24.317|113.2 note save_03_forced_fixA_true: request returned true
+2026-11-26T14:09:41.695|130.7 note fix A true -> true
+2026-11-26T14:09:42.118|131.2 measuring save_04_forced_fixA_true
+2026-11-26T14:09:45.078|134.2 note save_04_forced_fixA_true: request returned true
+2026-11-26T14:10:02.476|151.7 note fix A false -> true
+2026-11-26T14:10:03.319|152.2 measuring save_05_forced_fixA_false
+2026-11-26T14:10:06.287|155.2 note save_05_forced_fixA_false: request returned true
+2026-11-26T14:10:23.736|172.7 note fix A true -> true
+2026-11-26T14:10:24.156|173.2 measuring save_06_forced_fixA_true
+2026-11-26T14:10:27.114|176.3 note save_06_forced_fixA_true: request returned true
+2026-11-26T14:10:44.511|193.8 sweep_done savestall 6 saves

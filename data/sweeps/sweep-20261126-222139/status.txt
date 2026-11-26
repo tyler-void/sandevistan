@@ -1,0 +1,74 @@
+0.0 armed run=sweep-20261126-222139
+0.0 note sweep plan: 0 variants, 1 passes, measure 5 s
+0.1 note saves offered: AutoSave-10,AutoSave-9,AutoSave-8,AutoSave-7,AutoSave-6,AutoSave-5,AutoSave-4,AutoSave-2,AutoSave-1,AutoSave-0,AutoSave-3,AutoSave-19,AutoSave-18,AutoSave-17,AutoSave-16,AutoSave-15,AutoSave-14,AutoSave-13,AutoSave-12,AutoSave-11,ManualSave-5,ManualSave-3,ManualSave-1,ManualSave-2,ManualSave-0
+0.1 note runtime list DLSS|index=5|values=Auto,DLAA,Quality,Balanced,Performance,Ultra Performance,Dynamic
+0.1 note runtime list DLSS_BackendPreset|index=0|values=Transformer,Transformer2,Legacy
+0.1 note runtime list ResolutionScaling|index=1|values=Off,DLSS,FSR2,XeSS
+0.1 note runtime list Resolution|index=20|values=1024x768,1152x864,1280x720,1280x768,1280x800,1280x960,1280x1024,1360x768,1366x768,1400x1050,1440x900,1440x1080,1600x900,1600x1024,1600x1200,1680x1050,1920x1080,1920x1200,1920x1440,2560x1440,3440x1440,3840x2160
+0.1 note runtime list WindowMode|index=1|values=Windowed,BorderlessWindowed,Fullscreen
+0.1 loading_save ManualSave-3 (index 21)
+2.1 note load call issued: LoadModdedSave(21)
+7.2 in_world settling 30 s
+37.2 note time lock: GetGameTimeStamp=5493934
+37.2 note hold option:CheckpointSavePeriod=150 -> applied (was 60, engine now 150)
+37.2 note loading-screen detector self-check: nothing detected in gameplay (ok)
+37.2 sweep_begin 0 variants, 7 location(s)
+37.2 location 1 start_save (hopping)
+37.2 measuring L1_hop_start_save
+37.2 note hop to start_save: 0 m at 40 m/s (~0 s)
+37.2 location 1 start_save (settling 30 s)
+67.2 note at start_save: player -1522.3 -627.9 7.6
+67.2 shot p0_001_world_start_save
+72.8 measuring L1_p1_000_baseline_final
+77.8 shot L1_p1_000_baseline_final
+80.3 location 2 jp_jigjig_street (hopping)
+80.3 measuring L2_hop_jp_jigjig_street
+80.3 note hop to jp_jigjig_street: 1727 m at 40 m/s (~43 s)
+123.5 location 2 jp_jigjig_street (settling 30 s)
+137.2 note savereq +100 s: RequestCheckpoint -> true (unixMs 1795706657993)
+153.5 note at jp_jigjig_street: player -641.4 858.1 18.9
+153.5 shot p0_002_world_jp_jigjig_street
+159.0 measuring L2_p1_000_baseline_final
+164.0 shot L2_p1_000_baseline_final
+166.5 location 3 kb_kabuki_market_ft (hopping)
+166.5 measuring L3_hop_kb_kabuki_market_ft
+166.5 note hop to kb_kabuki_market_ft: 1263 m at 40 m/s (~32 s)
+198.1 location 3 kb_kabuki_market_ft (settling 30 s)
+228.1 note at kb_kabuki_market_ft: player -1159.1 2010.5 12.1
+228.1 shot p0_003_world_kb_kabuki_market_ft
+233.6 measuring L3_p1_000_baseline_final
+238.6 shot L3_p1_000_baseline_final
+241.1 location 4 dt_eden_plaza (hopping)
+241.1 measuring L4_hop_dt_eden_plaza
+241.1 note hop to dt_eden_plaza: 4555 m at 40 m/s (~114 s)
+327.2 note savereq +290 s: RequestForcedCheckpoint -> true (unixMs 1795706848024)
+355.0 location 4 dt_eden_plaza (settling 30 s)
+385.0 note at dt_eden_plaza: player -1693.0 -2513.3 39.7
+385.0 shot p0_004_world_dt_eden_plaza
+390.5 measuring L4_p1_000_baseline_final
+395.5 shot L4_p1_000_baseline_final
+398.0 location 5 bl_sunset_motel_ext (hopping)
+398.0 measuring L5_hop_bl_sunset_motel_ext
+398.0 note hop to bl_sunset_motel_ext: 3779 m at 40 m/s (~94 s)
+492.5 location 5 bl_sunset_motel_ext (settling 30 s)
+522.6 note at bl_sunset_motel_ext: player 1659.9 -769.4 49.9
+522.6 shot p0_005_world_bl_sunset_motel_ext
+528.1 measuring L5_p1_000_baseline_final
+533.1 shot L5_p1_000_baseline_final
+535.6 location 6 kb_kabuki_market_ft_2 (hopping)
+535.6 measuring L6_hop_kb_kabuki_market_ft_2
+535.6 note hop to kb_kabuki_market_ft_2: 3959 m at 40 m/s (~99 s)
+634.6 location 6 kb_kabuki_market_ft_2 (settling 30 s)
+664.6 note at kb_kabuki_market_ft_2: player -1159.1 2010.5 12.1
+664.6 shot p0_006_world_kb_kabuki_market_ft_2
+670.1 measuring L6_p1_000_baseline_final
+675.1 shot L6_p1_000_baseline_final
+677.6 location 7 jp_jigjig_street_2 (hopping)
+677.6 measuring L7_hop_jp_jigjig_street_2
+677.6 note hop to jp_jigjig_street_2: 1263 m at 40 m/s (~32 s)
+709.2 location 7 jp_jigjig_street_2 (settling 30 s)
+739.2 note at jp_jigjig_street_2: player -641.4 858.1 18.9
+739.2 shot p0_007_world_jp_jigjig_street_2
+744.7 measuring L7_p1_000_baseline_final
+749.7 shot L7_p1_000_baseline_final
+752.3 sweep_done 14 blocks

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="132" viewBox="0 0 880 132" role="img" aria-label="Headline numbers of the project" font-family='system-ui, -apple-system, "Segoe UI", sans-serif'>
+<rect width="880" height="132" rx="8" fill="#191919"/>
+<rect x="0.5" y="0.5" width="879" height="131" rx="8" fill="none" stroke="rgba(255,255,255,0.10)"/>
+<rect x="16.0" y="16" width="203.0" height="100" rx="6" fill="none" stroke="#303030"/>
+<text x="30.0" y="40" font-size="12" fill="#9c9c9c">Autosave freeze</text>
+<text x="30.0" y="74" font-size="26" font-weight="600" fill="#efefef">−26 %</text>
+<text x="30.0" y="98" font-size="10.5" fill="#9c9c9c">178 → 132 ms, travel stress test</text>
+<rect x="231.0" y="16" width="203.0" height="100" rx="6" fill="none" stroke="#303030"/>
+<text x="245.0" y="40" font-size="12" fill="#9c9c9c">Loader scratch buffer</text>
+<text x="245.0" y="74" font-size="26" font-weight="600" fill="#efefef">254 → 1.1 µs</text>
+<text x="245.0" y="98" font-size="10.5" fill="#9c9c9c">1 MiB zero-fill removed (fix C)</text>
+<rect x="446.0" y="16" width="203.0" height="100" rx="6" fill="none" stroke="#303030"/>
+<text x="460.0" y="40" font-size="12" fill="#9c9c9c">Render ideas measured</text>
+<text x="460.0" y="74" font-size="26" font-weight="600" fill="#efefef">8</text>
+<text x="460.0" y="98" font-size="10.5" fill="#9c9c9c">all noise: negative results kept</text>
+<rect x="661.0" y="16" width="203.0" height="100" rx="6" fill="none" stroke="#303030"/>
+<text x="675.0" y="40" font-size="12" fill="#9c9c9c">D3D12 methods hooked</text>
+<text x="675.0" y="74" font-size="26" font-weight="600" fill="#efefef">77</text>
+<text x="675.0" y="98" font-size="10.5" fill="#9c9c9c">634 compute shaders dumped</text>
+</svg>

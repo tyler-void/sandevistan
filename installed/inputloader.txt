@@ -1,0 +1,6 @@
+engine\config\platform\pc\input_loader.ini
+r6\cache\inputContexts.xml
+r6\cache\inputUserMappings.xml
+red4ext\plugins\input_loader\inputUserMappings.xml
+red4ext\plugins\input_loader\input_loader.dll
+red4ext\plugins\input_loader\license.md

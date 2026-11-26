@@ -1,0 +1,5 @@
+﻿"When","Label","Run","AvgFps","Low1","Low01","Stutters","GpuW","CoreMHz","MemMHz","VramMiB","Power","Settings","EngineOptions","PerfLabState","Kept","Shots","Batch","Manifest"
+"2026-11-25 21:53","visual-fix pass (shadows/fog High, grain off), stock power","benchmark_2026-11-25_21-51-49","49.6","40.2","37","0","79.7","1349","6788","5942","stock","","","","False","","",""
+"2026-11-25 23:53","validation: Space press + RED4ext, current settings","benchmark_2026-11-25_23-51-35","49.2","39.4","36.5","0","79.9","1374","6820","5954","stock","","","","False","","","data\runs\20261125-235039.json"
+"2026-11-26 00:02","baseline","benchmark_2026-11-26_00-00-13","48.7","40.5","36.1","0","79.6","1378","6804","5942","stock","","","","False","logs\shots\20261125-235811","hidden-20261125-2358","data\runs\20261125-235811.json"
+"2026-11-26 00:30","validation 6: Codeware dialog confirm","benchmark_2026-11-26_00-28-49","50.1","42.1","40.7","0","79.3","1364","6820","5946","stock","","","","False","","","data\runs\20261126-002817.json"

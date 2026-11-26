@@ -1,0 +1,2 @@
+red4ext\plugins\sdv_vram\sdv_vram.dll
+# own plugin (src/sdv_vram), built 2026-11-26 with MSVC 14.44 + RED4ext.SDK a34f0ad (header-only); log.enable / vram_*.csv are created at runtime in the same folder

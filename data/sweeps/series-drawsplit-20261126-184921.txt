@@ -1,0 +1,6 @@
+18:49:21 start shadows-off hold=toggle|Developer/FeatureToggles|CascadeShadows|false;toggle|Developer/FeatureToggles|LocalShadows|false;toggle|Developer/FeatureToggles|DistantShadows|false
+18:54:14 shadows-off -> RESULT failed: game exited/crashed during the sweep sweep-20261126-184921
+18:54:14 start decals-off hold=toggle|Developer/FeatureToggles|DynamicDecals|false
+18:59:07 decals-off -> RESULT failed: game exited/crashed during the sweep sweep-20261126-185414
+18:59:07 start hair-off hold=toggle|Developer/FeatureToggles|Hair|false
+19:03:59 hair-off -> RESULT failed: game exited/crashed during the sweep sweep-20261126-185907

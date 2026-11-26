@@ -1,0 +1,34 @@
+# Render-pass cost map: engine FeatureToggles only (live switching validated on hardware 2026-11-26).
+# Menu settings excluded: applying them live in-world crashed the D3D12 device (sweep-20261126-011905).
+# Two placebos (value == current) measure noise.
+toggle|Developer/FeatureToggles|Bloom|true
+toggle|Developer/FeatureToggles|VolumetricFog|false
+toggle|Developer/FeatureToggles|DistantVolFog|false
+toggle|Developer/FeatureToggles|DistantFog|false
+toggle|Developer/FeatureToggles|VolumetricClouds|false
+toggle|Developer/FeatureToggles|ScreenSpaceReflection|false
+toggle|Developer/FeatureToggles|ScreenSpacePlanarReflection|false
+toggle|Developer/FeatureToggles|SSAO|false
+toggle|Developer/FeatureToggles|ContactShadows|false
+toggle|Developer/FeatureToggles|CascadeShadows|false
+toggle|Developer/FeatureToggles|LocalShadows|false
+toggle|Developer/FeatureToggles|DistantShadows|false
+toggle|Developer/FeatureToggles|GlobalIllumination|false
+toggle|Developer/FeatureToggles|DistantGI|false
+toggle|Developer/FeatureToggles|DynamicDecals|false
+toggle|Developer/FeatureToggles|Hair|false
+toggle|Developer/FeatureToggles|CharacterSubsurfaceScattering|false
+toggle|Developer/FeatureToggles|CharacterRimEnhancement|false
+toggle|Developer/FeatureToggles|CharacterLightBlockers|false
+toggle|Developer/FeatureToggles|RuntimeTangentUpdate|false
+toggle|Developer/FeatureToggles|Bloom|false
+toggle|Developer/FeatureToggles|ImageBasedFlares|false
+toggle|Developer/FeatureToggles|EyeAdaptation|false
+toggle|Developer/FeatureToggles|DepthOfField|false
+toggle|Developer/FeatureToggles|MotionBlur|false
+toggle|Developer/FeatureToggles|Distortion|false
+toggle|Developer/FeatureToggles|ScreenSpaceHeatHaze|false
+toggle|Developer/FeatureToggles|ScreenSpaceRain|false
+toggle|Developer/FeatureToggles|RainMap|false
+toggle|Developer/FeatureToggles|ConstrastAdaptiveSharpening|false
+toggle|Developer/FeatureToggles|Hair|true

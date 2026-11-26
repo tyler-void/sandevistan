@@ -1,0 +1,5 @@
+# autosave stall A/B (directive 40/45): engine options in the persistency save path + crowd density
+# keys checked in data/gameoptions-2.5.txt (PersistencySystem/*) and UserSettings (/gameplay/performance/CrowdDensity: baseline Medium)
+toggle|PersistencySystem|CheckSkipPreReserialisation|true
+toggle|PersistencySystem|CheckSkipPostReserialisation|true
+setting|/gameplay/performance|CrowdDensity|High|settle=25

@@ -1,0 +1,6 @@
+# Decisive check of the menu-settings apply path (RequestSaveUserSettings, as settingsMain.CheckAcceptSettings does).
+# GPU-bound at 99%: DLSS Balanced MUST be faster than Quality if settings apply live.
+toggle|Developer/FeatureToggles|Bloom|true
+setting|/graphics/presets|DLSS|Balanced|settle=6
+setting|/graphics/advanced|ScreenSpaceReflectionsQuality|Off|settle=4
+setting|/graphics/advanced|CascadedShadowsResolution|Low|settle=4

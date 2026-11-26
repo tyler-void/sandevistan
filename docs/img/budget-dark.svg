@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="366" viewBox="0 0 880 366" role="img" aria-label="Where a 22 ms frame goes" font-family='system-ui, -apple-system, "Segoe UI", sans-serif'>
+<rect width="880" height="366" rx="8" fill="#191919"/>
+<rect x="0.5" y="0.5" width="879" height="365" rx="8" fill="none" stroke="rgba(255,255,255,0.10)"/>
+<text x="24" y="34" font-size="16" font-weight="600" fill="#efefef">Where a 22 ms frame goes</text>
+<text x="24" y="54" font-size="12.5" fill="#9c9c9c">Crowded street, DLSS Quality. Each value is a frame-time A/B (feature on vs off), in milliseconds.</text>
+<line x1="300.0" y1="76" x2="300.0" y2="322" stroke="#474747" stroke-width="1"/>
+<text x="300.0" y="340" font-size="11.5" fill="#9c9c9c" text-anchor="middle">0</text>
+<line x1="365.7" y1="76" x2="365.7" y2="322" stroke="#303030" stroke-width="1"/>
+<text x="365.7" y="340" font-size="11.5" fill="#9c9c9c" text-anchor="middle">2</text>
+<line x1="431.4" y1="76" x2="431.4" y2="322" stroke="#303030" stroke-width="1"/>
+<text x="431.4" y="340" font-size="11.5" fill="#9c9c9c" text-anchor="middle">4</text>
+<line x1="497.1" y1="76" x2="497.1" y2="322" stroke="#303030" stroke-width="1"/>
+<text x="497.1" y="340" font-size="11.5" fill="#9c9c9c" text-anchor="middle">6</text>
+<line x1="562.9" y1="76" x2="562.9" y2="322" stroke="#303030" stroke-width="1"/>
+<text x="562.9" y="340" font-size="11.5" fill="#9c9c9c" text-anchor="middle">8</text>
+<line x1="628.6" y1="76" x2="628.6" y2="322" stroke="#303030" stroke-width="1"/>
+<text x="628.6" y="340" font-size="11.5" fill="#9c9c9c" text-anchor="middle">10</text>
+<line x1="694.3" y1="76" x2="694.3" y2="322" stroke="#303030" stroke-width="1"/>
+<text x="694.3" y="340" font-size="11.5" fill="#9c9c9c" text-anchor="middle">12</text>
+<line x1="760.0" y1="76" x2="760.0" y2="322" stroke="#303030" stroke-width="1"/>
+<text x="760.0" y="340" font-size="11.5" fill="#9c9c9c" text-anchor="middle">14</text>
+<text x="760" y="358" font-size="11.5" fill="#9c9c9c" text-anchor="end">ms per frame</text>
+<text x="288" y="105.0" font-size="12.5" fill="#efefef" text-anchor="end">Geometry, lighting, post, UI (everything else)</text>
+<path d="M300.0,93.0 H700.1 Q704.1,93.0 704.1,97.0 V105.0 Q704.1,109.0 700.1,109.0 H300.0 Z" fill="#338ced"/>
+<text x="712.1" y="105.0" font-size="12.5" fill="#efefef">12.3</text>
+<text x="288" y="139.0" font-size="12.5" fill="#efefef" text-anchor="end">DLSS upscaling pass</text>
+<path d="M300.0,127.0 H434.0 Q438.0,127.0 438.0,131.0 V139.0 Q438.0,143.0 434.0,143.0 H300.0 Z" fill="#338ced"/>
+<text x="446.0" y="139.0" font-size="12.5" fill="#efefef">4.2</text>
+<text x="288" y="173.0" font-size="12.5" fill="#efefef" text-anchor="end">Volumetric fog</text>
+<path d="M300.0,161.0 H361.7 Q365.7,161.0 365.7,165.0 V173.0 Q365.7,177.0 361.7,177.0 H300.0 Z" fill="#338ced"/>
+<text x="373.7" y="173.0" font-size="12.5" fill="#efefef">2.0</text>
+<text x="288" y="207.0" font-size="12.5" fill="#efefef" text-anchor="end">Screen-space reflections</text>
+<path d="M300.0,195.0 H342.0 Q346.0,195.0 346.0,199.0 V207.0 Q346.0,211.0 342.0,211.0 H300.0 Z" fill="#338ced"/>
+<text x="354.0" y="207.0" font-size="12.5" fill="#efefef">1.4</text>
+<text x="288" y="241.0" font-size="12.5" fill="#efefef" text-anchor="end">Global illumination</text>
+<path d="M300.0,229.0 H322.3 Q326.3,229.0 326.3,233.0 V241.0 Q326.3,245.0 322.3,245.0 H300.0 Z" fill="#338ced"/>
+<text x="334.3" y="241.0" font-size="12.5" fill="#efefef">0.8</text>
+<text x="288" y="275.0" font-size="12.5" fill="#efefef" text-anchor="end">Shadows (all three systems)</text>
+<path d="M300.0,263.0 H319.0 Q323.0,263.0 323.0,267.0 V275.0 Q323.0,279.0 319.0,279.0 H300.0 Z" fill="#338ced"/>
+<text x="331.0" y="275.0" font-size="12.5" fill="#efefef">0.4-1.0</text>
+<text x="288" y="309.0" font-size="12.5" fill="#efefef" text-anchor="end">Ambient occlusion</text>
+<path d="M300.0,297.0 H315.7 Q319.7,297.0 319.7,301.0 V309.0 Q319.7,313.0 315.7,313.0 H300.0 Z" fill="#338ced"/>
+<text x="327.7" y="309.0" font-size="12.5" fill="#efefef">0.6</text>
+</svg>

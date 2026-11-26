@@ -1,0 +1,22 @@
+0.0 armed run=sweep-20261126-140446
+0.0 note sweep plan: 1 variants, 1 passes, measure 15 s
+0.1 note saves offered: AutoSave-3,AutoSave-19,AutoSave-18,AutoSave-17,AutoSave-16,AutoSave-15,AutoSave-14,AutoSave-13,AutoSave-12,AutoSave-11,AutoSave-10,AutoSave-9,AutoSave-8,AutoSave-7,AutoSave-6,AutoSave-5,AutoSave-4,AutoSave-2,AutoSave-1,AutoSave-0,ManualSave-5,ManualSave-3,ManualSave-1,ManualSave-2,ManualSave-0
+0.1 note runtime list DLSS|index=2|values=Auto,DLAA,Quality,Balanced,Performance,Ultra Performance,Dynamic
+0.1 note runtime list DLSS_BackendPreset|index=0|values=Transformer,Transformer2,Legacy
+0.1 loading_save AutoSave-3 (index 0)
+2.1 note load call issued: LoadModdedSave(0)
+6.0 in_world settling 30 s
+36.0 note time lock: GetGameTimeStamp=5494745.5
+36.0 note loading-screen detector self-check: nothing detected in gameplay (ok)
+36.0 sweep_begin 1 variants, 1 location(s)
+36.0 location 1 save (settling 3 s)
+39.0 note at save: player -1522.3 -627.9 7.6
+39.0 shot p0_001_world_save
+44.6 measuring p1_001_baseline_Bloom
+59.6 shot p1_001_baseline_Bloom
+62.1 note applied toggle:Bloom=true -> engine now true
+65.1 measuring p1_001_variant_Bloom
+80.1 shot p1_001_variant_Bloom
+85.6 measuring p1_000_baseline_final
+100.6 shot p1_000_baseline_final
+103.1 sweep_done 4 blocks

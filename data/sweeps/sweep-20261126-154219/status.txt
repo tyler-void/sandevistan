@@ -1,0 +1,153 @@
+0.0 armed run=sweep-20261126-154219
+0.0 note sweep plan: 0 variants, 3 passes, measure 8 s
+0.1 note saves offered: AutoSave-5,AutoSave-4,AutoSave-2,AutoSave-1,AutoSave-0,AutoSave-3,AutoSave-19,AutoSave-18,AutoSave-17,AutoSave-16,AutoSave-15,AutoSave-14,AutoSave-13,AutoSave-12,AutoSave-11,AutoSave-10,AutoSave-9,AutoSave-8,AutoSave-7,AutoSave-6,ManualSave-5,ManualSave-3,ManualSave-1,ManualSave-2,ManualSave-0
+0.1 note runtime list DLSS|index=5|values=Auto,DLAA,Quality,Balanced,Performance,Ultra Performance,Dynamic
+0.1 note runtime list DLSS_BackendPreset|index=0|values=Transformer,Transformer2,Legacy
+0.1 note runtime list Resolution|index=20|values=1024x768,1152x864,1280x720,1280x768,1280x800,1280x960,1280x1024,1360x768,1366x768,1400x1050,1440x900,1440x1080,1600x900,1600x1024,1600x1200,1680x1050,1920x1080,1920x1200,1920x1440,2560x1440,3440x1440,3840x2160
+0.1 note runtime list WindowMode|index=1|values=Windowed,BorderlessWindowed,Fullscreen
+0.1 loading_save ManualSave-3 (index 21)
+2.1 note load call issued: LoadModdedSave(21)
+5.7 in_world settling 40 s
+45.7 note time lock: GetGameTimeStamp=5494046
+45.7 note stress: hopping between 3 locations during the saves
+45.7 note hop to jp_jigjig_street: 1727 m at 40 m/s (~43 s)
+45.7 sweep_begin savestall: 60 saves + control, 10 s cycles (request at 3 s), 0 plan variants x 2 reps
+46.2 measuring save_00_none_-
+57.2 measuring save_01_forced_-
+60.2 note save_01_forced_-: request returned true
+68.3 measuring save_02_forced_-
+71.3 note save_02_forced_-: request returned true
+79.3 measuring save_03_forced_-
+82.3 note save_03_forced_-: request returned true
+89.9 note hop to cc_arasaka_tower_ft: 1149 m at 40 m/s (~29 s)
+90.3 measuring save_04_forced_-
+93.3 note save_04_forced_-: request returned true
+101.3 measuring save_05_forced_-
+104.3 note save_05_forced_-: request returned true
+112.3 measuring save_06_forced_-
+115.3 note save_06_forced_-: request returned true
+119.7 note hop to kb_kabuki_market_ft: 1995 m at 40 m/s (~50 s)
+123.4 measuring save_07_forced_-
+126.4 note save_07_forced_-: request returned true
+134.4 measuring save_08_forced_-
+137.4 note save_08_forced_-: request returned true
+145.4 measuring save_09_forced_-
+148.4 note save_09_forced_-: request returned true
+156.4 measuring save_10_forced_-
+159.4 note save_10_forced_-: request returned true
+167.4 measuring save_11_forced_-
+170.4 note save_11_forced_-: request returned true
+170.6 note hop to jp_jigjig_street: 1263 m at 40 m/s (~32 s)
+178.5 measuring save_12_forced_-
+181.5 note save_12_forced_-: request returned true
+189.5 measuring save_13_forced_-
+192.5 note save_13_forced_-: request returned true
+200.5 measuring save_14_forced_-
+203.2 note hop to cc_arasaka_tower_ft: 1149 m at 40 m/s (~29 s)
+203.5 note save_14_forced_-: request returned true
+211.5 measuring save_15_forced_-
+214.5 note save_15_forced_-: request returned true
+222.5 measuring save_16_forced_-
+225.5 note save_16_forced_-: request returned true
+233.0 note hop to kb_kabuki_market_ft: 1995 m at 40 m/s (~50 s)
+233.6 measuring save_17_forced_-
+236.6 note save_17_forced_-: request returned true
+244.6 measuring save_18_forced_-
+247.6 note save_18_forced_-: request returned true
+255.6 measuring save_19_forced_-
+258.6 note save_19_forced_-: request returned true
+266.6 measuring save_20_forced_-
+269.6 note save_20_forced_-: request returned true
+277.6 measuring save_21_forced_-
+280.6 note save_21_forced_-: request returned true
+284.0 note hop to jp_jigjig_street: 1263 m at 40 m/s (~32 s)
+288.6 measuring save_22_forced_-
+291.6 note save_22_forced_-: request returned true
+299.7 measuring save_23_forced_-
+302.7 note save_23_forced_-: request returned true
+310.7 measuring save_24_forced_-
+313.7 note save_24_forced_-: request returned true
+316.7 note hop to cc_arasaka_tower_ft: 1149 m at 40 m/s (~29 s)
+321.7 measuring save_25_forced_-
+324.7 note save_25_forced_-: request returned true
+332.7 measuring save_26_forced_-
+335.7 note save_26_forced_-: request returned true
+343.7 measuring save_27_forced_-
+346.5 note hop to kb_kabuki_market_ft: 1995 m at 40 m/s (~50 s)
+346.7 note save_27_forced_-: request returned true
+354.8 measuring save_28_forced_-
+357.8 note save_28_forced_-: request returned true
+365.8 measuring save_29_forced_-
+368.8 note save_29_forced_-: request returned true
+376.8 measuring save_30_forced_-
+379.8 note save_30_forced_-: request returned true
+387.8 measuring save_31_forced_-
+390.8 note save_31_forced_-: request returned true
+397.6 note hop to jp_jigjig_street: 1263 m at 40 m/s (~32 s)
+398.9 measuring save_32_forced_-
+401.9 note save_32_forced_-: request returned true
+409.9 measuring save_33_forced_-
+412.9 note save_33_forced_-: request returned true
+420.9 measuring save_34_forced_-
+423.9 note save_34_forced_-: request returned true
+430.2 note hop to cc_arasaka_tower_ft: 1149 m at 40 m/s (~29 s)
+431.9 measuring save_35_forced_-
+435.0 note save_35_forced_-: request returned true
+443.0 measuring save_36_forced_-
+446.0 note save_36_forced_-: request returned true
+454.0 measuring save_37_forced_-
+457.0 note save_37_forced_-: request returned true
+460.1 note hop to kb_kabuki_market_ft: 1995 m at 40 m/s (~50 s)
+465.0 measuring save_38_forced_-
+468.0 note save_38_forced_-: request returned true
+476.0 measuring save_39_forced_-
+479.0 note save_39_forced_-: request returned true
+487.0 measuring save_40_forced_-
+490.0 note save_40_forced_-: request returned true
+498.1 measuring save_41_forced_-
+501.1 note save_41_forced_-: request returned true
+509.1 measuring save_42_forced_-
+511.0 note hop to jp_jigjig_street: 1263 m at 40 m/s (~32 s)
+512.1 note save_42_forced_-: request returned true
+520.1 measuring save_43_forced_-
+523.1 note save_43_forced_-: request returned true
+531.1 measuring save_44_forced_-
+534.2 note save_44_forced_-: request returned true
+542.2 measuring save_45_forced_-
+543.7 note hop to cc_arasaka_tower_ft: 1149 m at 40 m/s (~29 s)
+545.2 note save_45_forced_-: request returned true
+553.2 measuring save_46_forced_-
+556.2 note save_46_forced_-: request returned true
+564.2 measuring save_47_forced_-
+567.2 note save_47_forced_-: request returned true
+573.6 note hop to kb_kabuki_market_ft: 1995 m at 40 m/s (~50 s)
+575.2 measuring save_48_forced_-
+578.3 note save_48_forced_-: request returned true
+586.3 measuring save_49_forced_-
+589.3 note save_49_forced_-: request returned true
+597.3 measuring save_50_forced_-
+600.3 note save_50_forced_-: request returned true
+608.3 measuring save_51_forced_-
+611.3 note save_51_forced_-: request returned true
+619.3 measuring save_52_forced_-
+622.3 note save_52_forced_-: request returned true
+624.6 note hop to jp_jigjig_street: 1263 m at 40 m/s (~32 s)
+630.3 measuring save_53_forced_-
+633.3 note save_53_forced_-: request returned true
+641.4 measuring save_54_forced_-
+644.4 note save_54_forced_-: request returned true
+652.4 measuring save_55_forced_-
+655.4 note save_55_forced_-: request returned true
+657.3 note hop to cc_arasaka_tower_ft: 1149 m at 40 m/s (~29 s)
+663.4 measuring save_56_forced_-
+666.4 note save_56_forced_-: request returned true
+674.4 measuring save_57_forced_-
+677.4 note save_57_forced_-: request returned true
+685.5 measuring save_58_forced_-
+687.1 note hop to kb_kabuki_market_ft: 1995 m at 40 m/s (~50 s)
+688.5 note save_58_forced_-: request returned true
+696.5 measuring save_59_forced_-
+699.5 note save_59_forced_-: request returned true
+707.5 measuring save_60_forced_-
+710.5 note save_60_forced_-: request returned true
+718.0 sweep_done savestall 60 saves

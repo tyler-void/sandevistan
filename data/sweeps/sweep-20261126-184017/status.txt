@@ -1,0 +1,29 @@
+0.0 armed run=sweep-20261126-184017
+0.0 note sweep plan: 1 variants, 3 passes, measure 15 s
+0.1 note saves offered: AutoSave-19,AutoSave-18,AutoSave-17,AutoSave-16,AutoSave-15,AutoSave-14,AutoSave-13,AutoSave-12,AutoSave-11,AutoSave-10,AutoSave-9,AutoSave-8,AutoSave-7,AutoSave-6,AutoSave-5,AutoSave-4,AutoSave-2,AutoSave-1,AutoSave-0,AutoSave-3,ManualSave-5,ManualSave-3,ManualSave-1,ManualSave-2,ManualSave-0
+0.1 note runtime list DLSS|index=2|values=Auto,DLAA,Quality,Balanced,Performance,Ultra Performance,Dynamic
+0.1 note runtime list DLSS_BackendPreset|index=0|values=Transformer,Transformer2,Legacy
+0.1 note runtime list Resolution|index=20|values=1024x768,1152x864,1280x720,1280x768,1280x800,1280x960,1280x1024,1360x768,1366x768,1400x1050,1440x900,1440x1080,1600x900,1600x1024,1600x1200,1680x1050,1920x1080,1920x1200,1920x1440,2560x1440,3440x1440,3840x2160
+0.1 note runtime list WindowMode|index=1|values=Windowed,BorderlessWindowed,Fullscreen
+0.1 loading_save ManualSave-3 (index 21)
+2.2 note load call issued: LoadModdedSave(21)
+6.7 in_world settling 30 s
+36.7 note time lock: GetGameTimeStamp=5493935
+36.7 note loading-screen detector self-check: nothing detected in gameplay (ok)
+36.7 sweep_begin 1 variants, 1 location(s)
+36.7 location 1 jp_jigjig_street (hopping)
+36.7 note hop to jp_jigjig_street: 1727 m at 40 m/s (~43 s)
+79.9 location 1 jp_jigjig_street (settling 45 s)
+124.9 note at jp_jigjig_street: player -641.4 858.1 18.9
+124.9 shot p0_001_world_jp_jigjig_street
+130.5 measuring p1_001_baseline_VolumetricFog
+145.5 shot p1_001_baseline_VolumetricFog
+148.0 note applied toggle:VolumetricFog=false -> engine now false
+151.0 measuring p1_001_variant_VolumetricFog
+166.0 shot p1_001_variant_VolumetricFog
+171.5 measuring p2_001_variant_VolumetricFog
+190.1 measuring p2_001_baseline_VolumetricFog
+208.8 measuring p3_001_baseline_VolumetricFog
+227.4 measuring p3_001_variant_VolumetricFog
+246.0 measuring p3_000_baseline_final
+261.7 sweep_done 8 blocks

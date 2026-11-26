@@ -1,0 +1,3 @@
+# crowded-area check: placebo (noise floor) + CrowdDensity High vs the owner's Medium, live (settings path, live-safe)
+toggle|Developer/FeatureToggles|Bloom|true
+setting|/gameplay/performance|CrowdDensity|High|settle=25

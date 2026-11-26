@@ -1,0 +1,34 @@
+2026-11-26T05:54:30.108|0.0 armed run=sweep-20261126-055411
+2026-11-26T05:54:30.114|0.0 note sweep plan: 2 variants, 3 passes, measure 30 s
+2026-11-26T05:54:30.115|0.1 note saves offered: AutoSave-8,AutoSave-7,AutoSave-6,AutoSave-5,AutoSave-4,AutoSave-2,AutoSave-1,AutoSave-0,AutoSave-3,AutoSave-19,AutoSave-18,AutoSave-17,AutoSave-16,AutoSave-15,AutoSave-14,AutoSave-13,AutoSave-12,AutoSave-11,AutoSave-10,AutoSave-9,ManualSave-5,ManualSave-3,ManualSave-1,ManualSave-2,ManualSave-0
+2026-11-26T05:54:30.118|0.1 loading_save ManualSave-3 (index 21)
+2026-11-26T05:54:32.222|2.1 note load call issued: LoadModdedSave(21)
+2026-11-26T05:54:36.081|6.1 in_world settling 30 s
+2026-11-26T05:55:06.254|36.1 note time lock: GetGameTimeStamp=5493926
+2026-11-26T05:55:06.262|36.1 note loading-screen detector self-check: nothing detected in gameplay (ok)
+2026-11-26T05:55:06.267|36.1 sweep_begin 2 variants, 1 location(s)
+2026-11-26T05:55:06.270|36.1 location 1 kb_kabuki_market_ft (hopping)
+2026-11-26T05:55:06.273|36.1 note hop to kb_kabuki_market_ft: 2663 m at 40 m/s (~67 s)
+2026-11-26T05:56:12.873|102.7 location 1 kb_kabuki_market_ft (settling 30 s)
+2026-11-26T05:56:43.051|132.7 note at kb_kabuki_market_ft: player -1159.1 2010.5 12.1
+2026-11-26T05:56:43.054|132.7 shot p0_001_world_kb_kabuki_market_ft
+2026-11-26T05:56:48.461|138.3 measuring p1_001_baseline_CascadeShadows
+2026-11-26T05:57:18.195|168.3 shot p1_001_baseline_CascadeShadows
+2026-11-26T05:57:21.026|170.8 note applied toggle:CascadeShadows=false -> engine now false
+2026-11-26T05:57:23.994|173.8 measuring p1_001_variant_CascadeShadows
+2026-11-26T05:57:54.124|203.8 shot p1_001_variant_CascadeShadows
+2026-11-26T05:57:59.523|209.3 measuring p1_002_baseline_Bloom
+2026-11-26T05:58:29.597|239.4 shot p1_002_baseline_Bloom
+2026-11-26T05:58:31.988|241.9 note applied toggle:Bloom=true -> engine now true
+2026-11-26T05:58:34.968|244.9 measuring p1_002_variant_Bloom
+2026-11-26T05:59:05.096|274.9 shot p1_002_variant_Bloom
+2026-11-26T05:59:10.468|280.4 measuring p2_002_baseline_Bloom
+2026-11-26T05:59:44.008|314.1 measuring p2_002_variant_Bloom
+2026-11-26T06:00:17.947|347.7 measuring p2_001_baseline_CascadeShadows
+2026-11-26T06:00:51.222|381.3 measuring p2_001_variant_CascadeShadows
+2026-11-26T06:01:25.218|414.9 measuring p3_001_baseline_CascadeShadows
+2026-11-26T06:01:58.719|448.6 measuring p3_001_variant_CascadeShadows
+2026-11-26T06:02:32.189|482.2 measuring p3_002_baseline_Bloom
+2026-11-26T06:03:05.738|515.8 measuring p3_002_variant_Bloom
+2026-11-26T06:03:39.713|549.5 measuring p3_000_baseline_final
+2026-11-26T06:04:10.308|580.1 sweep_done 14 blocks

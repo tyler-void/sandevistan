@@ -1,0 +1,3 @@
+# Hitch/VRAM measurement plan: placebos only, so every block is a plain baseline sample at each location.
+toggle|Developer/FeatureToggles|Bloom|true
+toggle|Developer/FeatureToggles|Hair|true

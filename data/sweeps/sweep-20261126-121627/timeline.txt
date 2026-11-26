@@ -1,0 +1,26 @@
+2026-11-26T12:16:46.465|0.0 armed run=sweep-20261126-121627
+2026-11-26T12:16:46.471|0.0 note sweep plan: 0 variants, 3 passes, measure 8 s
+2026-11-26T12:16:46.473|0.1 note saves offered: AutoSave-19,AutoSave-18,AutoSave-17,AutoSave-16,AutoSave-15,AutoSave-14,AutoSave-13,AutoSave-12,AutoSave-11,AutoSave-10,AutoSave-9,AutoSave-8,AutoSave-7,AutoSave-6,AutoSave-5,AutoSave-4,AutoSave-2,AutoSave-1,AutoSave-0,AutoSave-3,ManualSave-5,ManualSave-3,ManualSave-1,ManualSave-2,ManualSave-0
+2026-11-26T12:16:46.474|0.1 loading_save ManualSave-3 (index 21)
+2026-11-26T12:16:48.629|2.1 note load call issued: LoadModdedSave(21)
+2026-11-26T12:16:52.555|5.7 in_world settling 40 s
+2026-11-26T12:17:32.305|45.7 note time lock: GetGameTimeStamp=5494016.5
+2026-11-26T12:17:32.307|45.7 sweep_begin savestall: 8 saves + control, 20 s cycles (request at 3 s), 0 plan variants x 2 reps
+2026-11-26T12:17:32.743|46.2 measuring save_00_none_-
+2026-11-26T12:17:53.920|67.2 measuring save_01_forced_-
+2026-11-26T12:17:56.890|70.3 note save_01_forced_-: request returned true
+2026-11-26T12:18:14.654|88.3 measuring save_02_forced_-
+2026-11-26T12:18:17.640|91.3 note save_02_forced_-: request returned true
+2026-11-26T12:18:35.783|109.3 measuring save_03_forced_-
+2026-11-26T12:18:38.722|112.3 note save_03_forced_-: request returned true
+2026-11-26T12:18:56.962|130.3 measuring save_04_forced_-
+2026-11-26T12:18:59.947|133.3 note save_04_forced_-: request returned true
+2026-11-26T12:19:17.706|151.4 measuring save_05_forced_-
+2026-11-26T12:19:20.673|154.4 note save_05_forced_-: request returned true
+2026-11-26T12:19:38.856|172.4 measuring save_06_forced_-
+2026-11-26T12:19:41.811|175.4 note save_06_forced_-: request returned true
+2026-11-26T12:19:59.996|193.4 measuring save_07_forced_-
+2026-11-26T12:20:02.946|196.4 note save_07_forced_-: request returned true
+2026-11-26T12:20:21.131|214.4 measuring save_08_forced_-
+2026-11-26T12:20:24.126|217.5 note save_08_forced_-: request returned true
+2026-11-26T12:20:41.445|235.0 sweep_done savestall 8 saves

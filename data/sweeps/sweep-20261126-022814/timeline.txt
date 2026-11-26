@@ -1,0 +1,694 @@
+2026-11-26T02:28:33.647|0.0 armed run=sweep-20261126-022814
+2026-11-26T02:28:33.652|0.0 note sweep plan: 10 variants, 2 passes, measure 8 s
+2026-11-26T02:28:33.653|0.1 note saves offered: AutoSave-4,AutoSave-2,AutoSave-1,AutoSave-0,AutoSave-3,ManualSave-5,ManualSave-3,ManualSave-1,ManualSave-2,ManualSave-0
+2026-11-26T02:28:33.655|0.1 loading_save ManualSave-3 (index 6)
+2026-11-26T02:28:35.341|2.1 note load call issued: LoadModdedSave(6)
+2026-11-26T02:28:39.144|5.8 in_world settling 30 s
+2026-11-26T02:29:09.350|35.8 note time lock: GetGameTimeStamp=5493940
+2026-11-26T02:29:09.351|35.8 note loading-screen detector self-check: nothing detected in gameplay (ok)
+2026-11-26T02:29:09.354|35.8 sweep_begin 10 variants, 9 location(s)
+2026-11-26T02:29:09.357|35.8 location 1 start_save (hopping)
+2026-11-26T02:29:09.358|35.8 note hop to start_save: 0 m at 40 m/s (~0 s)
+2026-11-26T02:29:09.360|35.9 location 1 start_save (settling 45 s)
+2026-11-26T02:29:54.253|80.9 note at start_save: player -1522.3 -627.9 7.6
+2026-11-26T02:29:54.255|80.9 shot p0_001_world_start_save
+2026-11-26T02:29:59.635|86.4 measuring L1_p1_001_baseline_Bloom
+2026-11-26T02:30:07.682|94.4 shot L1_p1_001_baseline_Bloom
+2026-11-26T02:30:10.410|96.9 note applied toggle:Bloom=true -> engine now true
+2026-11-26T02:30:13.379|99.9 measuring L1_p1_001_variant_Bloom
+2026-11-26T02:30:21.410|107.9 shot L1_p1_001_variant_Bloom
+2026-11-26T02:30:26.676|113.4 measuring L1_p1_002_baseline_VolumetricFog
+2026-11-26T02:30:34.697|121.5 shot L1_p1_002_baseline_VolumetricFog
+2026-11-26T02:30:37.391|124.0 note applied toggle:VolumetricFog=false -> engine now false
+2026-11-26T02:30:40.344|127.0 measuring L1_p1_002_variant_VolumetricFog
+2026-11-26T02:30:48.422|135.0 shot L1_p1_002_variant_VolumetricFog
+2026-11-26T02:30:53.777|140.5 measuring L1_p1_003_baseline_ScreenSpaceReflection
+2026-11-26T02:31:01.842|148.5 shot L1_p1_003_baseline_ScreenSpaceReflection
+2026-11-26T02:31:04.595|151.0 note applied toggle:ScreenSpaceReflection=false -> engine now false
+2026-11-26T02:31:07.553|154.0 measuring L1_p1_003_variant_ScreenSpaceReflection
+2026-11-26T02:31:15.218|162.1 shot L1_p1_003_variant_ScreenSpaceReflection
+2026-11-26T02:31:20.973|167.6 measuring L1_p1_004_baseline_GlobalIllumination
+2026-11-26T02:31:29.031|175.6 shot L1_p1_004_baseline_GlobalIllumination
+2026-11-26T02:31:31.355|178.1 note applied toggle:GlobalIllumination=false -> engine now false
+2026-11-26T02:31:34.320|181.1 measuring L1_p1_004_variant_GlobalIllumination
+2026-11-26T02:31:42.402|189.1 shot L1_p1_004_variant_GlobalIllumination
+2026-11-26T02:31:48.069|194.6 measuring L1_p1_005_baseline_LocalShadows
+2026-11-26T02:31:56.143|202.6 shot L1_p1_005_baseline_LocalShadows
+2026-11-26T02:31:58.415|205.2 note applied toggle:LocalShadows=false -> engine now false
+2026-11-26T02:32:01.392|208.2 measuring L1_p1_005_variant_LocalShadows
+2026-11-26T02:32:09.436|216.2 shot L1_p1_005_variant_LocalShadows
+2026-11-26T02:32:15.092|221.7 measuring L1_p1_006_baseline_CascadeShadows
+2026-11-26T02:32:23.100|229.7 shot L1_p1_006_baseline_CascadeShadows
+2026-11-26T02:32:25.449|232.2 note applied toggle:CascadeShadows=false -> engine now false
+2026-11-26T02:32:28.398|235.2 measuring L1_p1_006_variant_CascadeShadows
+2026-11-26T02:32:36.441|243.2 shot L1_p1_006_variant_CascadeShadows
+2026-11-26T02:32:42.112|248.8 measuring L1_p1_007_baseline_DistantShadows
+2026-11-26T02:32:50.136|256.8 shot L1_p1_007_baseline_DistantShadows
+2026-11-26T02:32:52.518|259.3 note applied toggle:DistantShadows=false -> engine now false
+2026-11-26T02:32:55.483|262.3 measuring L1_p1_007_variant_DistantShadows
+2026-11-26T02:33:03.539|270.3 shot L1_p1_007_variant_DistantShadows
+2026-11-26T02:33:09.244|275.9 measuring L1_p1_008_baseline_SSAO
+2026-11-26T02:33:17.300|283.9 shot L1_p1_008_baseline_SSAO
+2026-11-26T02:33:19.627|286.4 note applied toggle:SSAO=false -> engine now false
+2026-11-26T02:33:22.582|289.4 measuring L1_p1_008_variant_SSAO
+2026-11-26T02:33:30.632|297.4 shot L1_p1_008_variant_SSAO
+2026-11-26T02:33:36.355|302.9 measuring L1_p1_009_baseline_VolumetricClouds
+2026-11-26T02:33:44.401|310.9 shot L1_p1_009_baseline_VolumetricClouds
+2026-11-26T02:33:46.725|313.4 note applied toggle:VolumetricClouds=false -> engine now false
+2026-11-26T02:33:49.708|316.5 measuring L1_p1_009_variant_VolumetricClouds
+2026-11-26T02:33:57.741|324.5 shot L1_p1_009_variant_VolumetricClouds
+2026-11-26T02:34:03.456|330.0 measuring L1_p1_010_baseline_Hair
+2026-11-26T02:34:11.546|338.0 shot L1_p1_010_baseline_Hair
+2026-11-26T02:34:13.900|340.5 note applied toggle:Hair=true -> engine now true
+2026-11-26T02:34:16.881|343.5 measuring L1_p1_010_variant_Hair
+2026-11-26T02:34:24.975|351.5 shot L1_p1_010_variant_Hair
+2026-11-26T02:34:30.283|357.0 measuring L1_p2_010_baseline_Hair
+2026-11-26T02:34:42.189|368.7 measuring L1_p2_010_variant_Hair
+2026-11-26T02:34:53.614|380.3 measuring L1_p2_009_baseline_VolumetricClouds
+2026-11-26T02:35:05.490|391.9 measuring L1_p2_009_variant_VolumetricClouds
+2026-11-26T02:35:16.903|403.6 measuring L1_p2_008_baseline_SSAO
+2026-11-26T02:35:28.349|415.2 measuring L1_p2_008_variant_SSAO
+2026-11-26T02:35:40.195|426.8 measuring L1_p2_007_baseline_DistantShadows
+2026-11-26T02:35:51.669|438.4 measuring L1_p2_007_variant_DistantShadows
+2026-11-26T02:36:03.543|450.0 measuring L1_p2_006_baseline_CascadeShadows
+2026-11-26T02:36:15.045|461.7 measuring L1_p2_006_variant_CascadeShadows
+2026-11-26T02:36:26.921|473.4 measuring L1_p2_005_baseline_LocalShadows
+2026-11-26T02:36:38.327|485.0 measuring L1_p2_005_variant_LocalShadows
+2026-11-26T02:36:50.177|496.6 measuring L1_p2_004_baseline_GlobalIllumination
+2026-11-26T02:37:01.604|508.3 measuring L1_p2_004_variant_GlobalIllumination
+2026-11-26T02:37:13.460|519.9 measuring L1_p2_003_baseline_ScreenSpaceReflection
+2026-11-26T02:37:24.922|531.6 measuring L1_p2_003_variant_ScreenSpaceReflection
+2026-11-26T02:37:36.762|543.2 measuring L1_p2_002_baseline_VolumetricFog
+2026-11-26T02:37:48.198|554.8 measuring L1_p2_002_variant_VolumetricFog
+2026-11-26T02:37:59.652|566.4 measuring L1_p2_001_baseline_Bloom
+2026-11-26T02:38:11.492|578.1 measuring L1_p2_001_variant_Bloom
+2026-11-26T02:38:22.941|589.7 measuring L1_p2_000_baseline_final
+2026-11-26T02:38:31.853|598.3 location 2 jp_jigjig_street (hopping)
+2026-11-26T02:38:31.856|598.3 note hop to jp_jigjig_street: 1727 m at 40 m/s (~43 s)
+2026-11-26T02:39:14.766|641.6 location 2 jp_jigjig_street (settling 45 s)
+2026-11-26T02:39:59.747|686.6 note at jp_jigjig_street: player -641.4 858.1 18.9
+2026-11-26T02:39:59.749|686.6 shot p0_002_world_jp_jigjig_street
+2026-11-26T02:40:05.552|692.1 measuring L2_p1_001_baseline_Bloom
+2026-11-26T02:40:13.622|700.1 shot L2_p1_001_baseline_Bloom
+2026-11-26T02:40:15.959|702.6 note applied toggle:Bloom=true -> engine now true
+2026-11-26T02:40:18.972|705.6 measuring L2_p1_001_variant_Bloom
+2026-11-26T02:40:27.041|713.6 shot L2_p1_001_variant_Bloom
+2026-11-26T02:40:32.715|719.2 measuring L2_p1_002_baseline_VolumetricFog
+2026-11-26T02:40:40.368|727.2 shot L2_p1_002_baseline_VolumetricFog
+2026-11-26T02:40:43.156|729.7 note applied toggle:VolumetricFog=false -> engine now false
+2026-11-26T02:40:46.114|732.7 measuring L2_p1_002_variant_VolumetricFog
+2026-11-26T02:40:54.191|740.7 shot L2_p1_002_variant_VolumetricFog
+2026-11-26T02:40:59.529|746.2 measuring L2_p1_003_baseline_ScreenSpaceReflection
+2026-11-26T02:41:07.590|754.2 shot L2_p1_003_baseline_ScreenSpaceReflection
+2026-11-26T02:41:09.921|756.7 note applied toggle:ScreenSpaceReflection=false -> engine now false
+2026-11-26T02:41:13.302|759.8 measuring L2_p1_003_variant_ScreenSpaceReflection
+2026-11-26T02:41:20.932|767.8 shot L2_p1_003_variant_ScreenSpaceReflection
+2026-11-26T02:41:26.697|773.3 measuring L2_p1_004_baseline_GlobalIllumination
+2026-11-26T02:41:34.728|781.3 shot L2_p1_004_baseline_GlobalIllumination
+2026-11-26T02:41:37.107|783.8 note applied toggle:GlobalIllumination=false -> engine now false
+2026-11-26T02:41:40.066|786.8 measuring L2_p1_004_variant_GlobalIllumination
+2026-11-26T02:41:48.156|794.8 shot L2_p1_004_variant_GlobalIllumination
+2026-11-26T02:41:53.838|800.3 measuring L2_p1_005_baseline_LocalShadows
+2026-11-26T02:42:01.865|808.3 shot L2_p1_005_baseline_LocalShadows
+2026-11-26T02:42:04.224|810.8 note applied toggle:LocalShadows=false -> engine now false
+2026-11-26T02:42:07.210|813.9 measuring L2_p1_005_variant_LocalShadows
+2026-11-26T02:42:15.288|821.9 shot L2_p1_005_variant_LocalShadows
+2026-11-26T02:42:20.546|827.4 measuring L2_p1_006_baseline_CascadeShadows
+2026-11-26T02:42:28.637|835.4 shot L2_p1_006_baseline_CascadeShadows
+2026-11-26T02:42:31.390|837.9 note applied toggle:CascadeShadows=false -> engine now false
+2026-11-26T02:42:34.348|840.9 measuring L2_p1_006_variant_CascadeShadows
+2026-11-26T02:42:42.390|848.9 shot L2_p1_006_variant_CascadeShadows
+2026-11-26T02:42:47.694|854.4 measuring L2_p1_007_baseline_DistantShadows
+2026-11-26T02:42:55.768|862.4 shot L2_p1_007_baseline_DistantShadows
+2026-11-26T02:42:58.109|864.9 note applied toggle:DistantShadows=false -> engine now false
+2026-11-26T02:43:01.507|867.9 measuring L2_p1_007_variant_DistantShadows
+2026-11-26T02:43:09.157|875.9 shot L2_p1_007_variant_DistantShadows
+2026-11-26T02:43:14.932|881.5 measuring L2_p1_008_baseline_SSAO
+2026-11-26T02:43:22.978|889.5 shot L2_p1_008_baseline_SSAO
+2026-11-26T02:43:25.313|892.0 note applied toggle:SSAO=false -> engine now false
+2026-11-26T02:43:28.279|895.0 measuring L2_p1_008_variant_SSAO
+2026-11-26T02:43:36.308|903.0 shot L2_p1_008_variant_SSAO
+2026-11-26T02:43:42.064|908.5 measuring L2_p1_009_baseline_VolumetricClouds
+2026-11-26T02:43:49.718|916.5 shot L2_p1_009_baseline_VolumetricClouds
+2026-11-26T02:43:52.585|919.1 note applied toggle:VolumetricClouds=false -> engine now false
+2026-11-26T02:43:55.560|922.1 measuring L2_p1_009_variant_VolumetricClouds
+2026-11-26T02:44:03.618|930.1 shot L2_p1_009_variant_VolumetricClouds
+2026-11-26T02:44:09.003|935.6 measuring L2_p1_010_baseline_Hair
+2026-11-26T02:44:17.074|943.6 shot L2_p1_010_baseline_Hair
+2026-11-26T02:44:19.383|946.1 note applied toggle:Hair=true -> engine now true
+2026-11-26T02:44:22.361|949.1 measuring L2_p1_010_variant_Hair
+2026-11-26T02:44:30.431|957.1 shot L2_p1_010_variant_Hair
+2026-11-26T02:44:36.198|962.7 measuring L2_p2_010_baseline_Hair
+2026-11-26T02:44:47.682|974.3 measuring L2_p2_010_variant_Hair
+2026-11-26T02:44:59.167|985.9 measuring L2_p2_009_baseline_VolumetricClouds
+2026-11-26T02:45:11.055|997.6 measuring L2_p2_009_variant_VolumetricClouds
+2026-11-26T02:45:22.507|1009.2 measuring L2_p2_008_baseline_SSAO
+2026-11-26T02:45:34.424|1020.9 measuring L2_p2_008_variant_SSAO
+2026-11-26T02:45:45.926|1032.5 measuring L2_p2_007_baseline_DistantShadows
+2026-11-26T02:45:57.404|1044.1 measuring L2_p2_007_variant_DistantShadows
+2026-11-26T02:46:09.302|1055.8 measuring L2_p2_006_baseline_CascadeShadows
+2026-11-26T02:46:20.760|1067.4 measuring L2_p2_006_variant_CascadeShadows
+2026-11-26T02:46:32.217|1079.0 measuring L2_p2_005_baseline_LocalShadows
+2026-11-26T02:46:44.073|1090.7 measuring L2_p2_005_variant_LocalShadows
+2026-11-26T02:46:55.896|1102.3 measuring L2_p2_004_baseline_GlobalIllumination
+2026-11-26T02:47:07.398|1114.0 measuring L2_p2_004_variant_GlobalIllumination
+2026-11-26T02:47:18.881|1125.6 measuring L2_p2_003_baseline_ScreenSpaceReflection
+2026-11-26T02:47:30.766|1137.2 measuring L2_p2_003_variant_ScreenSpaceReflection
+2026-11-26T02:47:42.272|1148.9 measuring L2_p2_002_baseline_VolumetricFog
+2026-11-26T02:47:53.744|1160.5 measuring L2_p2_002_variant_VolumetricFog
+2026-11-26T02:48:05.680|1172.1 measuring L2_p2_001_baseline_Bloom
+2026-11-26T02:48:17.091|1183.8 measuring L2_p2_001_variant_Bloom
+2026-11-26T02:48:28.910|1195.4 measuring L2_p2_000_baseline_final
+2026-11-26T02:48:37.379|1204.0 location 3 cc_arasaka_tower_ft (hopping)
+2026-11-26T02:48:37.395|1204.0 note hop to cc_arasaka_tower_ft: 1149 m at 40 m/s (~29 s)
+2026-11-26T02:49:06.268|1232.8 location 3 cc_arasaka_tower_ft (settling 45 s)
+2026-11-26T02:49:51.382|1277.8 note at cc_arasaka_tower_ft: player -1444.6 36.3 16.1
+2026-11-26T02:49:51.384|1277.8 shot p0_003_world_cc_arasaka_tower_ft
+2026-11-26T02:49:56.782|1283.4 measuring L3_p1_001_baseline_Bloom
+2026-11-26T02:50:04.854|1291.4 shot L3_p1_001_baseline_Bloom
+2026-11-26T02:50:07.182|1293.9 note applied toggle:Bloom=true -> engine now true
+2026-11-26T02:50:10.160|1296.9 measuring L3_p1_001_variant_Bloom
+2026-11-26T02:50:18.256|1304.9 shot L3_p1_001_variant_Bloom
+2026-11-26T02:50:23.980|1310.4 measuring L3_p1_002_baseline_VolumetricFog
+2026-11-26T02:50:31.645|1318.4 shot L3_p1_002_baseline_VolumetricFog
+2026-11-26T02:50:34.416|1320.9 note applied toggle:VolumetricFog=false -> engine now false
+2026-11-26T02:50:37.398|1323.9 measuring L3_p1_002_variant_VolumetricFog
+2026-11-26T02:50:45.510|1332.0 shot L3_p1_002_variant_VolumetricFog
+2026-11-26T02:50:50.950|1337.5 measuring L3_p1_003_baseline_ScreenSpaceReflection
+2026-11-26T02:50:59.034|1345.5 shot L3_p1_003_baseline_ScreenSpaceReflection
+2026-11-26T02:51:01.417|1348.0 note applied toggle:ScreenSpaceReflection=false -> engine now false
+2026-11-26T02:51:04.406|1351.0 measuring L3_p1_003_variant_ScreenSpaceReflection
+2026-11-26T02:51:12.495|1359.0 shot L3_p1_003_variant_ScreenSpaceReflection
+2026-11-26T02:51:17.961|1364.5 measuring L3_p1_004_baseline_GlobalIllumination
+2026-11-26T02:51:26.056|1372.5 shot L3_p1_004_baseline_GlobalIllumination
+2026-11-26T02:51:28.463|1375.0 note applied toggle:GlobalIllumination=false -> engine now false
+2026-11-26T02:51:31.441|1378.0 measuring L3_p1_004_variant_GlobalIllumination
+2026-11-26T02:51:39.510|1386.1 shot L3_p1_004_variant_GlobalIllumination
+2026-11-26T02:51:44.882|1391.6 measuring L3_p1_005_baseline_LocalShadows
+2026-11-26T02:51:52.954|1399.6 shot L3_p1_005_baseline_LocalShadows
+2026-11-26T02:51:55.331|1402.1 note applied toggle:LocalShadows=false -> engine now false
+2026-11-26T02:51:58.320|1405.1 measuring L3_p1_005_variant_LocalShadows
+2026-11-26T02:52:06.434|1413.1 shot L3_p1_005_variant_LocalShadows
+2026-11-26T02:52:11.795|1418.6 measuring L3_p1_006_baseline_CascadeShadows
+2026-11-26T02:52:19.862|1426.6 shot L3_p1_006_baseline_CascadeShadows
+2026-11-26T02:52:22.660|1429.1 note applied toggle:CascadeShadows=false -> engine now false
+2026-11-26T02:52:25.622|1432.2 measuring L3_p1_006_variant_CascadeShadows
+2026-11-26T02:52:33.681|1440.2 shot L3_p1_006_variant_CascadeShadows
+2026-11-26T02:52:38.973|1445.7 measuring L3_p1_007_baseline_DistantShadows
+2026-11-26T02:52:47.017|1453.7 shot L3_p1_007_baseline_DistantShadows
+2026-11-26T02:52:49.785|1456.3 note applied toggle:DistantShadows=false -> engine now false
+2026-11-26T02:52:52.761|1459.3 measuring L3_p1_007_variant_DistantShadows
+2026-11-26T02:53:00.857|1467.3 shot L3_p1_007_variant_DistantShadows
+2026-11-26T02:53:06.195|1472.8 measuring L3_p1_008_baseline_SSAO
+2026-11-26T02:53:14.263|1480.8 shot L3_p1_008_baseline_SSAO
+2026-11-26T02:53:16.663|1483.3 note applied toggle:SSAO=false -> engine now false
+2026-11-26T02:53:19.653|1486.3 measuring L3_p1_008_variant_SSAO
+2026-11-26T02:53:27.780|1494.3 shot L3_p1_008_variant_SSAO
+2026-11-26T02:53:33.128|1499.9 measuring L3_p1_009_baseline_VolumetricClouds
+2026-11-26T02:53:41.191|1507.9 shot L3_p1_009_baseline_VolumetricClouds
+2026-11-26T02:53:43.552|1510.4 note applied toggle:VolumetricClouds=false -> engine now false
+2026-11-26T02:53:46.570|1513.4 measuring L3_p1_009_variant_VolumetricClouds
+2026-11-26T02:53:54.680|1521.4 shot L3_p1_009_variant_VolumetricClouds
+2026-11-26T02:54:00.456|1526.9 measuring L3_p1_010_baseline_Hair
+2026-11-26T02:54:08.124|1534.9 shot L3_p1_010_baseline_Hair
+2026-11-26T02:54:10.940|1537.5 note applied toggle:Hair=true -> engine now true
+2026-11-26T02:54:13.919|1540.5 measuring L3_p1_010_variant_Hair
+2026-11-26T02:54:22.012|1548.5 shot L3_p1_010_variant_Hair
+2026-11-26T02:54:27.350|1554.0 measuring L3_p2_010_baseline_Hair
+2026-11-26T02:54:38.890|1565.7 measuring L3_p2_010_variant_Hair
+2026-11-26T02:54:50.860|1577.3 measuring L3_p2_009_baseline_VolumetricClouds
+2026-11-26T02:55:02.377|1588.9 measuring L3_p2_009_variant_VolumetricClouds
+2026-11-26T02:55:13.847|1600.6 measuring L3_p2_008_baseline_SSAO
+2026-11-26T02:55:25.730|1612.2 measuring L3_p2_008_variant_SSAO
+2026-11-26T02:55:37.194|1623.8 measuring L3_p2_007_baseline_DistantShadows
+2026-11-26T02:55:48.652|1635.4 measuring L3_p2_007_variant_DistantShadows
+2026-11-26T02:56:00.608|1647.0 measuring L3_p2_006_baseline_CascadeShadows
+2026-11-26T02:56:12.055|1658.7 measuring L3_p2_006_variant_CascadeShadows
+2026-11-26T02:56:23.503|1670.3 measuring L3_p2_005_baseline_LocalShadows
+2026-11-26T02:56:35.430|1681.9 measuring L3_p2_005_variant_LocalShadows
+2026-11-26T02:56:46.940|1693.6 measuring L3_p2_004_baseline_GlobalIllumination
+2026-11-26T02:56:58.424|1705.2 measuring L3_p2_004_variant_GlobalIllumination
+2026-11-26T02:57:10.361|1716.8 measuring L3_p2_003_baseline_ScreenSpaceReflection
+2026-11-26T02:57:21.873|1728.5 measuring L3_p2_003_variant_ScreenSpaceReflection
+2026-11-26T02:57:33.392|1740.1 measuring L3_p2_002_baseline_VolumetricFog
+2026-11-26T02:57:45.322|1751.7 measuring L3_p2_002_variant_VolumetricFog
+2026-11-26T02:57:56.813|1763.4 measuring L3_p2_001_baseline_Bloom
+2026-11-26T02:58:08.284|1775.0 measuring L3_p2_001_variant_Bloom
+2026-11-26T02:58:20.224|1786.7 measuring L3_p2_000_baseline_final
+2026-11-26T02:58:28.719|1795.3 location 4 cc_memorial_park_seating (hopping)
+2026-11-26T02:58:28.721|1795.3 note hop to cc_memorial_park_seating: 365 m at 40 m/s (~9 s)
+2026-11-26T02:58:37.672|1804.4 location 4 cc_memorial_park_seating (settling 45 s)
+2026-11-26T02:59:22.686|1849.4 note at cc_memorial_park_seating: player -1542.0 -315.8 -4.6
+2026-11-26T02:59:22.688|1849.4 shot p0_004_world_cc_memorial_park_seating
+2026-11-26T02:59:28.324|1855.0 measuring L4_p1_001_baseline_Bloom
+2026-11-26T02:59:36.355|1863.0 shot L4_p1_001_baseline_Bloom
+2026-11-26T02:59:39.023|1865.5 note applied toggle:Bloom=true -> engine now true
+2026-11-26T02:59:42.025|1868.5 measuring L4_p1_001_variant_Bloom
+2026-11-26T02:59:49.683|1876.5 shot L4_p1_001_variant_Bloom
+2026-11-26T02:59:55.399|1882.0 measuring L4_p1_002_baseline_VolumetricFog
+2026-11-26T03:00:03.465|1890.0 shot L4_p1_002_baseline_VolumetricFog
+2026-11-26T03:00:05.822|1892.6 note applied toggle:VolumetricFog=false -> engine now false
+2026-11-26T03:00:08.811|1895.6 measuring L4_p1_002_variant_VolumetricFog
+2026-11-26T03:00:16.954|1903.6 shot L4_p1_002_variant_VolumetricFog
+2026-11-26T03:00:22.322|1909.1 measuring L4_p1_003_baseline_ScreenSpaceReflection
+2026-11-26T03:00:30.454|1917.1 shot L4_p1_003_baseline_ScreenSpaceReflection
+2026-11-26T03:00:32.787|1919.6 note applied toggle:ScreenSpaceReflection=false -> engine now false
+2026-11-26T03:00:35.813|1922.6 measuring L4_p1_003_variant_ScreenSpaceReflection
+2026-11-26T03:00:43.902|1930.6 shot L4_p1_003_variant_ScreenSpaceReflection
+2026-11-26T03:00:49.740|1936.2 measuring L4_p1_004_baseline_GlobalIllumination
+2026-11-26T03:00:57.368|1944.2 shot L4_p1_004_baseline_GlobalIllumination
+2026-11-26T03:01:00.136|1946.7 note applied toggle:GlobalIllumination=false -> engine now false
+2026-11-26T03:01:03.104|1949.7 measuring L4_p1_004_variant_GlobalIllumination
+2026-11-26T03:01:11.164|1957.7 shot L4_p1_004_variant_GlobalIllumination
+2026-11-26T03:01:16.463|1963.2 measuring L4_p1_005_baseline_LocalShadows
+2026-11-26T03:01:24.565|1971.2 shot L4_p1_005_baseline_LocalShadows
+2026-11-26T03:01:27.277|1973.7 note applied toggle:LocalShadows=false -> engine now false
+2026-11-26T03:01:30.254|1976.7 measuring L4_p1_005_variant_LocalShadows
+2026-11-26T03:01:38.290|1984.8 shot L4_p1_005_variant_LocalShadows
+2026-11-26T03:01:43.506|1990.3 measuring L4_p1_006_baseline_CascadeShadows
+2026-11-26T03:01:51.581|1998.3 shot L4_p1_006_baseline_CascadeShadows
+2026-11-26T03:01:54.308|2000.8 note applied toggle:CascadeShadows=false -> engine now false
+2026-11-26T03:01:57.258|2003.8 measuring L4_p1_006_variant_CascadeShadows
+2026-11-26T03:02:05.353|2011.8 shot L4_p1_006_variant_CascadeShadows
+2026-11-26T03:02:10.591|2017.4 measuring L4_p1_007_baseline_DistantShadows
+2026-11-26T03:02:18.648|2025.4 shot L4_p1_007_baseline_DistantShadows
+2026-11-26T03:02:21.351|2027.9 note applied toggle:DistantShadows=false -> engine now false
+2026-11-26T03:02:24.350|2030.9 measuring L4_p1_007_variant_DistantShadows
+2026-11-26T03:02:32.429|2038.9 shot L4_p1_007_variant_DistantShadows
+2026-11-26T03:02:37.691|2044.4 measuring L4_p1_008_baseline_SSAO
+2026-11-26T03:02:45.764|2052.4 shot L4_p1_008_baseline_SSAO
+2026-11-26T03:02:48.140|2055.0 note applied toggle:SSAO=false -> engine now false
+2026-11-26T03:02:51.550|2058.0 measuring L4_p1_008_variant_SSAO
+2026-11-26T03:02:59.214|2066.0 shot L4_p1_008_variant_SSAO
+2026-11-26T03:03:04.885|2071.5 measuring L4_p1_009_baseline_VolumetricClouds
+2026-11-26T03:03:12.935|2079.5 shot L4_p1_009_baseline_VolumetricClouds
+2026-11-26T03:03:15.218|2082.0 note applied toggle:VolumetricClouds=false -> engine now false
+2026-11-26T03:03:18.198|2085.0 measuring L4_p1_009_variant_VolumetricClouds
+2026-11-26T03:03:26.240|2093.0 shot L4_p1_009_variant_VolumetricClouds
+2026-11-26T03:03:31.905|2098.5 measuring L4_p1_010_baseline_Hair
+2026-11-26T03:03:39.947|2106.5 shot L4_p1_010_baseline_Hair
+2026-11-26T03:03:42.224|2109.1 note applied toggle:Hair=true -> engine now true
+2026-11-26T03:03:45.633|2112.1 measuring L4_p1_010_variant_Hair
+2026-11-26T03:03:53.294|2120.1 shot L4_p1_010_variant_Hair
+2026-11-26T03:03:58.992|2125.6 measuring L4_p2_010_baseline_Hair
+2026-11-26T03:04:10.439|2137.2 measuring L4_p2_010_variant_Hair
+2026-11-26T03:04:22.345|2148.8 measuring L4_p2_009_baseline_VolumetricClouds
+2026-11-26T03:04:33.871|2160.5 measuring L4_p2_009_variant_VolumetricClouds
+2026-11-26T03:04:45.314|2172.1 measuring L4_p2_008_baseline_SSAO
+2026-11-26T03:04:57.155|2183.7 measuring L4_p2_008_variant_SSAO
+2026-11-26T03:05:08.640|2195.4 measuring L4_p2_007_baseline_DistantShadows
+2026-11-26T03:05:20.543|2207.0 measuring L4_p2_007_variant_DistantShadows
+2026-11-26T03:05:31.979|2218.6 measuring L4_p2_006_baseline_CascadeShadows
+2026-11-26T03:05:43.440|2230.2 measuring L4_p2_006_variant_CascadeShadows
+2026-11-26T03:05:55.366|2241.9 measuring L4_p2_005_baseline_LocalShadows
+2026-11-26T03:06:06.843|2253.5 measuring L4_p2_005_variant_LocalShadows
+2026-11-26T03:06:18.302|2265.1 measuring L4_p2_004_baseline_GlobalIllumination
+2026-11-26T03:06:30.166|2276.7 measuring L4_p2_004_variant_GlobalIllumination
+2026-11-26T03:06:41.636|2288.3 measuring L4_p2_003_baseline_ScreenSpaceReflection
+2026-11-26T03:06:53.530|2300.0 measuring L4_p2_003_variant_ScreenSpaceReflection
+2026-11-26T03:07:05.018|2311.6 measuring L4_p2_002_baseline_VolumetricFog
+2026-11-26T03:07:16.472|2323.2 measuring L4_p2_002_variant_VolumetricFog
+2026-11-26T03:07:28.343|2334.9 measuring L4_p2_001_baseline_Bloom
+2026-11-26T03:07:39.837|2346.5 measuring L4_p2_001_variant_Bloom
+2026-11-26T03:07:51.317|2358.1 measuring L4_p2_000_baseline_final
+2026-11-26T03:08:00.248|2366.7 location 5 in_lizzies_bar (hopping)
+2026-11-26T03:08:00.251|2366.7 note hop to in_lizzies_bar: 1915 m at 40 m/s (~48 s)
+2026-11-26T03:08:48.057|2414.7 location 5 in_lizzies_bar (settling 45 s)
+2026-11-26T03:09:32.995|2459.7 note at in_lizzies_bar: player -1188.9 1566.2 22.9
+2026-11-26T03:09:32.997|2459.7 shot p0_005_world_in_lizzies_bar
+2026-11-26T03:09:38.633|2465.2 measuring L5_p1_001_baseline_Bloom
+2026-11-26T03:09:46.668|2473.3 shot L5_p1_001_baseline_Bloom
+2026-11-26T03:09:49.322|2475.8 note applied toggle:Bloom=true -> engine now true
+2026-11-26T03:09:52.296|2478.8 measuring L5_p1_001_variant_Bloom
+2026-11-26T03:10:00.321|2486.8 shot L5_p1_001_variant_Bloom
+2026-11-26T03:10:05.494|2492.3 measuring L5_p1_002_baseline_VolumetricFog
+2026-11-26T03:10:13.544|2500.3 shot L5_p1_002_baseline_VolumetricFog
+2026-11-26T03:10:16.199|2502.8 note applied toggle:VolumetricFog=false -> engine now false
+2026-11-26T03:10:19.176|2505.8 measuring L5_p1_002_variant_VolumetricFog
+2026-11-26T03:10:27.263|2513.9 shot L5_p1_002_variant_VolumetricFog
+2026-11-26T03:10:32.935|2519.4 measuring L5_p1_003_baseline_ScreenSpaceReflection
+2026-11-26T03:10:40.564|2527.4 shot L5_p1_003_baseline_ScreenSpaceReflection
+2026-11-26T03:10:43.224|2529.9 note applied toggle:ScreenSpaceReflection=false -> engine now false
+2026-11-26T03:10:46.199|2532.9 measuring L5_p1_003_variant_ScreenSpaceReflection
+2026-11-26T03:10:54.232|2540.9 shot L5_p1_003_variant_ScreenSpaceReflection
+2026-11-26T03:10:59.918|2546.4 measuring L5_p1_004_baseline_GlobalIllumination
+2026-11-26T03:11:07.970|2554.5 shot L5_p1_004_baseline_GlobalIllumination
+2026-11-26T03:11:10.273|2557.0 note applied toggle:GlobalIllumination=false -> engine now false
+2026-11-26T03:11:13.245|2560.0 measuring L5_p1_004_variant_GlobalIllumination
+2026-11-26T03:11:21.315|2568.0 shot L5_p1_004_variant_GlobalIllumination
+2026-11-26T03:11:26.937|2573.5 measuring L5_p1_005_baseline_LocalShadows
+2026-11-26T03:11:34.971|2581.5 shot L5_p1_005_baseline_LocalShadows
+2026-11-26T03:11:37.269|2584.0 note applied toggle:LocalShadows=false -> engine now false
+2026-11-26T03:11:40.244|2587.0 measuring L5_p1_005_variant_LocalShadows
+2026-11-26T03:11:48.306|2595.1 shot L5_p1_005_variant_LocalShadows
+2026-11-26T03:11:54.035|2600.6 measuring L5_p1_006_baseline_CascadeShadows
+2026-11-26T03:12:02.095|2608.6 shot L5_p1_006_baseline_CascadeShadows
+2026-11-26T03:12:04.387|2611.1 note applied toggle:CascadeShadows=false -> engine now false
+2026-11-26T03:12:07.345|2614.1 measuring L5_p1_006_variant_CascadeShadows
+2026-11-26T03:12:15.402|2622.2 shot L5_p1_006_variant_CascadeShadows
+2026-11-26T03:12:21.053|2627.7 measuring L5_p1_007_baseline_DistantShadows
+2026-11-26T03:12:29.107|2635.7 shot L5_p1_007_baseline_DistantShadows
+2026-11-26T03:12:31.782|2638.2 note applied toggle:DistantShadows=false -> engine now false
+2026-11-26T03:12:34.746|2641.2 measuring L5_p1_007_variant_DistantShadows
+2026-11-26T03:12:42.380|2649.2 shot L5_p1_007_variant_DistantShadows
+2026-11-26T03:12:48.029|2654.7 measuring L5_p1_008_baseline_SSAO
+2026-11-26T03:12:56.053|2662.7 shot L5_p1_008_baseline_SSAO
+2026-11-26T03:12:58.725|2665.3 note applied toggle:SSAO=false -> engine now false
+2026-11-26T03:13:01.684|2668.3 measuring L5_p1_008_variant_SSAO
+2026-11-26T03:13:09.714|2676.3 shot L5_p1_008_variant_SSAO
+2026-11-26T03:13:14.959|2681.8 measuring L5_p1_009_baseline_VolumetricClouds
+2026-11-26T03:13:23.020|2689.8 shot L5_p1_009_baseline_VolumetricClouds
+2026-11-26T03:13:25.664|2692.3 note applied toggle:VolumetricClouds=false -> engine now false
+2026-11-26T03:13:28.636|2695.3 measuring L5_p1_009_variant_VolumetricClouds
+2026-11-26T03:13:36.685|2703.3 shot L5_p1_009_variant_VolumetricClouds
+2026-11-26T03:13:42.328|2708.8 measuring L5_p1_010_baseline_Hair
+2026-11-26T03:13:50.428|2716.9 shot L5_p1_010_baseline_Hair
+2026-11-26T03:13:52.677|2719.4 note applied toggle:Hair=true -> engine now true
+2026-11-26T03:13:55.663|2722.4 measuring L5_p1_010_variant_Hair
+2026-11-26T03:14:03.711|2730.4 shot L5_p1_010_variant_Hair
+2026-11-26T03:14:09.380|2735.9 measuring L5_p2_010_baseline_Hair
+2026-11-26T03:14:20.872|2747.5 measuring L5_p2_010_variant_Hair
+2026-11-26T03:14:32.334|2759.2 measuring L5_p2_009_baseline_VolumetricClouds
+2026-11-26T03:14:44.233|2770.8 measuring L5_p2_009_variant_VolumetricClouds
+2026-11-26T03:14:55.639|2782.4 measuring L5_p2_008_baseline_SSAO
+2026-11-26T03:15:07.528|2794.1 measuring L5_p2_008_variant_SSAO
+2026-11-26T03:15:18.990|2805.7 measuring L5_p2_007_baseline_DistantShadows
+2026-11-26T03:15:30.803|2817.3 measuring L5_p2_007_variant_DistantShadows
+2026-11-26T03:15:42.232|2829.0 measuring L5_p2_006_baseline_CascadeShadows
+2026-11-26T03:15:54.134|2840.6 measuring L5_p2_006_variant_CascadeShadows
+2026-11-26T03:16:05.565|2852.2 measuring L5_p2_005_baseline_LocalShadows
+2026-11-26T03:16:17.391|2863.8 measuring L5_p2_005_variant_LocalShadows
+2026-11-26T03:16:28.822|2875.5 measuring L5_p2_004_baseline_GlobalIllumination
+2026-11-26T03:16:40.276|2887.1 measuring L5_p2_004_variant_GlobalIllumination
+2026-11-26T03:16:52.138|2898.7 measuring L5_p2_003_baseline_ScreenSpaceReflection
+2026-11-26T03:17:03.565|2910.3 measuring L5_p2_003_variant_ScreenSpaceReflection
+2026-11-26T03:17:15.425|2921.9 measuring L5_p2_002_baseline_VolumetricFog
+2026-11-26T03:17:26.874|2933.6 measuring L5_p2_002_variant_VolumetricFog
+2026-11-26T03:17:38.788|2945.2 measuring L5_p2_001_baseline_Bloom
+2026-11-26T03:17:50.242|2956.8 measuring L5_p2_001_variant_Bloom
+2026-11-26T03:18:01.713|2968.5 measuring L5_p2_000_baseline_final
+2026-11-26T03:18:10.634|2977.1 location 6 kb_kabuki_market_ft (hopping)
+2026-11-26T03:18:10.636|2977.1 note hop to kb_kabuki_market_ft: 445 m at 40 m/s (~11 s)
+2026-11-26T03:18:21.448|2988.2 location 6 kb_kabuki_market_ft (settling 45 s)
+2026-11-26T03:19:06.701|3033.2 note at kb_kabuki_market_ft: player -1159.1 2010.5 12.1
+2026-11-26T03:19:06.704|3033.2 shot p0_006_world_kb_kabuki_market_ft
+2026-11-26T03:19:12.135|3038.7 measuring L6_p1_001_baseline_Bloom
+2026-11-26T03:19:20.228|3046.8 shot L6_p1_001_baseline_Bloom
+2026-11-26T03:19:22.680|3049.3 note applied toggle:Bloom=true -> engine now true
+2026-11-26T03:19:25.668|3052.3 measuring L6_p1_001_variant_Bloom
+2026-11-26T03:19:33.768|3060.3 shot L6_p1_001_variant_Bloom
+2026-11-26T03:19:39.205|3065.8 measuring L6_p1_002_baseline_VolumetricFog
+2026-11-26T03:19:47.293|3073.8 shot L6_p1_002_baseline_VolumetricFog
+2026-11-26T03:19:49.730|3076.4 note applied toggle:VolumetricFog=false -> engine now false
+2026-11-26T03:19:52.739|3079.4 measuring L6_p1_002_variant_VolumetricFog
+2026-11-26T03:20:00.858|3087.4 shot L6_p1_002_variant_VolumetricFog
+2026-11-26T03:20:06.404|3092.9 measuring L6_p1_003_baseline_ScreenSpaceReflection
+2026-11-26T03:20:14.080|3100.9 shot L6_p1_003_baseline_ScreenSpaceReflection
+2026-11-26T03:20:17.001|3103.4 note applied toggle:ScreenSpaceReflection=false -> engine now false
+2026-11-26T03:20:20.018|3106.4 measuring L6_p1_003_variant_ScreenSpaceReflection
+2026-11-26T03:20:27.707|3114.4 shot L6_p1_003_variant_ScreenSpaceReflection
+2026-11-26T03:20:33.156|3120.0 measuring L6_p1_004_baseline_GlobalIllumination
+2026-11-26T03:20:41.272|3128.0 shot L6_p1_004_baseline_GlobalIllumination
+2026-11-26T03:20:43.756|3130.5 note applied toggle:GlobalIllumination=false -> engine now false
+2026-11-26T03:20:46.756|3133.5 measuring L6_p1_004_variant_GlobalIllumination
+2026-11-26T03:20:54.925|3141.5 shot L6_p1_004_variant_GlobalIllumination
+2026-11-26T03:21:00.340|3147.0 measuring L6_p1_005_baseline_LocalShadows
+2026-11-26T03:21:08.410|3155.1 shot L6_p1_005_baseline_LocalShadows
+2026-11-26T03:21:10.842|3157.6 note applied toggle:LocalShadows=false -> engine now false
+2026-11-26T03:21:13.840|3160.6 measuring L6_p1_005_variant_LocalShadows
+2026-11-26T03:21:21.942|3168.6 shot L6_p1_005_variant_LocalShadows
+2026-11-26T03:21:27.431|3174.1 measuring L6_p1_006_baseline_CascadeShadows
+2026-11-26T03:21:35.542|3182.1 shot L6_p1_006_baseline_CascadeShadows
+2026-11-26T03:21:37.966|3184.6 note applied toggle:CascadeShadows=false -> engine now false
+2026-11-26T03:21:40.944|3187.6 measuring L6_p1_006_variant_CascadeShadows
+2026-11-26T03:21:49.072|3195.6 shot L6_p1_006_variant_CascadeShadows
+2026-11-26T03:21:54.437|3201.2 measuring L6_p1_007_baseline_DistantShadows
+2026-11-26T03:22:02.535|3209.2 shot L6_p1_007_baseline_DistantShadows
+2026-11-26T03:22:05.194|3211.7 note applied toggle:DistantShadows=false -> engine now false
+2026-11-26T03:22:08.186|3214.7 measuring L6_p1_007_variant_DistantShadows
+2026-11-26T03:22:16.296|3222.8 shot L6_p1_007_variant_DistantShadows
+2026-11-26T03:22:21.760|3228.3 measuring L6_p1_008_baseline_SSAO
+2026-11-26T03:22:29.453|3236.3 shot L6_p1_008_baseline_SSAO
+2026-11-26T03:22:32.308|3238.8 note applied toggle:SSAO=false -> engine now false
+2026-11-26T03:22:35.305|3241.8 measuring L6_p1_008_variant_SSAO
+2026-11-26T03:22:42.990|3249.8 shot L6_p1_008_variant_SSAO
+2026-11-26T03:22:48.858|3255.3 measuring L6_p1_009_baseline_VolumetricClouds
+2026-11-26T03:22:56.515|3263.3 shot L6_p1_009_baseline_VolumetricClouds
+2026-11-26T03:22:59.001|3265.8 note applied toggle:VolumetricClouds=false -> engine now false
+2026-11-26T03:23:02.419|3268.8 measuring L6_p1_009_variant_VolumetricClouds
+2026-11-26T03:23:10.133|3276.9 shot L6_p1_009_variant_VolumetricClouds
+2026-11-26T03:23:15.584|3282.4 measuring L6_p1_010_baseline_Hair
+2026-11-26T03:23:23.686|3290.4 shot L6_p1_010_baseline_Hair
+2026-11-26T03:23:26.129|3292.9 note applied toggle:Hair=true -> engine now true
+2026-11-26T03:23:29.141|3295.9 measuring L6_p1_010_variant_Hair
+2026-11-26T03:23:37.260|3303.9 shot L6_p1_010_variant_Hair
+2026-11-26T03:23:42.699|3309.4 measuring L6_p2_010_baseline_Hair
+2026-11-26T03:23:54.660|3321.1 measuring L6_p2_010_variant_Hair
+2026-11-26T03:24:06.185|3332.7 measuring L6_p2_009_baseline_VolumetricClouds
+2026-11-26T03:24:17.762|3344.3 measuring L6_p2_009_variant_VolumetricClouds
+2026-11-26T03:24:29.303|3355.9 measuring L6_p2_008_baseline_SSAO
+2026-11-26T03:24:40.847|3367.6 measuring L6_p2_008_variant_SSAO
+2026-11-26T03:24:52.404|3379.2 measuring L6_p2_007_baseline_DistantShadows
+2026-11-26T03:25:04.369|3390.8 measuring L6_p2_007_variant_DistantShadows
+2026-11-26T03:25:15.889|3402.4 measuring L6_p2_006_baseline_CascadeShadows
+2026-11-26T03:25:27.444|3414.1 measuring L6_p2_006_variant_CascadeShadows
+2026-11-26T03:25:38.907|3425.7 measuring L6_p2_005_baseline_LocalShadows
+2026-11-26T03:25:50.815|3437.3 measuring L6_p2_005_variant_LocalShadows
+2026-11-26T03:26:02.371|3449.0 measuring L6_p2_004_baseline_GlobalIllumination
+2026-11-26T03:26:13.934|3460.6 measuring L6_p2_004_variant_GlobalIllumination
+2026-11-26T03:26:25.452|3472.2 measuring L6_p2_003_baseline_ScreenSpaceReflection
+2026-11-26T03:26:36.981|3483.8 measuring L6_p2_003_variant_ScreenSpaceReflection
+2026-11-26T03:26:48.927|3495.5 measuring L6_p2_002_baseline_VolumetricFog
+2026-11-26T03:27:00.477|3507.1 measuring L6_p2_002_variant_VolumetricFog
+2026-11-26T03:27:12.068|3518.7 measuring L6_p2_001_baseline_Bloom
+2026-11-26T03:27:23.606|3530.3 measuring L6_p2_001_variant_Bloom
+2026-11-26T03:27:35.200|3542.0 measuring L6_p2_000_baseline_final
+2026-11-26T03:27:43.769|3550.6 location 7 dt_eden_plaza (hopping)
+2026-11-26T03:27:43.771|3550.6 note hop to dt_eden_plaza: 4555 m at 40 m/s (~114 s)
+2026-11-26T03:29:37.836|3664.5 location 7 dt_eden_plaza (settling 45 s)
+2026-11-26T03:30:22.928|3709.5 note at dt_eden_plaza: player -1693.0 -2513.3 39.7
+2026-11-26T03:30:22.930|3709.5 shot p0_007_world_dt_eden_plaza
+2026-11-26T03:30:28.637|3715.1 measuring L7_p1_001_baseline_Bloom
+2026-11-26T03:30:36.296|3723.1 shot L7_p1_001_baseline_Bloom
+2026-11-26T03:30:39.066|3725.6 note applied toggle:Bloom=true -> engine now true
+2026-11-26T03:30:42.060|3728.6 measuring L7_p1_001_variant_Bloom
+2026-11-26T03:30:50.133|3736.6 shot L7_p1_001_variant_Bloom
+2026-11-26T03:30:55.464|3742.1 measuring L7_p1_002_baseline_VolumetricFog
+2026-11-26T03:31:03.555|3750.1 shot L7_p1_002_baseline_VolumetricFog
+2026-11-26T03:31:05.869|3752.6 note applied toggle:VolumetricFog=false -> engine now false
+2026-11-26T03:31:08.866|3755.6 measuring L7_p1_002_variant_VolumetricFog
+2026-11-26T03:31:16.934|3763.7 shot L7_p1_002_variant_VolumetricFog
+2026-11-26T03:31:22.687|3769.2 measuring L7_p1_003_baseline_ScreenSpaceReflection
+2026-11-26T03:31:30.365|3777.2 shot L7_p1_003_baseline_ScreenSpaceReflection
+2026-11-26T03:31:33.135|3779.7 note applied toggle:ScreenSpaceReflection=false -> engine now false
+2026-11-26T03:31:36.120|3782.7 measuring L7_p1_003_variant_ScreenSpaceReflection
+2026-11-26T03:31:44.225|3790.7 shot L7_p1_003_variant_ScreenSpaceReflection
+2026-11-26T03:31:49.599|3796.2 measuring L7_p1_004_baseline_GlobalIllumination
+2026-11-26T03:31:57.667|3804.2 shot L7_p1_004_baseline_GlobalIllumination
+2026-11-26T03:31:59.973|3806.8 note applied toggle:GlobalIllumination=false -> engine now false
+2026-11-26T03:32:02.949|3809.8 measuring L7_p1_004_variant_GlobalIllumination
+2026-11-26T03:32:11.038|3817.8 shot L7_p1_004_variant_GlobalIllumination
+2026-11-26T03:32:16.864|3823.3 measuring L7_p1_005_baseline_LocalShadows
+2026-11-26T03:32:24.528|3831.3 shot L7_p1_005_baseline_LocalShadows
+2026-11-26T03:32:27.358|3833.8 note applied toggle:LocalShadows=false -> engine now false
+2026-11-26T03:32:30.335|3836.8 measuring L7_p1_005_variant_LocalShadows
+2026-11-26T03:32:38.426|3844.8 shot L7_p1_005_variant_LocalShadows
+2026-11-26T03:32:43.751|3850.4 measuring L7_p1_006_baseline_CascadeShadows
+2026-11-26T03:32:51.824|3858.4 shot L7_p1_006_baseline_CascadeShadows
+2026-11-26T03:32:54.148|3860.9 note applied toggle:CascadeShadows=false -> engine now false
+2026-11-26T03:32:57.108|3863.9 measuring L7_p1_006_variant_CascadeShadows
+2026-11-26T03:33:05.181|3871.9 shot L7_p1_006_variant_CascadeShadows
+2026-11-26T03:33:10.870|3877.5 measuring L7_p1_007_baseline_DistantShadows
+2026-11-26T03:33:18.944|3885.5 shot L7_p1_007_baseline_DistantShadows
+2026-11-26T03:33:21.294|3888.0 note applied toggle:DistantShadows=false -> engine now false
+2026-11-26T03:33:24.289|3891.0 measuring L7_p1_007_variant_DistantShadows
+2026-11-26T03:33:32.352|3899.0 shot L7_p1_007_variant_DistantShadows
+2026-11-26T03:33:38.100|3904.6 measuring L7_p1_008_baseline_SSAO
+2026-11-26T03:33:45.794|3912.6 shot L7_p1_008_baseline_SSAO
+2026-11-26T03:33:48.606|3915.1 note applied toggle:SSAO=false -> engine now false
+2026-11-26T03:33:51.586|3918.1 measuring L7_p1_008_variant_SSAO
+2026-11-26T03:33:59.679|3926.1 shot L7_p1_008_variant_SSAO
+2026-11-26T03:34:05.005|3931.6 measuring L7_p1_009_baseline_VolumetricClouds
+2026-11-26T03:34:13.102|3939.7 shot L7_p1_009_baseline_VolumetricClouds
+2026-11-26T03:34:15.437|3942.2 note applied toggle:VolumetricClouds=false -> engine now false
+2026-11-26T03:34:18.427|3945.2 measuring L7_p1_009_variant_VolumetricClouds
+2026-11-26T03:34:26.508|3953.2 shot L7_p1_009_variant_VolumetricClouds
+2026-11-26T03:34:32.248|3958.7 measuring L7_p1_010_baseline_Hair
+2026-11-26T03:34:39.923|3966.7 shot L7_p1_010_baseline_Hair
+2026-11-26T03:34:42.707|3969.2 note applied toggle:Hair=true -> engine now true
+2026-11-26T03:34:45.667|3972.2 measuring L7_p1_010_variant_Hair
+2026-11-26T03:34:53.738|3980.2 shot L7_p1_010_variant_Hair
+2026-11-26T03:34:59.055|3985.8 measuring L7_p2_010_baseline_Hair
+2026-11-26T03:35:10.960|3997.4 measuring L7_p2_010_variant_Hair
+2026-11-26T03:35:22.464|4009.0 measuring L7_p2_009_baseline_VolumetricClouds
+2026-11-26T03:35:33.931|4020.7 measuring L7_p2_009_variant_VolumetricClouds
+2026-11-26T03:35:45.834|4032.3 measuring L7_p2_008_baseline_SSAO
+2026-11-26T03:35:57.331|4043.9 measuring L7_p2_008_variant_SSAO
+2026-11-26T03:36:08.873|4055.5 measuring L7_p2_007_baseline_DistantShadows
+2026-11-26T03:36:20.375|4067.2 measuring L7_p2_007_variant_DistantShadows
+2026-11-26T03:36:32.286|4078.8 measuring L7_p2_006_baseline_CascadeShadows
+2026-11-26T03:36:43.783|4090.4 measuring L7_p2_006_variant_CascadeShadows
+2026-11-26T03:36:55.275|4102.1 measuring L7_p2_005_baseline_LocalShadows
+2026-11-26T03:37:07.118|4113.7 measuring L7_p2_005_variant_LocalShadows
+2026-11-26T03:37:18.607|4125.3 measuring L7_p2_004_baseline_GlobalIllumination
+2026-11-26T03:37:30.512|4137.0 measuring L7_p2_004_variant_GlobalIllumination
+2026-11-26T03:37:42.003|4148.6 measuring L7_p2_003_baseline_ScreenSpaceReflection
+2026-11-26T03:37:53.558|4160.3 measuring L7_p2_003_variant_ScreenSpaceReflection
+2026-11-26T03:38:05.056|4171.9 measuring L7_p2_002_baseline_VolumetricFog
+2026-11-26T03:38:17.017|4183.5 measuring L7_p2_002_variant_VolumetricFog
+2026-11-26T03:38:28.518|4195.1 measuring L7_p2_001_baseline_Bloom
+2026-11-26T03:38:40.013|4206.8 measuring L7_p2_001_variant_Bloom
+2026-11-26T03:38:51.951|4218.4 measuring L7_p2_000_baseline_final
+2026-11-26T03:39:00.494|4227.0 location 8 bl_sunset_motel_ext (hopping)
+2026-11-26T03:39:00.498|4227.0 note hop to bl_sunset_motel_ext: 3779 m at 40 m/s (~94 s)
+2026-11-26T03:40:35.034|4321.6 location 8 bl_sunset_motel_ext (settling 45 s)
+2026-11-26T03:41:20.052|4366.6 note at bl_sunset_motel_ext: player 1659.9 -769.4 49.9
+2026-11-26T03:41:20.053|4366.6 shot p0_008_world_bl_sunset_motel_ext
+2026-11-26T03:41:25.351|4372.1 measuring L8_p1_001_baseline_Bloom
+2026-11-26T03:41:33.421|4380.2 shot L8_p1_001_baseline_Bloom
+2026-11-26T03:41:36.086|4382.7 note applied toggle:Bloom=true -> engine now true
+2026-11-26T03:41:39.065|4385.7 measuring L8_p1_001_variant_Bloom
+2026-11-26T03:41:47.156|4393.7 shot L8_p1_001_variant_Bloom
+2026-11-26T03:41:52.401|4399.2 measuring L8_p1_002_baseline_VolumetricFog
+2026-11-26T03:42:00.482|4407.2 shot L8_p1_002_baseline_VolumetricFog
+2026-11-26T03:42:03.192|4409.7 note applied toggle:VolumetricFog=false -> engine now false
+2026-11-26T03:42:06.174|4412.7 measuring L8_p1_002_variant_VolumetricFog
+2026-11-26T03:42:14.268|4420.7 shot L8_p1_002_variant_VolumetricFog
+2026-11-26T03:42:19.613|4426.2 measuring L8_p1_003_baseline_ScreenSpaceReflection
+2026-11-26T03:42:27.685|4434.3 shot L8_p1_003_baseline_ScreenSpaceReflection
+2026-11-26T03:42:29.964|4436.8 note applied toggle:ScreenSpaceReflection=false -> engine now false
+2026-11-26T03:42:32.928|4439.8 measuring L8_p1_003_variant_ScreenSpaceReflection
+2026-11-26T03:42:41.020|4447.8 shot L8_p1_003_variant_ScreenSpaceReflection
+2026-11-26T03:42:46.730|4453.3 measuring L8_p1_004_baseline_GlobalIllumination
+2026-11-26T03:42:54.815|4461.3 shot L8_p1_004_baseline_GlobalIllumination
+2026-11-26T03:42:57.112|4463.8 note applied toggle:GlobalIllumination=false -> engine now false
+2026-11-26T03:43:00.088|4466.8 measuring L8_p1_004_variant_GlobalIllumination
+2026-11-26T03:43:08.154|4474.8 shot L8_p1_004_variant_GlobalIllumination
+2026-11-26T03:43:13.824|4480.4 measuring L8_p1_005_baseline_LocalShadows
+2026-11-26T03:43:21.882|4488.4 shot L8_p1_005_baseline_LocalShadows
+2026-11-26T03:43:24.159|4490.9 note applied toggle:LocalShadows=false -> engine now false
+2026-11-26T03:43:27.134|4493.9 measuring L8_p1_005_variant_LocalShadows
+2026-11-26T03:43:35.210|4501.9 shot L8_p1_005_variant_LocalShadows
+2026-11-26T03:43:40.961|4507.5 measuring L8_p1_006_baseline_CascadeShadows
+2026-11-26T03:43:49.031|4515.5 shot L8_p1_006_baseline_CascadeShadows
+2026-11-26T03:43:51.312|4518.0 note applied toggle:CascadeShadows=false -> engine now false
+2026-11-26T03:43:54.296|4521.0 measuring L8_p1_006_variant_CascadeShadows
+2026-11-26T03:44:02.394|4529.0 shot L8_p1_006_variant_CascadeShadows
+2026-11-26T03:44:08.086|4534.5 measuring L8_p1_007_baseline_DistantShadows
+2026-11-26T03:44:15.697|4542.5 shot L8_p1_007_baseline_DistantShadows
+2026-11-26T03:44:18.356|4545.0 note applied toggle:DistantShadows=false -> engine now false
+2026-11-26T03:44:21.325|4548.0 measuring L8_p1_007_variant_DistantShadows
+2026-11-26T03:44:29.423|4556.0 shot L8_p1_007_variant_DistantShadows
+2026-11-26T03:44:35.067|4561.6 measuring L8_p1_008_baseline_SSAO
+2026-11-26T03:44:43.168|4569.6 shot L8_p1_008_baseline_SSAO
+2026-11-26T03:44:45.530|4572.1 note applied toggle:SSAO=false -> engine now false
+2026-11-26T03:44:48.510|4575.1 measuring L8_p1_008_variant_SSAO
+2026-11-26T03:44:56.609|4583.1 shot L8_p1_008_variant_SSAO
+2026-11-26T03:45:01.846|4588.6 measuring L8_p1_009_baseline_VolumetricClouds
+2026-11-26T03:45:09.907|4596.7 shot L8_p1_009_baseline_VolumetricClouds
+2026-11-26T03:45:12.600|4599.2 note applied toggle:VolumetricClouds=false -> engine now false
+2026-11-26T03:45:15.610|4602.2 measuring L8_p1_009_variant_VolumetricClouds
+2026-11-26T03:45:23.659|4610.2 shot L8_p1_009_variant_VolumetricClouds
+2026-11-26T03:45:28.931|4615.7 measuring L8_p1_010_baseline_Hair
+2026-11-26T03:45:36.993|4623.7 shot L8_p1_010_baseline_Hair
+2026-11-26T03:45:39.693|4626.2 note applied toggle:Hair=true -> engine now true
+2026-11-26T03:45:42.663|4629.2 measuring L8_p1_010_variant_Hair
+2026-11-26T03:45:50.765|4637.2 shot L8_p1_010_variant_Hair
+2026-11-26T03:45:56.034|4642.7 measuring L8_p2_010_baseline_Hair
+2026-11-26T03:46:07.937|4654.4 measuring L8_p2_010_variant_Hair
+2026-11-26T03:46:19.438|4666.0 measuring L8_p2_009_baseline_VolumetricClouds
+2026-11-26T03:46:30.925|4677.6 measuring L8_p2_009_variant_VolumetricClouds
+2026-11-26T03:46:42.823|4689.2 measuring L8_p2_008_baseline_SSAO
+2026-11-26T03:46:54.299|4700.9 measuring L8_p2_008_variant_SSAO
+2026-11-26T03:47:05.786|4712.5 measuring L8_p2_007_baseline_DistantShadows
+2026-11-26T03:47:17.712|4724.2 measuring L8_p2_007_variant_DistantShadows
+2026-11-26T03:47:29.201|4735.8 measuring L8_p2_006_baseline_CascadeShadows
+2026-11-26T03:47:40.690|4747.5 measuring L8_p2_006_variant_CascadeShadows
+2026-11-26T03:47:52.599|4759.1 measuring L8_p2_005_baseline_LocalShadows
+2026-11-26T03:48:04.059|4770.8 measuring L8_p2_005_variant_LocalShadows
+2026-11-26T03:48:15.956|4782.4 measuring L8_p2_004_baseline_GlobalIllumination
+2026-11-26T03:48:27.472|4794.1 measuring L8_p2_004_variant_GlobalIllumination
+2026-11-26T03:48:38.980|4805.7 measuring L8_p2_003_baseline_ScreenSpaceReflection
+2026-11-26T03:48:50.452|4817.3 measuring L8_p2_003_variant_ScreenSpaceReflection
+2026-11-26T03:49:02.338|4828.9 measuring L8_p2_002_baseline_VolumetricFog
+2026-11-26T03:49:13.833|4840.5 measuring L8_p2_002_variant_VolumetricFog
+2026-11-26T03:49:25.324|4852.1 measuring L8_p2_001_baseline_Bloom
+2026-11-26T03:49:37.262|4863.8 measuring L8_p2_001_variant_Bloom
+2026-11-26T03:49:48.750|4875.4 measuring L8_p2_000_baseline_final
+2026-11-26T03:49:57.287|4884.1 location 9 end_save (hopping)
+2026-11-26T03:49:57.290|4884.1 note hop to end_save: 3185 m at 40 m/s (~80 s)
+2026-11-26T03:51:17.034|4963.8 location 9 end_save (settling 45 s)
+2026-11-26T03:52:02.037|5008.8 note at end_save: player -1522.3 -627.9 7.6
+2026-11-26T03:52:02.044|5008.8 shot p0_009_world_end_save
+2026-11-26T03:52:07.824|5014.3 measuring L9_p1_001_baseline_Bloom
+2026-11-26T03:52:15.917|5022.3 shot L9_p1_001_baseline_Bloom
+2026-11-26T03:52:18.315|5024.9 note applied toggle:Bloom=true -> engine now true
+2026-11-26T03:52:21.310|5027.9 measuring L9_p1_001_variant_Bloom
+2026-11-26T03:52:29.413|5035.9 shot L9_p1_001_variant_Bloom
+2026-11-26T03:52:34.761|5041.4 measuring L9_p1_002_baseline_VolumetricFog
+2026-11-26T03:52:42.893|5049.4 shot L9_p1_002_baseline_VolumetricFog
+2026-11-26T03:52:45.314|5051.9 note applied toggle:VolumetricFog=false -> engine now false
+2026-11-26T03:52:48.311|5054.9 measuring L9_p1_002_variant_VolumetricFog
+2026-11-26T03:52:56.488|5062.9 shot L9_p1_002_variant_VolumetricFog
+2026-11-26T03:53:01.817|5068.4 measuring L9_p1_003_baseline_ScreenSpaceReflection
+2026-11-26T03:53:09.927|5076.4 shot L9_p1_003_baseline_ScreenSpaceReflection
+2026-11-26T03:53:12.342|5079.0 note applied toggle:ScreenSpaceReflection=false -> engine now false
+2026-11-26T03:53:15.338|5082.0 measuring L9_p1_003_variant_ScreenSpaceReflection
+2026-11-26T03:53:23.479|5090.0 shot L9_p1_003_variant_ScreenSpaceReflection
+2026-11-26T03:53:28.902|5095.5 measuring L9_p1_004_baseline_GlobalIllumination
+2026-11-26T03:53:37.007|5103.5 shot L9_p1_004_baseline_GlobalIllumination
+2026-11-26T03:53:39.440|5106.0 note applied toggle:GlobalIllumination=false -> engine now false
+2026-11-26T03:53:42.423|5109.0 measuring L9_p1_004_variant_GlobalIllumination
+2026-11-26T03:53:50.523|5117.0 shot L9_p1_004_variant_GlobalIllumination
+2026-11-26T03:53:55.955|5122.6 measuring L9_p1_005_baseline_LocalShadows
+2026-11-26T03:54:04.080|5130.6 shot L9_p1_005_baseline_LocalShadows
+2026-11-26T03:54:06.507|5133.1 note applied toggle:LocalShadows=false -> engine now false
+2026-11-26T03:54:09.499|5136.1 measuring L9_p1_005_variant_LocalShadows
+2026-11-26T03:54:17.597|5144.1 shot L9_p1_005_variant_LocalShadows
+2026-11-26T03:54:22.919|5149.6 measuring L9_p1_006_baseline_CascadeShadows
+2026-11-26T03:54:31.045|5157.6 shot L9_p1_006_baseline_CascadeShadows
+2026-11-26T03:54:33.428|5160.1 note applied toggle:CascadeShadows=false -> engine now false
+2026-11-26T03:54:36.445|5163.1 measuring L9_p1_006_variant_CascadeShadows
+2026-11-26T03:54:44.540|5171.1 shot L9_p1_006_variant_CascadeShadows
+2026-11-26T03:54:50.279|5176.7 measuring L9_p1_007_baseline_DistantShadows
+2026-11-26T03:54:57.937|5184.8 shot L9_p1_007_baseline_DistantShadows
+2026-11-26T03:55:00.584|5187.3 note applied toggle:DistantShadows=false -> engine now false
+2026-11-26T03:55:03.585|5190.3 measuring L9_p1_007_variant_DistantShadows
+2026-11-26T03:55:11.709|5198.3 shot L9_p1_007_variant_DistantShadows
+2026-11-26T03:55:17.065|5203.8 measuring L9_p1_008_baseline_SSAO
+2026-11-26T03:55:25.149|5211.8 shot L9_p1_008_baseline_SSAO
+2026-11-26T03:55:27.640|5214.3 note applied toggle:SSAO=false -> engine now false
+2026-11-26T03:55:30.613|5217.3 measuring L9_p1_008_variant_SSAO
+2026-11-26T03:55:38.701|5225.3 shot L9_p1_008_variant_SSAO
+2026-11-26T03:55:44.049|5230.9 measuring L9_p1_009_baseline_VolumetricClouds
+2026-11-26T03:55:52.185|5238.9 shot L9_p1_009_baseline_VolumetricClouds
+2026-11-26T03:55:54.954|5241.4 note applied toggle:VolumetricClouds=false -> engine now false
+2026-11-26T03:55:57.943|5244.4 measuring L9_p1_009_variant_VolumetricClouds
+2026-11-26T03:56:05.642|5252.4 shot L9_p1_009_variant_VolumetricClouds
+2026-11-26T03:56:11.469|5257.9 measuring L9_p1_010_baseline_Hair
+2026-11-26T03:56:19.131|5265.9 shot L9_p1_010_baseline_Hair
+2026-11-26T03:56:21.923|5268.4 note applied toggle:Hair=true -> engine now true
+2026-11-26T03:56:24.888|5271.4 measuring L9_p1_010_variant_Hair
+2026-11-26T03:56:32.608|5279.4 shot L9_p1_010_variant_Hair
+2026-11-26T03:56:38.380|5285.0 measuring L9_p2_010_baseline_Hair
+2026-11-26T03:56:49.917|5296.6 measuring L9_p2_010_variant_Hair
+2026-11-26T03:57:01.470|5308.2 measuring L9_p2_009_baseline_VolumetricClouds
+2026-11-26T03:57:13.417|5319.8 measuring L9_p2_009_variant_VolumetricClouds
+2026-11-26T03:57:24.934|5331.5 measuring L9_p2_008_baseline_SSAO
+2026-11-26T03:57:36.511|5343.1 measuring L9_p2_008_variant_SSAO
+2026-11-26T03:57:48.025|5354.7 measuring L9_p2_007_baseline_DistantShadows
+2026-11-26T03:57:59.591|5366.3 measuring L9_p2_007_variant_DistantShadows
+2026-11-26T03:58:11.162|5378.0 measuring L9_p2_006_baseline_CascadeShadows
+2026-11-26T03:58:23.103|5389.6 measuring L9_p2_006_variant_CascadeShadows
+2026-11-26T03:58:34.614|5401.2 measuring L9_p2_005_baseline_LocalShadows
+2026-11-26T03:58:46.156|5412.9 measuring L9_p2_005_variant_LocalShadows
+2026-11-26T03:58:57.712|5424.5 measuring L9_p2_004_baseline_GlobalIllumination
+2026-11-26T03:59:09.675|5436.1 measuring L9_p2_004_variant_GlobalIllumination
+2026-11-26T03:59:21.266|5447.8 measuring L9_p2_003_baseline_ScreenSpaceReflection
+2026-11-26T03:59:32.821|5459.4 measuring L9_p2_003_variant_ScreenSpaceReflection
+2026-11-26T03:59:44.373|5471.1 measuring L9_p2_002_baseline_VolumetricFog
+2026-11-26T03:59:55.926|5482.7 measuring L9_p2_002_variant_VolumetricFog
+2026-11-26T04:00:07.916|5494.4 measuring L9_p2_001_baseline_Bloom
+2026-11-26T04:00:19.555|5506.0 measuring L9_p2_001_variant_Bloom
+2026-11-26T04:00:31.198|5517.6 measuring L9_p2_000_baseline_final
+2026-11-26T04:00:39.807|5526.2 sweep_done 378 blocks

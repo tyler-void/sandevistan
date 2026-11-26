@@ -1,0 +1,2 @@
+# screenshot-only run: one placebo block (DLSS indicator / overlay readings, not a measurement)
+toggle|Developer/FeatureToggles|Bloom|true

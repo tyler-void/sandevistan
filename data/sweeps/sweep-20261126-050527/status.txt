@@ -1,0 +1,190 @@
+0.0 armed run=sweep-20261126-050527
+0.0 note sweep plan: 2 variants, 1 passes, measure 8 s
+0.1 note saves offered: AutoSave-17,AutoSave-16,AutoSave-15,AutoSave-14,AutoSave-13,AutoSave-12,AutoSave-11,AutoSave-10,AutoSave-9,AutoSave-8,AutoSave-7,AutoSave-6,AutoSave-5,AutoSave-4,AutoSave-2,AutoSave-1,AutoSave-0,AutoSave-3,AutoSave-19,AutoSave-18,ManualSave-5,ManualSave-3,ManualSave-1,ManualSave-2,ManualSave-0
+0.1 loading_save ManualSave-3 (index 21)
+2.1 note load call issued: LoadModdedSave(21)
+7.0 in_world settling 30 s
+37.0 note time lock: GetGameTimeStamp=5493959.5
+37.0 note loading-screen detector self-check: nothing detected in gameplay (ok)
+37.0 sweep_begin 2 variants, 10 location(s)
+37.0 location 1 start_save (hopping)
+37.0 measuring L1_hop_start_save
+37.0 note hop to start_save: 0 m at 20 m/s (~0 s)
+37.1 location 1 start_save (settling 30 s)
+67.1 note at start_save: player -1522.3 -627.9 7.6
+67.1 shot p0_001_world_start_save
+72.6 measuring L1_p1_001_baseline_Bloom
+80.6 shot L1_p1_001_baseline_Bloom
+83.1 note applied toggle:Bloom=true -> engine now true
+86.1 measuring L1_p1_001_variant_Bloom
+94.1 shot L1_p1_001_variant_Bloom
+99.6 measuring L1_p1_002_baseline_Hair
+107.6 shot L1_p1_002_baseline_Hair
+110.1 note applied toggle:Hair=true -> engine now true
+113.1 measuring L1_p1_002_variant_Hair
+121.1 shot L1_p1_002_variant_Hair
+126.7 measuring L1_p1_000_baseline_final
+134.7 shot L1_p1_000_baseline_final
+137.2 location 2 jp_jigjig_street (hopping)
+137.2 measuring L2_hop_jp_jigjig_street
+137.2 note hop to jp_jigjig_street: 1727 m at 20 m/s (~86 s)
+223.6 location 2 jp_jigjig_street (settling 30 s)
+253.6 note at jp_jigjig_street: player -641.4 858.1 18.9
+253.6 shot p0_002_world_jp_jigjig_street
+259.1 measuring L2_p1_001_baseline_Bloom
+267.2 shot L2_p1_001_baseline_Bloom
+269.7 note applied toggle:Bloom=true -> engine now true
+272.7 measuring L2_p1_001_variant_Bloom
+280.7 shot L2_p1_001_variant_Bloom
+286.2 measuring L2_p1_002_baseline_Hair
+294.2 shot L2_p1_002_baseline_Hair
+296.7 note applied toggle:Hair=true -> engine now true
+299.7 measuring L2_p1_002_variant_Hair
+307.7 shot L2_p1_002_variant_Hair
+313.3 measuring L2_p1_000_baseline_final
+321.3 shot L2_p1_000_baseline_final
+323.8 location 3 kb_kabuki_market_ft (hopping)
+323.8 measuring L3_hop_kb_kabuki_market_ft
+323.8 note hop to kb_kabuki_market_ft: 1263 m at 20 m/s (~63 s)
+387.0 location 3 kb_kabuki_market_ft (settling 30 s)
+417.0 note at kb_kabuki_market_ft: player -1159.1 2010.5 12.1
+417.0 shot p0_003_world_kb_kabuki_market_ft
+422.5 measuring L3_p1_001_baseline_Bloom
+430.5 shot L3_p1_001_baseline_Bloom
+433.0 note applied toggle:Bloom=true -> engine now true
+436.0 measuring L3_p1_001_variant_Bloom
+444.1 shot L3_p1_001_variant_Bloom
+449.6 measuring L3_p1_002_baseline_Hair
+457.6 shot L3_p1_002_baseline_Hair
+460.1 note applied toggle:Hair=true -> engine now true
+463.1 measuring L3_p1_002_variant_Hair
+471.1 shot L3_p1_002_variant_Hair
+476.6 measuring L3_p1_000_baseline_final
+484.6 shot L3_p1_000_baseline_final
+487.2 location 4 dt_eden_plaza (hopping)
+487.2 measuring L4_hop_dt_eden_plaza
+487.2 note hop to dt_eden_plaza: 4555 m at 20 m/s (~228 s)
+714.9 location 4 dt_eden_plaza (settling 30 s)
+744.9 note at dt_eden_plaza: player -1693.0 -2513.3 39.7
+744.9 shot p0_004_world_dt_eden_plaza
+750.4 measuring L4_p1_001_baseline_Bloom
+758.5 shot L4_p1_001_baseline_Bloom
+761.0 note applied toggle:Bloom=true -> engine now true
+764.0 measuring L4_p1_001_variant_Bloom
+772.0 shot L4_p1_001_variant_Bloom
+777.5 measuring L4_p1_002_baseline_Hair
+785.5 shot L4_p1_002_baseline_Hair
+788.0 note applied toggle:Hair=true -> engine now true
+791.0 measuring L4_p1_002_variant_Hair
+799.1 shot L4_p1_002_variant_Hair
+804.6 measuring L4_p1_000_baseline_final
+812.6 shot L4_p1_000_baseline_final
+815.1 location 5 bl_sunset_motel_ext (hopping)
+815.1 measuring L5_hop_bl_sunset_motel_ext
+815.1 note hop to bl_sunset_motel_ext: 3779 m at 20 m/s (~189 s)
+1004.3 location 5 bl_sunset_motel_ext (settling 30 s)
+1034.3 note at bl_sunset_motel_ext: player 1659.9 -769.4 49.9
+1034.3 shot p0_005_world_bl_sunset_motel_ext
+1039.8 measuring L5_p1_001_baseline_Bloom
+1047.8 shot L5_p1_001_baseline_Bloom
+1050.3 note applied toggle:Bloom=true -> engine now true
+1053.3 measuring L5_p1_001_variant_Bloom
+1061.3 shot L5_p1_001_variant_Bloom
+1066.8 measuring L5_p1_002_baseline_Hair
+1074.8 shot L5_p1_002_baseline_Hair
+1077.4 note applied toggle:Hair=true -> engine now true
+1080.4 measuring L5_p1_002_variant_Hair
+1088.4 shot L5_p1_002_variant_Hair
+1093.9 measuring L5_p1_000_baseline_final
+1101.9 shot L5_p1_000_baseline_final
+1104.4 location 6 jp_jigjig_street_2 (hopping)
+1104.4 measuring L6_hop_jp_jigjig_street_2
+1104.4 note hop to jp_jigjig_street_2: 2819 m at 20 m/s (~141 s)
+1245.4 location 6 jp_jigjig_street_2 (settling 30 s)
+1275.4 note at jp_jigjig_street_2: player -641.4 858.1 18.9
+1275.4 shot p0_006_world_jp_jigjig_street_2
+1280.9 measuring L6_p1_001_baseline_Bloom
+1288.9 shot L6_p1_001_baseline_Bloom
+1291.4 note applied toggle:Bloom=true -> engine now true
+1294.4 measuring L6_p1_001_variant_Bloom
+1302.4 shot L6_p1_001_variant_Bloom
+1308.0 measuring L6_p1_002_baseline_Hair
+1316.0 shot L6_p1_002_baseline_Hair
+1318.5 note applied toggle:Hair=true -> engine now true
+1321.5 measuring L6_p1_002_variant_Hair
+1329.5 shot L6_p1_002_variant_Hair
+1335.0 measuring L6_p1_000_baseline_final
+1343.0 shot L6_p1_000_baseline_final
+1345.6 location 7 kb_kabuki_market_ft_2 (hopping)
+1345.6 measuring L7_hop_kb_kabuki_market_ft_2
+1345.6 note hop to kb_kabuki_market_ft_2: 1263 m at 20 m/s (~63 s)
+1408.7 location 7 kb_kabuki_market_ft_2 (settling 30 s)
+1438.7 note at kb_kabuki_market_ft_2: player -1159.1 2010.5 12.1
+1438.7 shot p0_007_world_kb_kabuki_market_ft_2
+1444.3 measuring L7_p1_001_baseline_Bloom
+1452.3 shot L7_p1_001_baseline_Bloom
+1454.8 note applied toggle:Bloom=true -> engine now true
+1457.8 measuring L7_p1_001_variant_Bloom
+1465.8 shot L7_p1_001_variant_Bloom
+1471.3 measuring L7_p1_002_baseline_Hair
+1479.3 shot L7_p1_002_baseline_Hair
+1481.8 note applied toggle:Hair=true -> engine now true
+1484.9 measuring L7_p1_002_variant_Hair
+1492.9 shot L7_p1_002_variant_Hair
+1498.4 measuring L7_p1_000_baseline_final
+1506.4 shot L7_p1_000_baseline_final
+1508.9 location 8 dt_eden_plaza_2 (hopping)
+1508.9 measuring L8_hop_dt_eden_plaza_2
+1508.9 note hop to dt_eden_plaza_2: 4555 m at 20 m/s (~228 s)
+1736.8 location 8 dt_eden_plaza_2 (settling 30 s)
+1766.8 note at dt_eden_plaza_2: player -1693.0 -2513.3 39.7
+1766.8 shot p0_008_world_dt_eden_plaza_2
+1772.3 measuring L8_p1_001_baseline_Bloom
+1780.3 shot L8_p1_001_baseline_Bloom
+1782.8 note applied toggle:Bloom=true -> engine now true
+1785.8 measuring L8_p1_001_variant_Bloom
+1793.8 shot L8_p1_001_variant_Bloom
+1799.3 measuring L8_p1_002_baseline_Hair
+1807.3 shot L8_p1_002_baseline_Hair
+1809.9 note applied toggle:Hair=true -> engine now true
+1812.9 measuring L8_p1_002_variant_Hair
+1820.9 shot L8_p1_002_variant_Hair
+1826.4 measuring L8_p1_000_baseline_final
+1834.4 shot L8_p1_000_baseline_final
+1836.9 location 9 bl_sunset_motel_ext_2 (hopping)
+1836.9 measuring L9_hop_bl_sunset_motel_ext_2
+1836.9 note hop to bl_sunset_motel_ext_2: 3779 m at 20 m/s (~189 s)
+2026.0 location 9 bl_sunset_motel_ext_2 (settling 30 s)
+2056.0 note at bl_sunset_motel_ext_2: player 1659.9 -769.4 49.9
+2056.0 shot p0_009_world_bl_sunset_motel_ext_2
+2061.5 measuring L9_p1_001_baseline_Bloom
+2069.5 shot L9_p1_001_baseline_Bloom
+2072.0 note applied toggle:Bloom=true -> engine now true
+2075.1 measuring L9_p1_001_variant_Bloom
+2083.1 shot L9_p1_001_variant_Bloom
+2088.6 measuring L9_p1_002_baseline_Hair
+2096.6 shot L9_p1_002_baseline_Hair
+2099.1 note applied toggle:Hair=true -> engine now true
+2102.1 measuring L9_p1_002_variant_Hair
+2110.1 shot L9_p1_002_variant_Hair
+2115.6 measuring L9_p1_000_baseline_final
+2123.6 shot L9_p1_000_baseline_final
+2126.1 location 10 end_save (hopping)
+2126.1 measuring L10_hop_end_save
+2126.1 note hop to end_save: 3185 m at 20 m/s (~159 s)
+2285.6 location 10 end_save (settling 30 s)
+2315.6 note at end_save: player -1522.3 -627.9 7.6
+2315.6 shot p0_010_world_end_save
+2321.1 measuring L10_p1_001_baseline_Bloom
+2329.1 shot L10_p1_001_baseline_Bloom
+2331.7 note applied toggle:Bloom=true -> engine now true
+2334.7 measuring L10_p1_001_variant_Bloom
+2342.7 shot L10_p1_001_variant_Bloom
+2348.2 measuring L10_p1_002_baseline_Hair
+2356.2 shot L10_p1_002_baseline_Hair
+2358.7 note applied toggle:Hair=true -> engine now true
+2361.7 measuring L10_p1_002_variant_Hair
+2369.7 shot L10_p1_002_variant_Hair
+2375.3 measuring L10_p1_000_baseline_final
+2383.3 shot L10_p1_000_baseline_final
+2385.8 sweep_done 60 blocks

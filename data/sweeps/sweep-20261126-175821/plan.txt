@@ -1,0 +1,2 @@
+# sdv_barrier A/B in one session: baseline = observe (1, passthrough + counting), variant = coalesce (2)
+native|SdvBarrier|SdvBarrierMode|2|settle=3

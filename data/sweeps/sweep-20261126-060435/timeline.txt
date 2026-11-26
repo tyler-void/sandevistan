@@ -1,0 +1,24 @@
+2026-11-26T06:04:55.160|0.0 armed run=sweep-20261126-060435
+2026-11-26T06:04:55.209|0.0 note sweep plan: 2 variants, 3 passes, measure 8 s
+2026-11-26T06:04:55.252|0.1 note saves offered: AutoSave-10,AutoSave-9,AutoSave-8,AutoSave-7,AutoSave-6,AutoSave-5,AutoSave-4,AutoSave-2,AutoSave-1,AutoSave-0,AutoSave-3,AutoSave-19,AutoSave-18,AutoSave-17,AutoSave-16,AutoSave-15,AutoSave-14,AutoSave-13,AutoSave-12,AutoSave-11,ManualSave-5,ManualSave-3,ManualSave-1,ManualSave-2,ManualSave-0
+2026-11-26T06:04:55.271|0.1 loading_save ManualSave-3 (index 21)
+2026-11-26T06:04:57.052|2.1 note load call issued: LoadModdedSave(21)
+2026-11-26T06:05:02.697|7.3 in_world settling 30 s
+2026-11-26T06:05:32.454|37.4 note time lock: GetGameTimeStamp=5493928.5
+2026-11-26T06:05:32.457|37.4 sweep_begin creep: 12 cycles of [world_map,inventory_screen], 6 s open each
+2026-11-26T06:05:32.458|37.4 measuring creep_0
+2026-11-26T06:05:40.477|45.4 shot creep_world_map_open
+2026-11-26T06:05:48.313|53.4 shot creep_inventory_screen_open
+2026-11-26T06:06:01.654|66.4 measuring creep_1
+2026-11-26T06:06:30.496|95.4 measuring creep_2
+2026-11-26T06:06:59.687|124.5 measuring creep_3
+2026-11-26T06:07:28.509|153.5 measuring creep_4
+2026-11-26T06:07:57.660|182.6 measuring creep_5
+2026-11-26T06:08:26.901|211.7 measuring creep_6
+2026-11-26T06:08:55.687|240.7 measuring creep_7
+2026-11-26T06:09:24.896|269.8 measuring creep_8
+2026-11-26T06:09:54.083|298.8 measuring creep_9
+2026-11-26T06:10:22.901|327.9 measuring creep_10
+2026-11-26T06:10:52.173|356.9 measuring creep_11
+2026-11-26T06:11:20.960|386.0 measuring creep_12
+2026-11-26T06:11:28.996|394.0 sweep_done creep 12 cycles

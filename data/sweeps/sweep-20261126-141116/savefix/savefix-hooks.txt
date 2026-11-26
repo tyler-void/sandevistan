@@ -1,0 +1,9 @@
+bind lz4        hash 470287526 -> ok (rva 0x2f57eac)
+bind lz4bound   hash 954926750 -> ok (rva 0x2f57f20)
+bind push       hash 2154699759 -> ok (rva 0x2be2a18)
+bind capacity   hash 2841579833 -> ok (rva 0x29b410)
+bind grow       hash 2189958280 -> ok (rva 0xc2d2e4)
+hook flush      hash 2790265091 -> attached (rva 0x2feeeb4)
+hook finalise   hash 462622170 -> attached (rva 0x2feedf4)
+hook gapopen    hash 1157577262 -> attached (rva 0x2bd3500)
+modes at start: fixA=1 fixB=1 shadowB=0

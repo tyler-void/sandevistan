@@ -1,0 +1,2 @@
+# single spot for the CascadeShadows hold test (strongest stall in sweep-20261126-022814)
+kb_kabuki_market_ft|-1159.1266|2010.4639|12.0507|28.4883|https://github.com/rfuzzo/cyberpunk-nexus-script-dump/blob/c481633c7f9a5195c77e0da59ad02f097d81df0b/mods/11996/UALC%20AMM%20Shares%20(json%20files)-11996-1-1-1704227206/WA%20FT%20Kabuki%20Market.json

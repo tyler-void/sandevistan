@@ -1,0 +1,20 @@
+0.0 armed run=sweep-20261126-140128
+0.0 note sweep plan: 0 variants, 3 passes, measure 8 s
+0.1 note saves offered: AutoSave-16,AutoSave-15,AutoSave-14,AutoSave-13,AutoSave-12,AutoSave-11,AutoSave-10,AutoSave-9,AutoSave-8,AutoSave-7,AutoSave-6,AutoSave-5,AutoSave-4,AutoSave-2,AutoSave-1,AutoSave-0,AutoSave-3,AutoSave-19,AutoSave-18,AutoSave-17,ManualSave-5,ManualSave-3,ManualSave-1,ManualSave-2,ManualSave-0
+0.1 note runtime list DLSS|index=2|values=Auto,DLAA,Quality,Balanced,Performance,Ultra Performance,Dynamic
+0.1 note runtime list DLSS_BackendPreset|index=0|values=Transformer,Transformer2,Legacy
+0.1 loading_save ManualSave-3 (index 21)
+2.1 note load call issued: LoadModdedSave(21)
+7.0 in_world settling 40 s
+47.0 note time lock: GetGameTimeStamp=5493998
+47.0 sweep_begin savestall: 4 saves + control, 20 s cycles (request at 3 s), 0 plan variants x 2 reps
+47.5 measuring save_00_none_-
+68.5 measuring save_01_forced_-
+71.5 note save_01_forced_-: request returned true
+89.5 measuring save_02_forced_-
+92.6 note save_02_forced_-: request returned true
+110.6 measuring save_03_forced_-
+113.6 note save_03_forced_-: request returned true
+131.6 measuring save_04_forced_-
+134.6 note save_04_forced_-: request returned true
+152.1 sweep_done savestall 4 saves

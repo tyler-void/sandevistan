@@ -1,0 +1,3 @@
+﻿# sandevistan (our CET mod, src\sandevistan): in-game Settings -> Sandevistan page (Native Settings UI) with live switches for our fixes, installed 2026-11-26
+bin\x64\plugins\cyber_engine_tweaks\mods\sandevistan\init.lua  sha256 FFCBBF627265CA3E00C05A0C217E4E7ACF67C6EBC0A28DD3E76028FE6670F67F
+# writes: bin\x64\plugins\cyber_engine_tweaks\mods\sandevistan\settings.json (switch states), status.txt (startup proof lines)

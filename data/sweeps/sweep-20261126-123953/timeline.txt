@@ -1,0 +1,18 @@
+2026-11-26T12:40:19.684|0.0 armed run=sweep-20261126-123953
+2026-11-26T12:40:19.688|0.0 note sweep plan: 1 variants, 1 passes, measure 90 s
+2026-11-26T12:40:19.707|0.2 note saves offered: AutoSave-8,AutoSave-7,AutoSave-6,AutoSave-5,AutoSave-4,AutoSave-2,AutoSave-1,AutoSave-0,AutoSave-3,AutoSave-19,AutoSave-18,AutoSave-17,AutoSave-16,AutoSave-15,AutoSave-14,AutoSave-13,AutoSave-12,AutoSave-11,AutoSave-10,AutoSave-9,ManualSave-5,ManualSave-3,ManualSave-1,ManualSave-2,ManualSave-0
+2026-11-26T12:40:19.718|0.2 loading_save ManualSave-3 (index 21)
+2026-11-26T12:40:21.879|2.2 note load call issued: LoadModdedSave(21)
+2026-11-26T12:40:26.541|6.9 in_world settling 40 s
+2026-11-26T12:41:06.702|46.9 note time lock: GetGameTimeStamp=5493992
+2026-11-26T12:41:06.707|46.9 note loading-screen detector self-check: nothing detected in gameplay (ok)
+2026-11-26T12:41:06.709|46.9 sweep_begin 1 variants, 1 location(s)
+2026-11-26T12:41:06.712|46.9 location 1 jp_jigjig_street (hopping)
+2026-11-26T12:41:06.714|46.9 note hop to jp_jigjig_street: 1727 m at 40 m/s (~43 s)
+2026-11-26T12:41:49.543|90.1 location 1 jp_jigjig_street (settling 45 s)
+2026-11-26T12:42:34.905|135.1 note at jp_jigjig_street: player -641.4 858.1 18.9
+2026-11-26T12:42:34.907|135.1 shot p0_001_world_jp_jigjig_street
+2026-11-26T12:42:42.311|142.6 measuring p1_001_baseline_ScreenSpaceReflection
+2026-11-26T12:44:12.444|232.6 shot p1_001_baseline_ScreenSpaceReflection
+2026-11-26T12:44:14.752|235.1 note applied toggle:ScreenSpaceReflection=false -> engine now false
+2026-11-26T12:44:19.851|240.1 measuring p1_001_variant_ScreenSpaceReflection

@@ -1,0 +1,34 @@
+0.0 armed run=sweep-20261126-055411
+0.0 note sweep plan: 2 variants, 3 passes, measure 30 s
+0.1 note saves offered: AutoSave-8,AutoSave-7,AutoSave-6,AutoSave-5,AutoSave-4,AutoSave-2,AutoSave-1,AutoSave-0,AutoSave-3,AutoSave-19,AutoSave-18,AutoSave-17,AutoSave-16,AutoSave-15,AutoSave-14,AutoSave-13,AutoSave-12,AutoSave-11,AutoSave-10,AutoSave-9,ManualSave-5,ManualSave-3,ManualSave-1,ManualSave-2,ManualSave-0
+0.1 loading_save ManualSave-3 (index 21)
+2.1 note load call issued: LoadModdedSave(21)
+6.1 in_world settling 30 s
+36.1 note time lock: GetGameTimeStamp=5493926
+36.1 note loading-screen detector self-check: nothing detected in gameplay (ok)
+36.1 sweep_begin 2 variants, 1 location(s)
+36.1 location 1 kb_kabuki_market_ft (hopping)
+36.1 note hop to kb_kabuki_market_ft: 2663 m at 40 m/s (~67 s)
+102.7 location 1 kb_kabuki_market_ft (settling 30 s)
+132.7 note at kb_kabuki_market_ft: player -1159.1 2010.5 12.1
+132.7 shot p0_001_world_kb_kabuki_market_ft
+138.3 measuring p1_001_baseline_CascadeShadows
+168.3 shot p1_001_baseline_CascadeShadows
+170.8 note applied toggle:CascadeShadows=false -> engine now false
+173.8 measuring p1_001_variant_CascadeShadows
+203.8 shot p1_001_variant_CascadeShadows
+209.3 measuring p1_002_baseline_Bloom
+239.4 shot p1_002_baseline_Bloom
+241.9 note applied toggle:Bloom=true -> engine now true
+244.9 measuring p1_002_variant_Bloom
+274.9 shot p1_002_variant_Bloom
+280.4 measuring p2_002_baseline_Bloom
+314.1 measuring p2_002_variant_Bloom
+347.7 measuring p2_001_baseline_CascadeShadows
+381.3 measuring p2_001_variant_CascadeShadows
+414.9 measuring p3_001_baseline_CascadeShadows
+448.6 measuring p3_001_variant_CascadeShadows
+482.2 measuring p3_002_baseline_Bloom
+515.8 measuring p3_002_variant_Bloom
+549.5 measuring p3_000_baseline_final
+580.1 sweep_done 14 blocks

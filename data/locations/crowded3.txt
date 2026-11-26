@@ -1,0 +1,4 @@
+# 3 crowded spots from tonight.txt (60+ fps in crowded areas)
+jp_jigjig_street|-641.3923|858.1155|18.8521|97.2047|https://github.com/rfuzzo/cyberpunk-nexus-script-dump/blob/c481633c7f9a5195c77e0da59ad02f097d81df0b/mods/11996/UALC%20AMM%20Shares%20(json%20files)-11996-1-1-1704227206/WB-JT%20Jig-Jig%20Street.json
+cc_arasaka_tower_ft|-1444.5825|36.3240|16.1331|1.0928|https://github.com/rfuzzo/cyberpunk-nexus-script-dump/blob/c481633c7f9a5195c77e0da59ad02f097d81df0b/mods/11996/UALC%20AMM%20Shares%20(json%20files)-11996-1-1-1704227206/CC%20FT%20Arasaka%20Tower.json
+kb_kabuki_market_ft|-1159.1266|2010.4639|12.0507|28.4883|https://github.com/rfuzzo/cyberpunk-nexus-script-dump/blob/c481633c7f9a5195c77e0da59ad02f097d81df0b/mods/11996/UALC%20AMM%20Shares%20(json%20files)-11996-1-1-1704227206/WA%20FT%20Kabuki%20Market.json

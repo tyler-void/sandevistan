@@ -1,0 +1,27 @@
+2026-11-26T18:20:51.664|0.0 armed run=sweep-20261126-182024
+2026-11-26T18:20:51.697|0.0 note sweep plan: 1 variants, 4 passes, measure 15 s
+2026-11-26T18:20:51.727|0.1 note saves offered: AutoSave-19,AutoSave-18,AutoSave-17,AutoSave-16,AutoSave-15,AutoSave-14,AutoSave-13,AutoSave-12,AutoSave-11,AutoSave-10,AutoSave-9,AutoSave-8,AutoSave-7,AutoSave-6,AutoSave-5,AutoSave-4,AutoSave-2,AutoSave-1,AutoSave-0,AutoSave-3,ManualSave-5,ManualSave-3,ManualSave-1,ManualSave-2,ManualSave-0
+2026-11-26T18:20:51.730|0.1 note runtime list DLSS|index=2|values=Auto,DLAA,Quality,Balanced,Performance,Ultra Performance,Dynamic
+2026-11-26T18:20:51.732|0.1 note runtime list DLSS_BackendPreset|index=0|values=Transformer,Transformer2,Legacy
+2026-11-26T18:20:51.734|0.1 note runtime list Resolution|index=20|values=1024x768,1152x864,1280x720,1280x768,1280x800,1280x960,1280x1024,1360x768,1366x768,1400x1050,1440x900,1440x1080,1600x900,1600x1024,1600x1200,1680x1050,1920x1080,1920x1200,1920x1440,2560x1440,3440x1440,3840x2160
+2026-11-26T18:20:51.736|0.1 note runtime list WindowMode|index=1|values=Windowed,BorderlessWindowed,Fullscreen
+2026-11-26T18:20:51.738|0.1 loading_save ManualSave-3 (index 21)
+2026-11-26T18:20:53.933|2.1 note load call issued: LoadModdedSave(21)
+2026-11-26T18:20:58.236|6.7 in_world settling 30 s
+2026-11-26T18:21:28.393|36.7 note time lock: GetGameTimeStamp=5493914
+2026-11-26T18:21:28.396|36.7 note hold toggle:VolumetricFog=false -> applied (was true, engine now false)
+2026-11-26T18:21:28.400|36.7 note loading-screen detector self-check: nothing detected in gameplay (ok)
+2026-11-26T18:21:28.405|36.7 sweep_begin 1 variants, 1 location(s)
+2026-11-26T18:21:28.407|36.7 location 1 jp_jigjig_street (hopping)
+2026-11-26T18:21:28.411|36.7 note hop to jp_jigjig_street: 1727 m at 40 m/s (~43 s)
+2026-11-26T18:22:11.370|79.9 location 1 jp_jigjig_street (settling 45 s)
+2026-11-26T18:22:56.496|124.9 note at jp_jigjig_street: player -641.4 858.1 18.9
+2026-11-26T18:22:56.498|124.9 shot p0_001_world_jp_jigjig_street
+2026-11-26T18:23:02.030|130.4 measuring p1_001_baseline_Bloom
+2026-11-26T18:23:17.172|145.4 shot p1_001_baseline_Bloom
+2026-11-26T18:23:19.554|148.0 note applied toggle:Bloom=true -> engine now true
+2026-11-26T18:23:22.617|151.0 measuring p1_001_variant_Bloom
+2026-11-26T18:23:37.758|166.0 shot p1_001_variant_Bloom
+2026-11-26T18:23:43.265|171.5 measuring p2_001_variant_Bloom
+2026-11-26T18:24:01.854|190.1 measuring p2_001_baseline_Bloom
+2026-11-26T18:24:20.669|208.9 measuring p3_001_baseline_Bloom

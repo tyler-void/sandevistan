@@ -1,0 +1,6 @@
+AutoSave-18|metadata.9.json|5929|1795691002604
+AutoSave-18|sav.dat|5054546|1795691002603
+AutoSave-18|screenshot.png|110662|1795691002658
+AutoSave-19|metadata.9.json|5922|1795691194366
+AutoSave-19|sav.dat|5094450|1795691194365
+AutoSave-19|screenshot.png|35435|1795691194387

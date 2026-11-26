@@ -1,0 +1,1 @@
+PARTIAL: game finished its blocks before the Nsight trace fired (+200 s); no trace. Rerun as sweep-20261126-173834 with 4 passes.

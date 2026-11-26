@@ -1,0 +1,9 @@
+block|pass|idx|kind|name|state|actual|frames|mean_ms|p50_ms|p95_ms|p99_ms|max_ms|rain|gametime|h50|h100|loc|vram
+# t0=5493935 variants=1 passes=3 measure=15 settle=3 locations=1 traverse=false
+2|1|1|toggle|toggle:VolumetricFog=false|baseline|true|697|21.522|21.534|22.397|22.999|24.215|0.000|5494081|0|0|jp_jigjig_street|1795693384001;5012.6;5087.2;716.7;15505.7;5222.0;3163
+3|1|1|toggle|toggle:VolumetricFog=false|variant|false|780|19.231|19.192|20.498|20.894|26.288|0.000|5494080|0|0|jp_jigjig_street|1795693404498;4907.9;5087.2;716.7;15505.7;5222.0;3567
+4|2|1|toggle|toggle:VolumetricFog=false|variant|false|781|19.206|19.168|20.536|21.031|21.398|0.000|5494081|0|0|jp_jigjig_street|1795693425047;4929.9;5087.2;716.7;15505.7;5222.0;3972
+5|2|1|toggle|toggle:VolumetricFog=false|baseline|true|696|21.566|21.575|22.296|22.521|23.097|0.000|5494081|0|0|jp_jigjig_street|1795693443654;5020.9;5087.2;718.7;15505.7;5222.0;4339
+6|3|1|toggle|toggle:VolumetricFog=false|baseline|true|696|21.577|21.561|22.195|22.783|29.922|0.000|5494081|0|0|jp_jigjig_street|1795693462309;5020.2;5084.3;718.7;15505.7;5222.0;4707
+7|3|1|toggle|toggle:VolumetricFog=false|variant|false|780|19.252|19.196|20.433|21.031|21.509|0.000|5494081|0|0|jp_jigjig_street|1795693480916;4955.0;5084.3;718.7;15505.7;5222.0;5074
+8|3|0|-|final|baseline|-|695|21.606|21.598|22.248|22.537|22.778|0.000|5494081|0|0|jp_jigjig_street|1795693499580;5032.4;5084.3;718.7;15505.7;5222.0;5442

@@ -1,0 +1,30 @@
+0.0 armed run=sweep-20261126-101249
+0.0 note sweep plan: 0 variants, 3 passes, measure 8 s
+0.1 note saves offered: AutoSave-10,AutoSave-9,AutoSave-8,AutoSave-7,AutoSave-6,AutoSave-5,AutoSave-4,AutoSave-2,AutoSave-1,AutoSave-0,AutoSave-3,AutoSave-19,AutoSave-18,AutoSave-17,AutoSave-16,AutoSave-15,AutoSave-14,AutoSave-13,AutoSave-12,AutoSave-11,ManualSave-5,ManualSave-3,ManualSave-1,ManualSave-2,ManualSave-0
+0.1 loading_save ManualSave-3 (index 21)
+2.1 note load call issued: LoadModdedSave(21)
+6.0 in_world settling 40 s
+46.1 note time lock: GetGameTimeStamp=5494007
+46.1 sweep_begin savestall: 10 cycles of 20 s (request at 3 s)
+46.1 measuring save_00_none
+66.6 measuring save_01_forced
+69.6 note save_01_forced: request returned true
+87.1 measuring save_02_normal
+90.1 note save_02_normal: request returned true
+107.6 measuring save_03_forced
+110.6 note save_03_forced: request returned true
+128.1 measuring save_04_normal
+131.1 note save_04_normal: request returned true
+148.6 measuring save_05_forced
+151.6 note save_05_forced: request returned true
+169.1 measuring save_06_normal
+172.1 note save_06_normal: request returned true
+189.7 measuring save_07_forced
+192.7 note save_07_forced: request returned true
+210.2 measuring save_08_normal
+213.2 note save_08_normal: request returned true
+230.7 measuring save_09_forced
+233.7 note save_09_forced: request returned true
+251.2 measuring save_10_normal
+254.3 note save_10_normal: request returned true
+271.8 sweep_done savestall 10 cycles

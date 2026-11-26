@@ -1,0 +1,5 @@
+﻿# sdv_loadfix 0.1 (our RED4ext plugin, src\sdv_loadfix): streaming-loader scratch buffer without the zero-fill, installed 2026-11-26 (testing)
+red4ext\plugins\sdv_loadfix\sdv_loadfix.dll  sha256 A03605BD769FFC096E1124DD56DD5FAAC2117007910F1A071BEB8F24D2E510A6
+red4ext\plugins\sdv_loadfix\loadfix.enable  (observe while testing; 'fix=1' turns the fix on at start)
+# inert unless loadfix.enable exists; runtime SdvLoadFix(0|1), SdvLoadFixMode()
+# writes (only while enabled): loadfix-hooks.txt, loadfix-log.txt

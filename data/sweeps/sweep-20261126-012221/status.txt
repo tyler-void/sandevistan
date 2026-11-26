@@ -1,0 +1,290 @@
+0.0 armed run=sweep-20261126-012221
+0.0 note sweep plan: 31 variants, 3 passes, measure 10 s
+0.1 note saves offered: AutoSave-0,AutoSave-3,ManualSave-5,ManualSave-3,ManualSave-1,ManualSave-2,ManualSave-0
+0.1 loading_save ManualSave-3 (index 3)
+2.1 note load call issued: LoadModdedSave(3)
+5.8 in_world settling 30 s
+35.8 note time lock: GetGameTimeStamp=5493928.5
+35.8 sweep_begin 31 variants
+35.8 shot p0_000_world_start
+38.8 measuring p1_001_baseline_Bloom
+48.8 shot p1_001_baseline_Bloom
+51.3 note applied toggle:Bloom=true -> engine now true
+54.3 measuring p1_001_variant_Bloom
+64.3 shot p1_001_variant_Bloom
+69.8 measuring p1_002_baseline_VolumetricFog
+79.9 shot p1_002_baseline_VolumetricFog
+82.4 note applied toggle:VolumetricFog=false -> engine now false
+85.4 measuring p1_002_variant_VolumetricFog
+95.4 shot p1_002_variant_VolumetricFog
+100.9 measuring p1_003_baseline_DistantVolFog
+110.9 shot p1_003_baseline_DistantVolFog
+113.4 note applied toggle:DistantVolFog=false -> engine now false
+116.4 measuring p1_003_variant_DistantVolFog
+126.4 shot p1_003_variant_DistantVolFog
+131.9 measuring p1_004_baseline_DistantFog
+141.9 shot p1_004_baseline_DistantFog
+144.5 note applied toggle:DistantFog=false -> engine now false
+147.5 measuring p1_004_variant_DistantFog
+157.5 shot p1_004_variant_DistantFog
+163.0 measuring p1_005_baseline_VolumetricClouds
+173.0 shot p1_005_baseline_VolumetricClouds
+175.5 note applied toggle:VolumetricClouds=false -> engine now false
+178.5 measuring p1_005_variant_VolumetricClouds
+188.5 shot p1_005_variant_VolumetricClouds
+194.0 measuring p1_006_baseline_ScreenSpaceReflection
+204.0 shot p1_006_baseline_ScreenSpaceReflection
+206.5 note applied toggle:ScreenSpaceReflection=false -> engine now false
+209.6 measuring p1_006_variant_ScreenSpaceReflection
+219.6 shot p1_006_variant_ScreenSpaceReflection
+225.1 measuring p1_007_baseline_ScreenSpacePlanarReflection
+235.1 shot p1_007_baseline_ScreenSpacePlanarReflection
+237.6 note applied toggle:ScreenSpacePlanarReflection=false -> engine now false
+240.6 measuring p1_007_variant_ScreenSpacePlanarReflection
+250.6 shot p1_007_variant_ScreenSpacePlanarReflection
+256.1 measuring p1_008_baseline_SSAO
+266.2 shot p1_008_baseline_SSAO
+268.7 note applied toggle:SSAO=false -> engine now false
+271.7 measuring p1_008_variant_SSAO
+281.7 shot p1_008_variant_SSAO
+287.2 measuring p1_009_baseline_ContactShadows
+297.2 shot p1_009_baseline_ContactShadows
+299.7 note applied toggle:ContactShadows=false -> engine now false
+302.7 measuring p1_009_variant_ContactShadows
+312.7 shot p1_009_variant_ContactShadows
+318.3 measuring p1_010_baseline_CascadeShadows
+328.3 shot p1_010_baseline_CascadeShadows
+330.8 note applied toggle:CascadeShadows=false -> engine now false
+333.8 measuring p1_010_variant_CascadeShadows
+343.8 shot p1_010_variant_CascadeShadows
+349.4 measuring p1_011_baseline_LocalShadows
+359.4 shot p1_011_baseline_LocalShadows
+361.9 note applied toggle:LocalShadows=false -> engine now false
+364.9 measuring p1_011_variant_LocalShadows
+374.9 shot p1_011_variant_LocalShadows
+380.4 measuring p1_012_baseline_DistantShadows
+390.4 shot p1_012_baseline_DistantShadows
+392.9 note applied toggle:DistantShadows=false -> engine now false
+396.0 measuring p1_012_variant_DistantShadows
+406.0 shot p1_012_variant_DistantShadows
+411.5 measuring p1_013_baseline_GlobalIllumination
+421.5 shot p1_013_baseline_GlobalIllumination
+424.0 note applied toggle:GlobalIllumination=false -> engine now false
+427.0 measuring p1_013_variant_GlobalIllumination
+437.0 shot p1_013_variant_GlobalIllumination
+442.5 measuring p1_014_baseline_DistantGI
+452.5 shot p1_014_baseline_DistantGI
+455.1 note applied toggle:DistantGI=false -> engine now false
+458.1 measuring p1_014_variant_DistantGI
+468.1 shot p1_014_variant_DistantGI
+473.6 measuring p1_015_baseline_DynamicDecals
+483.6 shot p1_015_baseline_DynamicDecals
+486.1 note applied toggle:DynamicDecals=false -> engine now false
+489.1 measuring p1_015_variant_DynamicDecals
+499.1 shot p1_015_variant_DynamicDecals
+504.7 measuring p1_016_baseline_Hair
+514.7 shot p1_016_baseline_Hair
+517.2 note applied toggle:Hair=false -> engine now false
+520.2 measuring p1_016_variant_Hair
+530.2 shot p1_016_variant_Hair
+535.7 measuring p1_017_baseline_CharacterSubsurfaceScattering
+545.7 shot p1_017_baseline_CharacterSubsurfaceScattering
+548.2 note applied toggle:CharacterSubsurfaceScattering=false -> engine now false
+551.3 measuring p1_017_variant_CharacterSubsurfaceScattering
+561.3 shot p1_017_variant_CharacterSubsurfaceScattering
+566.8 measuring p1_018_baseline_CharacterRimEnhancement
+576.8 shot p1_018_baseline_CharacterRimEnhancement
+579.3 note applied toggle:CharacterRimEnhancement=false -> engine now false
+582.3 measuring p1_018_variant_CharacterRimEnhancement
+592.3 shot p1_018_variant_CharacterRimEnhancement
+597.9 measuring p1_019_baseline_CharacterLightBlockers
+607.9 shot p1_019_baseline_CharacterLightBlockers
+610.4 note applied toggle:CharacterLightBlockers=false -> engine now false
+613.4 measuring p1_019_variant_CharacterLightBlockers
+623.4 shot p1_019_variant_CharacterLightBlockers
+628.9 measuring p1_020_baseline_RuntimeTangentUpdate
+638.9 shot p1_020_baseline_RuntimeTangentUpdate
+641.4 note applied toggle:RuntimeTangentUpdate=false -> engine now false
+644.4 measuring p1_020_variant_RuntimeTangentUpdate
+654.4 shot p1_020_variant_RuntimeTangentUpdate
+659.9 measuring p1_021_baseline_Bloom
+670.0 shot p1_021_baseline_Bloom
+672.5 note applied toggle:Bloom=false -> engine now false
+675.5 measuring p1_021_variant_Bloom
+685.5 shot p1_021_variant_Bloom
+691.0 measuring p1_022_baseline_ImageBasedFlares
+701.0 shot p1_022_baseline_ImageBasedFlares
+703.5 note applied toggle:ImageBasedFlares=false -> engine now false
+706.5 measuring p1_022_variant_ImageBasedFlares
+716.6 shot p1_022_variant_ImageBasedFlares
+722.1 measuring p1_023_baseline_EyeAdaptation
+732.1 shot p1_023_baseline_EyeAdaptation
+734.6 note applied toggle:EyeAdaptation=false -> engine now false
+737.6 measuring p1_023_variant_EyeAdaptation
+747.6 shot p1_023_variant_EyeAdaptation
+753.1 measuring p1_024_baseline_DepthOfField
+763.1 shot p1_024_baseline_DepthOfField
+765.6 note applied toggle:DepthOfField=false -> engine now false
+768.6 measuring p1_024_variant_DepthOfField
+778.6 shot p1_024_variant_DepthOfField
+784.2 measuring p1_025_baseline_MotionBlur
+794.2 shot p1_025_baseline_MotionBlur
+796.7 note applied toggle:MotionBlur=false -> engine now false
+799.7 measuring p1_025_variant_MotionBlur
+809.7 shot p1_025_variant_MotionBlur
+815.2 measuring p1_026_baseline_Distortion
+825.2 shot p1_026_baseline_Distortion
+827.7 note applied toggle:Distortion=false -> engine now false
+830.8 measuring p1_026_variant_Distortion
+840.8 shot p1_026_variant_Distortion
+846.3 measuring p1_027_baseline_ScreenSpaceHeatHaze
+856.3 shot p1_027_baseline_ScreenSpaceHeatHaze
+858.8 note applied toggle:ScreenSpaceHeatHaze=false -> engine now false
+861.8 measuring p1_027_variant_ScreenSpaceHeatHaze
+871.8 shot p1_027_variant_ScreenSpaceHeatHaze
+877.4 measuring p1_028_baseline_ScreenSpaceRain
+887.4 shot p1_028_baseline_ScreenSpaceRain
+889.9 note applied toggle:ScreenSpaceRain=false -> engine now false
+892.9 measuring p1_028_variant_ScreenSpaceRain
+902.9 shot p1_028_variant_ScreenSpaceRain
+908.4 measuring p1_029_baseline_RainMap
+918.4 shot p1_029_baseline_RainMap
+920.9 note applied toggle:RainMap=false -> engine now false
+923.9 measuring p1_029_variant_RainMap
+933.9 shot p1_029_variant_RainMap
+939.5 measuring p1_030_baseline_ConstrastAdaptiveSharpening
+949.5 shot p1_030_baseline_ConstrastAdaptiveSharpening
+952.0 note applied toggle:ConstrastAdaptiveSharpening=false -> engine now false
+955.0 measuring p1_030_variant_ConstrastAdaptiveSharpening
+965.0 shot p1_030_variant_ConstrastAdaptiveSharpening
+970.5 measuring p1_031_baseline_Hair
+980.5 shot p1_031_baseline_Hair
+983.0 note applied toggle:Hair=true -> engine now true
+986.0 measuring p1_031_variant_Hair
+996.0 shot p1_031_variant_Hair
+1001.5 measuring p2_031_baseline_Hair
+1015.2 measuring p2_031_variant_Hair
+1028.8 measuring p2_030_baseline_ConstrastAdaptiveSharpening
+1042.4 measuring p2_030_variant_ConstrastAdaptiveSharpening
+1056.1 measuring p2_029_baseline_RainMap
+1069.7 measuring p2_029_variant_RainMap
+1083.4 measuring p2_028_baseline_ScreenSpaceRain
+1097.0 measuring p2_028_variant_ScreenSpaceRain
+1110.6 measuring p2_027_baseline_ScreenSpaceHeatHaze
+1124.2 measuring p2_027_variant_ScreenSpaceHeatHaze
+1137.9 measuring p2_026_baseline_Distortion
+1151.5 measuring p2_026_variant_Distortion
+1165.1 measuring p2_025_baseline_MotionBlur
+1178.7 measuring p2_025_variant_MotionBlur
+1192.4 measuring p2_024_baseline_DepthOfField
+1206.0 measuring p2_024_variant_DepthOfField
+1219.6 measuring p2_023_baseline_EyeAdaptation
+1233.2 measuring p2_023_variant_EyeAdaptation
+1246.9 measuring p2_022_baseline_ImageBasedFlares
+1260.5 measuring p2_022_variant_ImageBasedFlares
+1274.1 measuring p2_021_baseline_Bloom
+1287.8 measuring p2_021_variant_Bloom
+1301.4 measuring p2_020_baseline_RuntimeTangentUpdate
+1315.0 measuring p2_020_variant_RuntimeTangentUpdate
+1328.7 measuring p2_019_baseline_CharacterLightBlockers
+1342.3 measuring p2_019_variant_CharacterLightBlockers
+1355.9 measuring p2_018_baseline_CharacterRimEnhancement
+1369.5 measuring p2_018_variant_CharacterRimEnhancement
+1383.2 measuring p2_017_baseline_CharacterSubsurfaceScattering
+1396.8 measuring p2_017_variant_CharacterSubsurfaceScattering
+1410.4 measuring p2_016_baseline_Hair
+1424.0 measuring p2_016_variant_Hair
+1437.7 measuring p2_015_baseline_DynamicDecals
+1451.3 measuring p2_015_variant_DynamicDecals
+1464.9 measuring p2_014_baseline_DistantGI
+1478.5 measuring p2_014_variant_DistantGI
+1492.1 measuring p2_013_baseline_GlobalIllumination
+1505.8 measuring p2_013_variant_GlobalIllumination
+1519.4 measuring p2_012_baseline_DistantShadows
+1533.0 measuring p2_012_variant_DistantShadows
+1546.6 measuring p2_011_baseline_LocalShadows
+1560.3 measuring p2_011_variant_LocalShadows
+1573.9 measuring p2_010_baseline_CascadeShadows
+1587.6 measuring p2_010_variant_CascadeShadows
+1601.2 measuring p2_009_baseline_ContactShadows
+1614.8 measuring p2_009_variant_ContactShadows
+1628.4 measuring p2_008_baseline_SSAO
+1642.0 measuring p2_008_variant_SSAO
+1655.7 measuring p2_007_baseline_ScreenSpacePlanarReflection
+1669.3 measuring p2_007_variant_ScreenSpacePlanarReflection
+1682.9 measuring p2_006_baseline_ScreenSpaceReflection
+1696.5 measuring p2_006_variant_ScreenSpaceReflection
+1710.1 measuring p2_005_baseline_VolumetricClouds
+1723.8 measuring p2_005_variant_VolumetricClouds
+1737.4 measuring p2_004_baseline_DistantFog
+1751.0 measuring p2_004_variant_DistantFog
+1764.7 measuring p2_003_baseline_DistantVolFog
+1778.3 measuring p2_003_variant_DistantVolFog
+1791.9 measuring p2_002_baseline_VolumetricFog
+1805.5 measuring p2_002_variant_VolumetricFog
+1819.2 measuring p2_001_baseline_Bloom
+1832.8 measuring p2_001_variant_Bloom
+1846.4 measuring p3_001_baseline_Bloom
+1860.0 measuring p3_001_variant_Bloom
+1873.7 measuring p3_002_baseline_VolumetricFog
+1887.3 measuring p3_002_variant_VolumetricFog
+1900.9 measuring p3_003_baseline_DistantVolFog
+1914.6 measuring p3_003_variant_DistantVolFog
+1928.2 measuring p3_004_baseline_DistantFog
+1941.8 measuring p3_004_variant_DistantFog
+1955.5 measuring p3_005_baseline_VolumetricClouds
+1969.1 measuring p3_005_variant_VolumetricClouds
+1982.7 measuring p3_006_baseline_ScreenSpaceReflection
+1996.3 measuring p3_006_variant_ScreenSpaceReflection
+2010.0 measuring p3_007_baseline_ScreenSpacePlanarReflection
+2023.6 measuring p3_007_variant_ScreenSpacePlanarReflection
+2037.2 measuring p3_008_baseline_SSAO
+2050.9 measuring p3_008_variant_SSAO
+2064.5 measuring p3_009_baseline_ContactShadows
+2078.1 measuring p3_009_variant_ContactShadows
+2091.7 measuring p3_010_baseline_CascadeShadows
+2105.4 measuring p3_010_variant_CascadeShadows
+2119.0 measuring p3_011_baseline_LocalShadows
+2132.6 measuring p3_011_variant_LocalShadows
+2146.3 measuring p3_012_baseline_DistantShadows
+2159.9 measuring p3_012_variant_DistantShadows
+2173.5 measuring p3_013_baseline_GlobalIllumination
+2187.2 measuring p3_013_variant_GlobalIllumination
+2200.8 measuring p3_014_baseline_DistantGI
+2214.4 measuring p3_014_variant_DistantGI
+2228.0 measuring p3_015_baseline_DynamicDecals
+2241.7 measuring p3_015_variant_DynamicDecals
+2255.3 measuring p3_016_baseline_Hair
+2268.9 measuring p3_016_variant_Hair
+2282.6 measuring p3_017_baseline_CharacterSubsurfaceScattering
+2296.2 measuring p3_017_variant_CharacterSubsurfaceScattering
+2309.8 measuring p3_018_baseline_CharacterRimEnhancement
+2323.5 measuring p3_018_variant_CharacterRimEnhancement
+2337.1 measuring p3_019_baseline_CharacterLightBlockers
+2350.7 measuring p3_019_variant_CharacterLightBlockers
+2364.3 measuring p3_020_baseline_RuntimeTangentUpdate
+2378.0 measuring p3_020_variant_RuntimeTangentUpdate
+2391.6 measuring p3_021_baseline_Bloom
+2405.2 measuring p3_021_variant_Bloom
+2418.9 measuring p3_022_baseline_ImageBasedFlares
+2432.5 measuring p3_022_variant_ImageBasedFlares
+2446.1 measuring p3_023_baseline_EyeAdaptation
+2459.8 measuring p3_023_variant_EyeAdaptation
+2473.4 measuring p3_024_baseline_DepthOfField
+2487.0 measuring p3_024_variant_DepthOfField
+2500.7 measuring p3_025_baseline_MotionBlur
+2514.3 measuring p3_025_variant_MotionBlur
+2527.9 measuring p3_026_baseline_Distortion
+2541.5 measuring p3_026_variant_Distortion
+2555.1 measuring p3_027_baseline_ScreenSpaceHeatHaze
+2568.8 measuring p3_027_variant_ScreenSpaceHeatHaze
+2582.4 measuring p3_028_baseline_ScreenSpaceRain
+2596.0 measuring p3_028_variant_ScreenSpaceRain
+2609.6 measuring p3_029_baseline_RainMap
+2623.2 measuring p3_029_variant_RainMap
+2636.9 measuring p3_030_baseline_ConstrastAdaptiveSharpening
+2650.5 measuring p3_030_variant_ConstrastAdaptiveSharpening
+2664.1 measuring p3_031_baseline_Hair
+2677.8 measuring p3_031_variant_Hair
+2691.4 measuring p3_000_baseline_final
+2702.0 sweep_done 187 blocks

@@ -1,0 +1,101 @@
+0.0 armed run=sweep-20261126-040644
+0.0 note sweep plan: 2 variants, 2 passes, measure 8 s
+0.1 note saves offered: AutoSave-2,AutoSave-1,AutoSave-0,AutoSave-3,AutoSave-19,AutoSave-18,AutoSave-17,AutoSave-16,AutoSave-15,AutoSave-14,AutoSave-13,AutoSave-12,AutoSave-11,AutoSave-10,AutoSave-9,AutoSave-8,AutoSave-7,AutoSave-6,AutoSave-5,AutoSave-4,ManualSave-5,ManualSave-3,ManualSave-1,ManualSave-2,ManualSave-0
+0.1 loading_save ManualSave-3 (index 21)
+2.1 note load call issued: LoadModdedSave(21)
+6.2 in_world settling 30 s
+36.2 note time lock: GetGameTimeStamp=5493927.5
+36.2 note loading-screen detector self-check: nothing detected in gameplay (ok)
+36.2 sweep_begin 2 variants, 5 location(s)
+36.2 location 1 start_save (hopping)
+36.2 note hop to start_save: 0 m at 40 m/s (~0 s)
+36.3 location 1 start_save (settling 45 s)
+81.3 note route probe rot 0: 18.0 m clear
+81.3 note route probe rot 180: 3.5 m clear
+81.3 note route probe rot 90: 110.5 m clear
+81.3 note route probe rot -90: 117.5 m clear
+81.3 note route at start_save: 117.5 m, yaw -90.0, speed 15.0 m/s -> 16 s per trip
+81.3 note at start_save: player -1522.3 -627.9 7.6
+81.3 shot p0_001_world_start_save
+86.8 measuring L1_p1_001_baseline_Bloom
+102.5 shot L1_p1_001_baseline_Bloom
+105.0 note applied toggle:Bloom=true -> engine now true
+108.0 measuring L1_p1_001_variant_Bloom
+123.7 shot L1_p1_001_variant_Bloom
+129.2 measuring L1_p1_002_baseline_Hair
+144.9 shot L1_p1_002_baseline_Hair
+147.4 note applied toggle:Hair=true -> engine now true
+150.4 measuring L1_p1_002_variant_Hair
+166.1 shot L1_p1_002_variant_Hair
+171.6 measuring L1_p2_002_baseline_Hair
+190.9 measuring L1_p2_002_variant_Hair
+210.2 measuring L1_p2_001_baseline_Bloom
+229.5 measuring L1_p2_001_variant_Bloom
+248.9 measuring L1_p2_000_baseline_final
+265.2 location 2 jp_jigjig_street (hopping)
+265.2 note hop to jp_jigjig_street: 1727 m at 40 m/s (~43 s)
+308.4 location 2 jp_jigjig_street (settling 45 s)
+353.4 note route probe rot 0: 19.5 m clear
+353.4 note route probe rot 180: 8.5 m clear
+353.4 note route probe rot 90: 4.0 m clear
+353.4 note route probe rot -90: 23.0 m clear
+353.4 note no usable traversal route at jp_jigjig_street (longest 23.0 m): location skipped
+353.4 location 3 kb_kabuki_market_ft (hopping)
+353.4 note hop to kb_kabuki_market_ft: 1263 m at 40 m/s (~32 s)
+385.0 location 3 kb_kabuki_market_ft (settling 45 s)
+430.0 note route probe rot 0: 3.5 m clear
+430.0 note route probe rot 180: 18.0 m clear
+430.0 note route probe rot 90: 46.0 m clear
+430.0 note route probe rot -90: 42.5 m clear
+430.0 note route at kb_kabuki_market_ft: 46.0 m, yaw 118.5, speed 15.0 m/s -> 6 s per trip
+430.0 note at kb_kabuki_market_ft: player -1159.1 2010.5 12.1
+430.0 shot p0_003_world_kb_kabuki_market_ft
+435.5 measuring L3_p1_001_baseline_Bloom
+441.7 shot L3_p1_001_baseline_Bloom
+444.2 note applied toggle:Bloom=true -> engine now true
+447.2 measuring L3_p1_001_variant_Bloom
+453.4 shot L3_p1_001_variant_Bloom
+458.9 measuring L3_p1_002_baseline_Hair
+465.1 shot L3_p1_002_baseline_Hair
+467.6 note applied toggle:Hair=true -> engine now true
+470.6 measuring L3_p1_002_variant_Hair
+476.7 shot L3_p1_002_variant_Hair
+482.2 measuring L3_p2_002_baseline_Hair
+492.0 measuring L3_p2_002_variant_Hair
+501.8 measuring L3_p2_001_baseline_Bloom
+511.5 measuring L3_p2_001_variant_Bloom
+521.3 measuring L3_p2_000_baseline_final
+528.1 location 4 dt_eden_plaza (hopping)
+528.1 note hop to dt_eden_plaza: 4555 m at 40 m/s (~114 s)
+642.1 location 4 dt_eden_plaza (settling 45 s)
+687.1 note route probe rot 0: 37.0 m clear
+687.1 note route probe rot 180: 17.5 m clear
+687.1 note route probe rot 90: 5.0 m clear
+687.1 note route probe rot -90: 6.5 m clear
+687.1 note no usable traversal route at dt_eden_plaza (longest 37.0 m): location skipped
+687.1 location 5 bl_sunset_motel_ext (hopping)
+687.1 note hop to bl_sunset_motel_ext: 3779 m at 40 m/s (~94 s)
+781.6 location 5 bl_sunset_motel_ext (settling 45 s)
+826.6 note route probe rot 0: 8.5 m clear
+826.6 note route probe rot 180: 77.0 m clear
+826.6 note route probe rot 90: 4.0 m clear
+826.6 note route probe rot -90: 6.5 m clear
+826.6 note route at bl_sunset_motel_ext: 77.0 m, yaw -43.6, speed 15.0 m/s -> 10 s per trip
+826.6 note at bl_sunset_motel_ext: player 1659.9 -769.4 49.9
+826.6 shot p0_005_world_bl_sunset_motel_ext
+832.1 measuring L5_p1_001_baseline_Bloom
+842.4 shot L5_p1_001_baseline_Bloom
+844.9 note applied toggle:Bloom=true -> engine now true
+847.9 measuring L5_p1_001_variant_Bloom
+858.2 shot L5_p1_001_variant_Bloom
+863.8 measuring L5_p1_002_baseline_Hair
+874.1 shot L5_p1_002_baseline_Hair
+876.6 note applied toggle:Hair=true -> engine now true
+879.6 measuring L5_p1_002_variant_Hair
+889.9 shot L5_p1_002_variant_Hair
+895.4 measuring L5_p2_002_baseline_Hair
+909.3 measuring L5_p2_002_variant_Hair
+923.2 measuring L5_p2_001_baseline_Bloom
+937.1 measuring L5_p2_001_variant_Bloom
+951.0 measuring L5_p2_000_baseline_final
+961.9 sweep_done 50 blocks

@@ -1,0 +1,35 @@
+0.0 armed run=sweep-20261126-103051
+0.0 note sweep plan: 3 variants, 3 passes, measure 8 s
+0.1 note saves offered: AutoSave-15,AutoSave-14,AutoSave-13,AutoSave-12,AutoSave-11,AutoSave-10,AutoSave-9,AutoSave-8,AutoSave-7,AutoSave-6,AutoSave-5,AutoSave-4,AutoSave-2,AutoSave-1,AutoSave-0,AutoSave-3,AutoSave-19,AutoSave-18,AutoSave-17,AutoSave-16,ManualSave-5,ManualSave-3,ManualSave-1,ManualSave-2,ManualSave-0
+0.1 loading_save ManualSave-3 (index 21)
+2.1 note load call issued: LoadModdedSave(21)
+6.0 in_world settling 40 s
+46.0 note time lock: GetGameTimeStamp=5494016.5
+46.0 sweep_begin savestall: 12 saves + control, 20 s cycles (request at 3 s), 3 plan variants x 2 reps
+46.5 measuring save_00_none_-
+72.0 measuring save_01_baseline_CheckSkipPreReserialisation
+75.0 note save_01_baseline_CheckSkipPreReserialisation: request returned true (CheckSkipPreReserialisation = false)
+97.5 measuring save_02_variant_CheckSkipPreReserialisation
+100.6 note save_02_variant_CheckSkipPreReserialisation: request returned true (CheckSkipPreReserialisation = true)
+123.1 measuring save_03_variant_CheckSkipPreReserialisation
+126.1 note save_03_variant_CheckSkipPreReserialisation: request returned true (CheckSkipPreReserialisation = true)
+148.6 measuring save_04_baseline_CheckSkipPreReserialisation
+151.6 note save_04_baseline_CheckSkipPreReserialisation: request returned true (CheckSkipPreReserialisation = false)
+174.1 measuring save_05_baseline_CheckSkipPostReserialisation
+177.1 note save_05_baseline_CheckSkipPostReserialisation: request returned true (CheckSkipPostReserialisation = false)
+199.6 measuring save_06_variant_CheckSkipPostReserialisation
+202.7 note save_06_variant_CheckSkipPostReserialisation: request returned true (CheckSkipPostReserialisation = true)
+225.2 measuring save_07_variant_CheckSkipPostReserialisation
+228.2 note save_07_variant_CheckSkipPostReserialisation: request returned true (CheckSkipPostReserialisation = true)
+250.7 measuring save_08_baseline_CheckSkipPostReserialisation
+253.7 note save_08_baseline_CheckSkipPostReserialisation: request returned true (CheckSkipPostReserialisation = false)
+296.2 measuring save_09_baseline_CrowdDensity
+299.2 note save_09_baseline_CrowdDensity: request returned true (CrowdDensity = Medium)
+316.7 note settings apply path: hud controller -> RequestSaveUserSettings
+341.8 measuring save_10_variant_CrowdDensity
+344.8 note save_10_variant_CrowdDensity: request returned true (CrowdDensity = High)
+387.3 measuring save_11_variant_CrowdDensity
+390.3 note save_11_variant_CrowdDensity: request returned true (CrowdDensity = High)
+432.8 measuring save_12_baseline_CrowdDensity
+435.8 note save_12_baseline_CrowdDensity: request returned true (CrowdDensity = Medium)
+453.3 sweep_done savestall 12 saves

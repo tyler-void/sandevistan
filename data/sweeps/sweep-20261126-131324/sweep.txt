@@ -1,0 +1,5 @@
+block|pass|idx|kind|name|state|actual|frames|mean_ms|p50_ms|p95_ms|p99_ms|max_ms|rain|gametime|h50|h100|loc|vram
+# t0=5493907 variants=1 passes=1 measure=8 settle=3 locations=1 traverse=false
+2|1|1|toggle|toggle:Bloom=true|baseline|true|373|21.487|21.482|22.274|22.500|23.396|0.000|5493997|0|0|jp_jigjig_street|1795673747622;4992.3;5070.4;724.1;15505.7;5198.1;2726
+3|1|1|toggle|toggle:Bloom=true|variant|true|372|21.511|21.484|22.209|22.398|23.046|0.000|5493996|0|0|jp_jigjig_street|1795673761161;4994.1;5070.4;724.1;15505.7;5198.1;2993
+4|1|0|-|final|baseline|-|370|21.667|21.665|22.410|22.752|23.179|0.000|5493997|0|0|jp_jigjig_street|1795673774708;5001.3;5070.4;724.1;15505.7;5198.1;3260

@@ -1,0 +1,4 @@
+﻿# sdv_stall 0.2.0 (our RED4ext plugin, src\sdv_stall), installed 2026-11-26
+red4ext\plugins\sdv_stall\sdv_stall.dll  sha256 64A379F9768A72998B099D92FFDB7C29E7715FB4623C0A6E63F6B86988B105CD
+# inert unless red4ext\plugins\sdv_stall\stall.enable exists (sweep.ps1 -Stall creates and removes it); 'savetrace=1' in it enables the vtable save-hook wrappers
+# writes (only while enabled): red4ext\plugins\sdv_stall\dumps\, systems.txt, marks.txt, savetrace.txt

@@ -1,0 +1,55 @@
+2026-11-26T21:24:10.557|0.0 armed run=sweep-20261126-212349
+2026-11-26T21:24:10.559|0.0 note sweep plan: 0 variants, 1 passes, measure 5 s
+2026-11-26T21:24:11.030|0.1 note saves offered: AutoSave-3,AutoSave-19,AutoSave-18,AutoSave-17,AutoSave-16,AutoSave-15,AutoSave-14,AutoSave-13,AutoSave-12,AutoSave-11,AutoSave-10,AutoSave-9,AutoSave-8,AutoSave-7,AutoSave-6,AutoSave-5,AutoSave-4,AutoSave-2,AutoSave-1,AutoSave-0,ManualSave-5,ManualSave-3,ManualSave-1,ManualSave-2,ManualSave-0
+2026-11-26T21:24:11.075|0.1 note runtime list DLSS|index=5|values=Auto,DLAA,Quality,Balanced,Performance,Ultra Performance,Dynamic
+2026-11-26T21:24:11.093|0.1 note runtime list DLSS_BackendPreset|index=0|values=Transformer,Transformer2,Legacy
+2026-11-26T21:24:11.096|0.1 note runtime list ResolutionScaling|index=1|values=Off,DLSS,FSR2,XeSS
+2026-11-26T21:24:11.098|0.1 note runtime list Resolution|index=20|values=1024x768,1152x864,1280x720,1280x768,1280x800,1280x960,1280x1024,1360x768,1366x768,1400x1050,1440x900,1440x1080,1600x900,1600x1024,1600x1200,1680x1050,1920x1080,1920x1200,1920x1440,2560x1440,3440x1440,3840x2160
+2026-11-26T21:24:11.108|0.1 note runtime list WindowMode|index=1|values=Windowed,BorderlessWindowed,Fullscreen
+2026-11-26T21:24:11.110|0.1 loading_save ManualSave-3 (index 21)
+2026-11-26T21:24:12.932|2.1 note load call issued: LoadModdedSave(21)
+2026-11-26T21:24:17.695|7.0 in_world settling 30 s
+2026-11-26T21:24:47.760|37.0 note time lock: GetGameTimeStamp=5493919.5
+2026-11-26T21:24:47.766|37.0 note loading-screen detector self-check: nothing detected in gameplay (ok)
+2026-11-26T21:24:47.768|37.0 sweep_begin 0 variants, 5 location(s)
+2026-11-26T21:24:47.771|37.0 location 1 start_save (hopping)
+2026-11-26T21:24:47.774|37.0 measuring L1_hop_start_save
+2026-11-26T21:24:47.775|37.0 note hop to start_save: 0 m at 40 m/s (~0 s)
+2026-11-26T21:24:47.777|37.1 location 1 start_save (settling 15 s)
+2026-11-26T21:25:02.726|52.1 note at start_save: player -1522.3 -627.9 7.6
+2026-11-26T21:25:02.728|52.1 shot p0_001_world_start_save
+2026-11-26T21:25:08.403|57.6 measuring L1_p1_000_baseline_final
+2026-11-26T21:25:13.286|62.6 shot L1_p1_000_baseline_final
+2026-11-26T21:25:16.018|65.1 location 2 jp_jigjig_street (hopping)
+2026-11-26T21:25:16.023|65.1 measuring L2_hop_jp_jigjig_street
+2026-11-26T21:25:16.024|65.1 note hop to jp_jigjig_street: 1727 m at 40 m/s (~43 s)
+2026-11-26T21:25:59.182|108.3 location 2 jp_jigjig_street (settling 15 s)
+2026-11-26T21:26:14.052|123.3 note at jp_jigjig_street: player -641.4 858.1 18.9
+2026-11-26T21:26:14.055|123.3 shot p0_002_world_jp_jigjig_street
+2026-11-26T21:26:19.738|128.9 measuring L2_p1_000_baseline_final
+2026-11-26T21:26:24.544|133.9 shot L2_p1_000_baseline_final
+2026-11-26T21:26:27.261|136.4 location 3 kb_kabuki_market_ft (hopping)
+2026-11-26T21:26:27.263|136.4 measuring L3_hop_kb_kabuki_market_ft
+2026-11-26T21:26:27.266|136.4 note hop to kb_kabuki_market_ft: 1263 m at 40 m/s (~32 s)
+2026-11-26T21:26:58.720|168.0 location 3 kb_kabuki_market_ft (settling 15 s)
+2026-11-26T21:27:13.697|183.0 note at kb_kabuki_market_ft: player -1159.1 2010.5 12.1
+2026-11-26T21:27:13.698|183.0 shot p0_003_world_kb_kabuki_market_ft
+2026-11-26T21:27:19.462|188.5 measuring L3_p1_000_baseline_final
+2026-11-26T21:27:24.325|193.5 shot L3_p1_000_baseline_final
+2026-11-26T21:27:26.637|196.0 location 4 dt_eden_plaza (hopping)
+2026-11-26T21:27:26.640|196.0 measuring L4_hop_dt_eden_plaza
+2026-11-26T21:27:26.643|196.0 note hop to dt_eden_plaza: 4555 m at 40 m/s (~114 s)
+2026-11-26T21:29:20.783|309.9 location 4 dt_eden_plaza (settling 15 s)
+2026-11-26T21:29:35.576|324.9 note at dt_eden_plaza: player -1693.0 -2513.3 39.7
+2026-11-26T21:29:35.579|324.9 shot p0_004_world_dt_eden_plaza
+2026-11-26T21:29:41.243|330.4 measuring L4_p1_000_baseline_final
+2026-11-26T21:29:46.005|335.4 shot L4_p1_000_baseline_final
+2026-11-26T21:29:48.709|337.9 location 5 bl_sunset_motel_ext (hopping)
+2026-11-26T21:29:48.713|337.9 measuring L5_hop_bl_sunset_motel_ext
+2026-11-26T21:29:48.716|337.9 note hop to bl_sunset_motel_ext: 3779 m at 40 m/s (~94 s)
+2026-11-26T21:31:23.243|432.5 location 5 bl_sunset_motel_ext (settling 15 s)
+2026-11-26T21:31:38.427|447.5 note at bl_sunset_motel_ext: player 1659.9 -769.4 49.9
+2026-11-26T21:31:38.429|447.5 shot p0_005_world_bl_sunset_motel_ext
+2026-11-26T21:31:43.926|453.0 measuring L5_p1_000_baseline_final
+2026-11-26T21:31:48.676|458.0 shot L5_p1_000_baseline_final
+2026-11-26T21:31:51.101|460.5 sweep_done 10 blocks

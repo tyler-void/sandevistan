@@ -1,0 +1,15 @@
+2026-11-26T12:25:43.519|0.0 armed run=sweep-20261126-122455
+2026-11-26T12:25:43.527|0.0 note sweep plan: 2 variants, 1 passes, measure 90 s
+2026-11-26T12:25:43.531|0.2 note saves offered: AutoSave-7,AutoSave-6,AutoSave-5,AutoSave-4,AutoSave-2,AutoSave-1,AutoSave-0,AutoSave-3,AutoSave-19,AutoSave-18,AutoSave-17,AutoSave-16,AutoSave-15,AutoSave-14,AutoSave-13,AutoSave-12,AutoSave-11,AutoSave-10,AutoSave-9,AutoSave-8,ManualSave-5,ManualSave-3,ManualSave-1,ManualSave-2,ManualSave-0
+2026-11-26T12:25:43.535|0.2 loading_save ManualSave-3 (index 21)
+2026-11-26T12:25:46.233|2.7 note load call issued: LoadModdedSave(21)
+2026-11-26T12:26:04.836|21.2 in_world settling 40 s
+2026-11-26T12:26:44.662|61.3 note time lock: GetGameTimeStamp=5493960.5
+2026-11-26T12:26:44.665|61.3 note loading-screen detector self-check: nothing detected in gameplay (ok)
+2026-11-26T12:26:44.671|61.3 sweep_begin 2 variants, 1 location(s)
+2026-11-26T12:26:44.678|61.3 location 1 jp_jigjig_street (hopping)
+2026-11-26T12:26:44.682|61.3 note hop to jp_jigjig_street: 1727 m at 40 m/s (~43 s)
+2026-11-26T12:27:31.087|107.8 location 1 jp_jigjig_street (settling 45 s)
+2026-11-26T12:28:16.312|152.8 note at jp_jigjig_street: player -641.4 858.1 18.9
+2026-11-26T12:28:16.314|152.8 shot p0_001_world_jp_jigjig_street
+2026-11-26T12:28:21.739|158.3 measuring p1_001_baseline_Bloom

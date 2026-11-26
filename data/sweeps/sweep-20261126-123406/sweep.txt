@@ -1,0 +1,3 @@
+block|pass|idx|kind|name|state|actual|frames|mean_ms|p50_ms|p95_ms|p99_ms|max_ms|rain|gametime|h50|h100|loc|vram
+# t0=5494016 variants=1 passes=1 measure=90 settle=3 locations=1 traverse=false
+2|1|1|toggle|toggle:VolumetricFog=false|baseline|true|4052|22.211|22.201|22.972|23.403|25.417|0.000|5494782|0|0|jp_jigjig_street|1795671504799;5023.7;5115.0;747.4;15505.7;5193.3;4992

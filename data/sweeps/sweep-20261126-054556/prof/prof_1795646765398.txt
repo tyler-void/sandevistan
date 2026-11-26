@@ -1,0 +1,6 @@
+# window 5.1 s, attribution ON (validated 18/18), inclusive script ms per second | calls per second | kind | name
+3.914|2|static|RegisterCallback
+0.017|0|static|StatsEffectsEnumToTDBID
+0.012|2|static|GetCallbackSystem
+0.003|0|virtual|?
+0.002|0|static|SetRunMode

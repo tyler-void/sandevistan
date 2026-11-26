@@ -1,0 +1,35 @@
+# Engine-level knobs (GameOptions, not in the menu), measured live at the user's settings.
+# Each line: what the engine does at the default, and the hypothesis being tested.
+# Placebos (value == current) -> noise floor.
+toggle|Developer/FeatureToggles|Bloom|true
+# dropped: equals its default (6), an accidental placebo  | option|Rendering/Shadows|CascadeRange0|6
+# --- Sun shadow cascades: drop small meshes from far cascades (default min mesh size 0.1/0.5/1.5/2.0 m)
+# deprioritised: cascade pass costs 0.16 ms toggled off (< 0.3 ms REAL threshold) in the GPU-bound standing scenario  | option|Rendering/Shadows|CascadesHeuristicMinMeshSizeInCascade1|1.0
+# deprioritised: cascade pass costs 0.16 ms toggled off (< 0.3 ms REAL threshold) in the GPU-bound standing scenario  | option|Rendering/Shadows|CascadesHeuristicMinMeshSizeInCascade2|3.0
+# deprioritised: cascade pass costs 0.16 ms toggled off (< 0.3 ms REAL threshold) in the GPU-bound standing scenario  | option|Rendering/Shadows|CascadesHeuristicMinMeshSizeInCascade3|4.0
+# deprioritised: cascade pass costs 0.16 ms toggled off (< 0.3 ms REAL threshold) in the GPU-bound standing scenario  | option|Rendering/Shadows|CascadesHeuristicMinMeshAutohideDistInCascade3|30
+# deprioritised: cascade pass costs 0.16 ms toggled off (< 0.3 ms REAL threshold) in the GPU-bound standing scenario  | option|Rendering/Shadows|DistantHeuristicMinMeshSizeInCascade0|4.0
+# --- cascade split distances (default 6/20/50/100 m): shorter far cascades = fewer objects rendered into them
+# deprioritised: cascade pass costs 0.16 ms toggled off (< 0.3 ms REAL threshold) in the GPU-bound standing scenario  | option|Rendering/Shadows|CascadeRange2|35
+# deprioritised: cascade pass costs 0.16 ms toggled off (< 0.3 ms REAL threshold) in the GPU-bound standing scenario  | option|Rendering/Shadows|CascadeRange3|70
+# --- async compute: what overlapping compute with graphics buys on this GPU (turning it off measures the gain)
+option|Rendering/AsyncCompute|Enable|false
+option|Rendering/AsyncCompute|SSAO|false
+option|Rendering/AsyncCompute|BuildDepthChain|false
+option|Rendering/AsyncCompute|DPL|false
+# --- variable rate shading (on by default): its current saving, and a more aggressive threshold
+option|Rendering/VariableRateShading|Enable|false
+option|Rendering/VariableRateShading|VarianceCutoff|0.05
+option|Rendering/VariableRateShading|MotionFactor|1.0
+# --- GI: checkerboarded GI is on; turning it off shows what it saves
+option|Rendering|CheckerboardGI|false
+# --- depth prepass: which meshes get a depth-only pass (default factor 100 / 0.005)
+option|Rendering|DepthPrepassDistanceFactor|50
+option|Rendering|DepthPrepassDistanceFactor|200
+# --- CPU-side: software occlusion buffer size, particle offscreen updates, AI tick rates per LOD
+option|Occlusion|DepthBufferDimScale|4
+option|Occlusion|DepthBufferDimScale|8
+option|Rendering/Particles|OffscreenUpdateFrequency|6
+# other scenario: CPU-side, run in driving/combat/CrowdDensity High, not GPU-bound standing  | option|AI|LOD1TickRate|8
+# other scenario: CPU-side, run in driving/combat/CrowdDensity High, not GPU-bound standing  | option|AI|LOD2TickRate|16
+# other scenario: CPU-side, run in driving/combat/CrowdDensity High, not GPU-bound standing  | option|AI|LOD3TickRate|32

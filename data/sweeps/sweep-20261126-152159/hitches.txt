@@ -1,0 +1,2 @@
+block|tag|ms|vram(unixMs|localMB|budgetMB|nonLocalMB|nonLocalBudgetMB|maxLocalMB|n)
+9|L1_p2_001_baseline_Bloom|160.0|1795681675894;5083.2;5070.4;746.4;15505.7;5168.1;6929

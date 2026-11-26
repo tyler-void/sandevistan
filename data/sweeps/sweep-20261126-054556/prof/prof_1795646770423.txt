@@ -1,0 +1,18 @@
+# window 5.0 s, attribution ON (validated 49/49), inclusive script ms per second | calls per second | kind | name
+0.039|1|static|RegisterToCallback
+0.009|0|static|PlayLibraryAnimationOnTargets
+0.005|0|static|SelectWidgets;inkWidgetinkSelectionRuleString
+0.004|0|static|GetUserData
+0.003|0|static|RegisterToGlobalInputCallback
+0.002|0|virtual|GetEntries;EntryType
+0.001|0|virtual|GetPackage;CName
+0.001|0|static|GetValues
+0.001|0|static|OperatorLogicAnd;BoolSkipBool;Bool
+0.001|0|static|Select
+0.000|0|virtual|GetFallback;
+0.000|0|static|GetRootWidget
+0.000|1|static|OperatorLess;Int32Int32;Bool
+0.000|0|virtual|?
+0.000|0|static|OperatorLogicNot;Bool;Bool
+0.000|0|static|OperatorAssignAdd;OutInt32Int32;Int32
+0.000|0|static|GetRootWidget

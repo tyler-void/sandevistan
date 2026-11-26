@@ -1,0 +1,2 @@
+DLSS|index=3|values=Auto,DLAA,Quality,Balanced,Performance,Ultra Performance,Dynamic
+DLSS_BackendPreset|index=0|values=Transformer,Transformer2,Legacy

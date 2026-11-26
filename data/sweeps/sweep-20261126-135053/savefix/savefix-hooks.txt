@@ -1,0 +1,3 @@
+hook flush     hash 2790265091 -> attached (rva 0x2feeeb4)
+hook finalise  hash 462622170 -> attached (rva 0x2feedf4)
+hook gapopen   hash 1157577262 -> attached (rva 0x2bd3500)

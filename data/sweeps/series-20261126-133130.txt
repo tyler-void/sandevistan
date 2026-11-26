@@ -1,0 +1,6 @@
+13:31:30 start T settings: action_buttons=False, input_hints=False
+13:34:26 T -> RESULT done sweep-20261126-133130
+13:34:26 start T2 settings: action_buttons=False, input_hints=False, DLSS_BackendPreset=Transformer2
+13:37:23 T2 -> RESULT done sweep-20261126-133426
+13:37:23 start L settings: action_buttons=False, input_hints=False, DLSS_BackendPreset=Legacy
+13:40:20 L -> RESULT done sweep-20261126-133723

@@ -1,0 +1,5 @@
+[
+  {"name":"LocalShadowsMapUpdatesPerFrame","display_name":"LocalShadowsMapUpdatesPerFrame","description":"sandevistan experiment","order":90,"is_visible":true,"in_pre_game":true,"in_game":true,"update_policy":"require_confirmation","type":"int","value":4,"default_value":4,"min_value":0,"max_value":64,"step_value":1},
+  {"name":"LocalShadowsResolution","display_name":"LocalShadowsResolution","description":"sandevistan experiment","order":91,"is_visible":true,"in_pre_game":true,"in_game":true,"update_policy":"require_confirmation","type":"int","value":1024,"default_value":1024,"min_value":128,"max_value":4096,"step_value":128},
+  {"name":"StaticResolutionScaling","display_name":"StaticResolutionScaling","description":"sandevistan experiment","order":92,"is_visible":true,"in_pre_game":true,"in_game":true,"update_policy":"require_confirmation","type":"int","value":100,"default_value":100,"min_value":25,"max_value":100,"step_value":1}
+]

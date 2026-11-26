@@ -1,0 +1,73 @@
+2026-11-26T15:22:20.115|0.0 armed run=sweep-20261126-152159
+2026-11-26T15:22:20.122|0.0 note sweep plan: 2 variants, 2 passes, measure 10 s
+2026-11-26T15:22:20.134|0.1 note saves offered: AutoSave-1,AutoSave-0,AutoSave-3,AutoSave-19,AutoSave-18,AutoSave-17,AutoSave-16,AutoSave-15,AutoSave-14,AutoSave-13,AutoSave-12,AutoSave-11,AutoSave-10,AutoSave-9,AutoSave-8,AutoSave-7,AutoSave-6,AutoSave-5,AutoSave-4,AutoSave-2,ManualSave-5,ManualSave-3,ManualSave-1,ManualSave-2,ManualSave-0
+2026-11-26T15:22:20.142|0.1 note runtime list DLSS|index=2|values=Auto,DLAA,Quality,Balanced,Performance,Ultra Performance,Dynamic
+2026-11-26T15:22:20.147|0.1 note runtime list DLSS_BackendPreset|index=0|values=Transformer,Transformer2,Legacy
+2026-11-26T15:22:20.161|0.1 loading_save ManualSave-3 (index 21)
+2026-11-26T15:22:22.324|2.1 note load call issued: LoadModdedSave(21)
+2026-11-26T15:22:27.040|6.7 in_world settling 40 s
+2026-11-26T15:23:06.967|46.7 note time lock: GetGameTimeStamp=5493983
+2026-11-26T15:23:06.971|46.7 note loading-screen detector self-check: nothing detected in gameplay (ok)
+2026-11-26T15:23:06.973|46.7 sweep_begin 2 variants, 3 location(s)
+2026-11-26T15:23:06.976|46.7 location 1 jp_jigjig_street (hopping)
+2026-11-26T15:23:06.980|46.7 note hop to jp_jigjig_street: 1727 m at 40 m/s (~43 s)
+2026-11-26T15:23:50.090|89.9 location 1 jp_jigjig_street (settling 45 s)
+2026-11-26T15:24:34.845|134.9 note at jp_jigjig_street: player -641.4 858.1 18.9
+2026-11-26T15:24:34.847|134.9 shot p0_001_world_jp_jigjig_street
+2026-11-26T15:24:40.549|140.4 measuring L1_p1_001_baseline_Bloom
+2026-11-26T15:24:50.341|150.4 shot L1_p1_001_baseline_Bloom
+2026-11-26T15:24:53.040|152.9 note applied toggle:Bloom=true -> engine now true
+2026-11-26T15:24:56.031|155.9 measuring L1_p1_001_variant_Bloom
+2026-11-26T15:25:06.250|165.9 shot L1_p1_001_variant_Bloom
+2026-11-26T15:25:33.599|193.5 measuring L1_p1_002_baseline_CrowdDensity
+2026-11-26T15:25:43.804|203.5 shot L1_p1_002_baseline_CrowdDensity
+2026-11-26T15:25:46.064|206.0 note settings apply path: hud controller -> RequestSaveUserSettings
+2026-11-26T15:25:46.066|206.0 note applied setting:CrowdDensity=High -> engine now High
+2026-11-26T15:26:11.256|231.0 measuring L1_p1_002_variant_CrowdDensity
+2026-11-26T15:26:21.123|241.0 shot L1_p1_002_variant_CrowdDensity
+2026-11-26T15:26:48.897|268.5 measuring L1_p2_002_variant_CrowdDensity
+2026-11-26T15:27:24.168|304.2 measuring L1_p2_002_baseline_CrowdDensity
+2026-11-26T15:27:37.831|317.8 measuring L1_p2_001_variant_Bloom
+2026-11-26T15:27:51.482|331.4 measuring L1_p2_001_baseline_Bloom
+2026-11-26T15:28:05.053|345.1 measuring L1_p2_000_baseline_final
+2026-11-26T15:28:15.734|355.7 location 2 cc_arasaka_tower_ft (hopping)
+2026-11-26T15:28:15.736|355.7 note hop to cc_arasaka_tower_ft: 1149 m at 40 m/s (~29 s)
+2026-11-26T15:28:44.653|384.4 location 2 cc_arasaka_tower_ft (settling 45 s)
+2026-11-26T15:29:29.492|429.4 note at cc_arasaka_tower_ft: player -1444.6 36.3 16.1
+2026-11-26T15:29:29.494|429.4 shot p0_002_world_cc_arasaka_tower_ft
+2026-11-26T15:29:35.184|434.9 measuring L2_p1_001_baseline_Bloom
+2026-11-26T15:29:44.972|444.9 shot L2_p1_001_baseline_Bloom
+2026-11-26T15:29:47.689|447.4 note applied toggle:Bloom=true -> engine now true
+2026-11-26T15:29:50.693|450.4 measuring L2_p1_001_variant_Bloom
+2026-11-26T15:30:00.498|460.5 shot L2_p1_001_variant_Bloom
+2026-11-26T15:30:27.968|488.0 measuring L2_p1_002_baseline_CrowdDensity
+2026-11-26T15:30:38.184|498.0 shot L2_p1_002_baseline_CrowdDensity
+2026-11-26T15:30:40.488|500.5 note applied setting:CrowdDensity=High -> engine now High
+2026-11-26T15:31:05.691|525.5 measuring L2_p1_002_variant_CrowdDensity
+2026-11-26T15:31:15.513|535.5 shot L2_p1_002_variant_CrowdDensity
+2026-11-26T15:31:43.074|563.0 measuring L2_p2_002_variant_CrowdDensity
+2026-11-26T15:32:18.941|598.7 measuring L2_p2_002_baseline_CrowdDensity
+2026-11-26T15:32:32.579|612.3 measuring L2_p2_001_variant_Bloom
+2026-11-26T15:32:46.224|625.9 measuring L2_p2_001_baseline_Bloom
+2026-11-26T15:32:59.866|639.6 measuring L2_p2_000_baseline_final
+2026-11-26T15:33:10.533|650.2 location 3 kb_kabuki_market_ft (hopping)
+2026-11-26T15:33:10.535|650.2 note hop to kb_kabuki_market_ft: 1995 m at 40 m/s (~50 s)
+2026-11-26T15:34:00.075|700.1 location 3 kb_kabuki_market_ft (settling 45 s)
+2026-11-26T15:34:45.413|745.1 note at kb_kabuki_market_ft: player -1159.1 2010.5 12.1
+2026-11-26T15:34:45.414|745.1 shot p0_003_world_kb_kabuki_market_ft
+2026-11-26T15:34:50.711|750.6 measuring L3_p1_001_baseline_Bloom
+2026-11-26T15:35:00.950|760.6 shot L3_p1_001_baseline_Bloom
+2026-11-26T15:35:03.264|763.1 note applied toggle:Bloom=true -> engine now true
+2026-11-26T15:35:06.285|766.1 measuring L3_p1_001_variant_Bloom
+2026-11-26T15:35:16.102|776.1 shot L3_p1_001_variant_Bloom
+2026-11-26T15:35:43.660|803.7 measuring L3_p1_002_baseline_CrowdDensity
+2026-11-26T15:35:53.952|813.7 shot L3_p1_002_baseline_CrowdDensity
+2026-11-26T15:35:56.381|816.2 note applied setting:CrowdDensity=High -> engine now High
+2026-11-26T15:36:21.169|841.2 measuring L3_p1_002_variant_CrowdDensity
+2026-11-26T15:36:31.414|851.2 shot L3_p1_002_variant_CrowdDensity
+2026-11-26T15:36:59.042|878.7 measuring L3_p2_002_variant_CrowdDensity
+2026-11-26T15:37:34.514|914.3 measuring L3_p2_002_baseline_CrowdDensity
+2026-11-26T15:37:48.186|928.0 measuring L3_p2_001_variant_Bloom
+2026-11-26T15:38:01.818|941.6 measuring L3_p2_001_baseline_Bloom
+2026-11-26T15:38:15.495|955.3 measuring L3_p2_000_baseline_final
+2026-11-26T15:38:26.157|965.9 sweep_done 30 blocks

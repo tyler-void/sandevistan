@@ -1,0 +1,74 @@
+0.0 armed run=sweep-20261126-010524
+0.0 note sweep plan: 9 variants, 2 passes, measure 8 s
+0.1 note saves offered: AutoSave-3,ManualSave-5,ManualSave-3,ManualSave-1,ManualSave-2,ManualSave-0
+0.1 loading_save ManualSave-3 (index 2)
+2.1 note load call issued: LoadModdedSave(2)
+5.7 in_world settling 30 s
+35.7 note time lock: GetGameTimeStamp=5493943.5
+35.7 sweep_begin 9 variants
+35.7 shot p0_000_world_start
+38.7 measuring p1_001_baseline_Bloom
+46.8 shot p1_001_baseline_Bloom
+49.3 note applied toggle:Bloom=true -> engine now true
+52.3 measuring p1_001_variant_Bloom
+60.3 shot p1_001_variant_Bloom
+65.8 measuring p1_002_baseline_VolumetricFog
+73.8 shot p1_002_baseline_VolumetricFog
+76.3 note applied toggle:VolumetricFog=false -> engine now false
+79.3 measuring p1_002_variant_VolumetricFog
+87.3 shot p1_002_variant_VolumetricFog
+92.8 measuring p1_003_baseline_SSAO
+100.8 shot p1_003_baseline_SSAO
+103.3 note applied toggle:SSAO=false -> engine now false
+106.3 measuring p1_003_variant_SSAO
+114.3 shot p1_003_variant_SSAO
+120.9 measuring p1_004_baseline_VolumetricFogResolution
+128.9 shot p1_004_baseline_VolumetricFogResolution
+131.4 note applied setting:VolumetricFogResolution=Low -> engine now Low
+135.4 measuring p1_004_variant_VolumetricFogResolution
+143.4 shot p1_004_variant_VolumetricFogResolution
+149.9 measuring p1_005_baseline_ScreenSpaceReflectionsQuality
+157.9 shot p1_005_baseline_ScreenSpaceReflectionsQuality
+160.5 note applied setting:ScreenSpaceReflectionsQuality=Off -> engine now Off
+164.5 measuring p1_005_variant_ScreenSpaceReflectionsQuality
+172.5 shot p1_005_variant_ScreenSpaceReflectionsQuality
+179.0 measuring p1_006_baseline_CascadedShadowsResolution
+187.0 shot p1_006_baseline_CascadedShadowsResolution
+189.5 note applied setting:CascadedShadowsResolution=Low -> engine now Low
+193.5 measuring p1_006_variant_CascadedShadowsResolution
+201.5 shot p1_006_variant_CascadedShadowsResolution
+210.0 measuring p1_007_baseline_DLSS
+218.0 shot p1_007_baseline_DLSS
+220.6 note applied setting:DLSS=Balanced -> engine now Balanced
+226.6 measuring p1_007_variant_DLSS
+234.6 shot p1_007_variant_DLSS
+262.1 measuring p1_008_baseline_CrowdDensity
+270.1 shot p1_008_baseline_CrowdDensity
+272.6 note applied setting:CrowdDensity=High -> engine now High
+297.6 measuring p1_008_variant_CrowdDensity
+305.6 shot p1_008_variant_CrowdDensity
+311.2 measuring p1_009_baseline_Hair
+319.2 shot p1_009_baseline_Hair
+321.7 note applied toggle:Hair=true -> engine now true
+324.7 measuring p1_009_variant_Hair
+332.7 shot p1_009_variant_Hair
+338.2 measuring p2_009_baseline_Hair
+349.8 measuring p2_009_variant_Hair
+383.4 measuring p2_008_baseline_CrowdDensity
+417.1 measuring p2_008_variant_CrowdDensity
+431.7 measuring p2_007_baseline_DLSS
+446.3 measuring p2_007_variant_DLSS
+458.9 measuring p2_006_baseline_CascadedShadowsResolution
+471.5 measuring p2_006_variant_CascadedShadowsResolution
+484.2 measuring p2_005_baseline_ScreenSpaceReflectionsQuality
+496.8 measuring p2_005_variant_ScreenSpaceReflectionsQuality
+509.5 measuring p2_004_baseline_VolumetricFogResolution
+522.1 measuring p2_004_variant_VolumetricFogResolution
+533.7 measuring p2_003_baseline_SSAO
+545.3 measuring p2_003_variant_SSAO
+557.0 measuring p2_002_baseline_VolumetricFog
+568.6 measuring p2_002_variant_VolumetricFog
+580.2 measuring p2_001_baseline_Bloom
+591.8 measuring p2_001_variant_Bloom
+603.5 measuring p2_000_baseline_final
+612.1 sweep_done 37 blocks

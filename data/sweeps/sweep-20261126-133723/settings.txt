@@ -1,0 +1,3 @@
+action_buttons=False
+input_hints=False
+DLSS_BackendPreset=Legacy

@@ -1,0 +1,2 @@
+# fix C: streaming-loader scratch buffer without zero-fill; baseline = observe (original), variant = fix
+native|SdvLoadFix|SdvLoadFixMode|1|settle=3

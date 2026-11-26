@@ -1,0 +1,6 @@
+red4ext\plugins\mod_settings\license.md
+red4ext\plugins\mod_settings\ModSettings.archive
+red4ext\plugins\mod_settings\ModSettings.archive.xl
+red4ext\plugins\mod_settings\module.reds
+red4ext\plugins\mod_settings\mod_settings.dll
+red4ext\plugins\mod_settings\packed.reds

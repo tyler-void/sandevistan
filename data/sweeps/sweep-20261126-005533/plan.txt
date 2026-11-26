@@ -1,0 +1,11 @@
+# Validation: does each mechanism actually change the frame (live), and how big is the noise?
+# kind|category-or-group|key|value[|settle=N]
+toggle|Developer/FeatureToggles|Bloom|true
+toggle|Developer/FeatureToggles|VolumetricFog|false
+toggle|Developer/FeatureToggles|SSAO|false
+setting|/graphics/advanced|VolumetricFogResolution|Low|settle=4
+setting|/graphics/advanced|ScreenSpaceReflectionsQuality|Off|settle=4
+setting|/graphics/advanced|CascadedShadowsResolution|Low|settle=4
+setting|/graphics/presets|DLSS|Balanced|settle=6
+setting|/gameplay/performance|CrowdDensity|High|settle=25
+toggle|Developer/FeatureToggles|Hair|true

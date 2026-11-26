@@ -1,0 +1,5 @@
+﻿# sdv_savefix 0.3.1 (our RED4ext plugin, src\sdv_savefix), installed 2026-11-26 evening, replaces 0.3 (backup: backups\sdv_savefix-0.3.dll): unverified chunks are recompressed + logged
+red4ext\plugins\sdv_savefix\sdv_savefix.dll  sha256 4BA165E45139404DD51ABB2C0BD8CC552106B82B91E9BAD5E6668DB609D93D4A
+red4ext\plugins\sdv_savefix\savefix.enable  (owner play config: fixA=1 fixB=1 quiet=1; sweep.ps1 -SaveFix keeps and restores it)
+# inert unless savefix.enable exists. Modes: observe (default), shadowB=1, fixB=1, fixA=1, quiet=1; runtime switch SdvSaveFix(name, on), refused when a helper did not resolve
+# writes (only while enabled): savefix-log.txt, savefix-hooks.txt

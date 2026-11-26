@@ -1,0 +1,13 @@
+# Third-party mod downloads: large, and not ours to redistribute
+mods/
+
+# Machine-specific: raw GPU telemetry and personal settings backups
+logs/
+backups/
+
+# local only (owner): working rules and the verbatim directive log
+CLAUDE.md
+docs/user-directives.md
+docs/worklist.md
+docs/morning-*.md
+docs/brief*.md

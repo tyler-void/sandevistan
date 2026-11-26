@@ -1,0 +1,20 @@
+2026-11-26T13:58:35.972|0.0 armed run=sweep-20261126-135816
+2026-11-26T13:58:35.988|0.0 note sweep plan: 0 variants, 3 passes, measure 8 s
+2026-11-26T13:58:36.001|0.1 note saves offered: AutoSave-12,AutoSave-11,AutoSave-10,AutoSave-9,AutoSave-8,AutoSave-7,AutoSave-6,AutoSave-5,AutoSave-4,AutoSave-2,AutoSave-1,AutoSave-0,AutoSave-3,AutoSave-19,AutoSave-18,AutoSave-17,AutoSave-16,AutoSave-15,AutoSave-14,AutoSave-13,ManualSave-5,ManualSave-3,ManualSave-1,ManualSave-2,ManualSave-0
+2026-11-26T13:58:36.024|0.1 note runtime list DLSS|index=2|values=Auto,DLAA,Quality,Balanced,Performance,Ultra Performance,Dynamic
+2026-11-26T13:58:36.040|0.1 note runtime list DLSS_BackendPreset|index=0|values=Transformer,Transformer2,Legacy
+2026-11-26T13:58:36.045|0.1 loading_save ManualSave-3 (index 21)
+2026-11-26T13:58:37.787|2.1 note load call issued: LoadModdedSave(21)
+2026-11-26T13:58:41.600|5.8 in_world settling 40 s
+2026-11-26T13:59:21.854|45.8 note time lock: GetGameTimeStamp=5494002.5
+2026-11-26T13:59:21.856|45.8 sweep_begin savestall: 4 saves + control, 20 s cycles (request at 3 s), 0 plan variants x 2 reps
+2026-11-26T13:59:22.278|46.3 measuring save_00_none_-
+2026-11-26T13:59:43.116|67.4 measuring save_01_forced_-
+2026-11-26T13:59:46.116|70.4 note save_01_forced_-: request returned true
+2026-11-26T14:00:04.466|88.4 measuring save_02_forced_-
+2026-11-26T14:00:07.443|91.4 note save_02_forced_-: request returned true
+2026-11-26T14:00:25.365|109.4 measuring save_03_forced_-
+2026-11-26T14:00:28.347|112.5 note save_03_forced_-: request returned true
+2026-11-26T14:00:46.295|130.5 measuring save_04_forced_-
+2026-11-26T14:00:49.273|133.5 note save_04_forced_-: request returned true
+2026-11-26T14:01:07.120|151.0 sweep_done savestall 4 saves

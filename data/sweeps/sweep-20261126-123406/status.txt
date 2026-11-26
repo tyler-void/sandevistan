@@ -1,0 +1,18 @@
+0.0 armed run=sweep-20261126-123406
+0.0 note sweep plan: 1 variants, 1 passes, measure 90 s
+0.1 note saves offered: AutoSave-8,AutoSave-7,AutoSave-6,AutoSave-5,AutoSave-4,AutoSave-2,AutoSave-1,AutoSave-0,AutoSave-3,AutoSave-19,AutoSave-18,AutoSave-17,AutoSave-16,AutoSave-15,AutoSave-14,AutoSave-13,AutoSave-12,AutoSave-11,AutoSave-10,AutoSave-9,ManualSave-5,ManualSave-3,ManualSave-1,ManualSave-2,ManualSave-0
+0.1 loading_save ManualSave-3 (index 21)
+2.1 note load call issued: LoadModdedSave(21)
+7.2 in_world settling 40 s
+47.2 note time lock: GetGameTimeStamp=5494016
+47.2 note loading-screen detector self-check: nothing detected in gameplay (ok)
+47.2 sweep_begin 1 variants, 1 location(s)
+47.2 location 1 jp_jigjig_street (hopping)
+47.2 note hop to jp_jigjig_street: 1727 m at 40 m/s (~43 s)
+90.4 location 1 jp_jigjig_street (settling 45 s)
+135.4 note at jp_jigjig_street: player -641.4 858.1 18.9
+135.4 shot p0_001_world_jp_jigjig_street
+142.9 measuring p1_001_baseline_VolumetricFog
+232.9 shot p1_001_baseline_VolumetricFog
+235.4 note applied toggle:VolumetricFog=false -> engine now false
+240.4 measuring p1_001_variant_VolumetricFog

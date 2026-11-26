@@ -1,0 +1,8 @@
+14:32:29 start T-B settings: DLSS=Balanced
+14:48:58 T-B -> RESULT done sweep-20261126-143230
+14:48:58 start L-Q settings: DLSS_BackendPreset=Legacy
+15:05:29 L-Q -> RESULT done sweep-20261126-144859
+15:05:29 start L-B settings: DLSS_BackendPreset=Legacy, DLSS=Balanced
+15:21:59 L-B -> RESULT done sweep-20261126-150529
+15:21:59 start T-Q2 settings: 
+15:38:30 T-Q2 -> RESULT done sweep-20261126-152159

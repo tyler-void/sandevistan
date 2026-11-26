@@ -1,0 +1,18 @@
+2026-11-26T17:29:11.790|0.0 armed run=sweep-20261126-172752
+2026-11-26T17:29:11.801|0.0 note sweep plan: 0 variants, 3 passes, measure 8 s
+2026-11-26T17:29:11.807|0.1 note saves offered: AutoSave-15,AutoSave-14,AutoSave-13,AutoSave-12,AutoSave-11,AutoSave-10,AutoSave-9,AutoSave-8,AutoSave-7,AutoSave-6,AutoSave-5,AutoSave-4,AutoSave-2,AutoSave-1,AutoSave-0,AutoSave-3,AutoSave-19,AutoSave-18,AutoSave-17,AutoSave-16,ManualSave-5,ManualSave-3,ManualSave-1,ManualSave-2,ManualSave-0
+2026-11-26T17:29:11.819|0.1 note runtime list DLSS|index=2|values=Auto,DLAA,Quality,Balanced,Performance,Ultra Performance,Dynamic
+2026-11-26T17:29:11.823|0.1 note runtime list DLSS_BackendPreset|index=0|values=Transformer,Transformer2,Legacy
+2026-11-26T17:29:11.827|0.1 note runtime list Resolution|index=20|values=1024x768,1152x864,1280x720,1280x768,1280x800,1280x960,1280x1024,1360x768,1366x768,1400x1050,1440x900,1440x1080,1600x900,1600x1024,1600x1200,1680x1050,1920x1080,1920x1200,1920x1440,2560x1440,3440x1440,3840x2160
+2026-11-26T17:29:11.831|0.1 note runtime list WindowMode|index=1|values=Windowed,BorderlessWindowed,Fullscreen
+2026-11-26T17:29:11.834|0.1 loading_save ManualSave-3 (index 21)
+2026-11-26T17:29:13.963|2.1 note load call issued: LoadModdedSave(21)
+2026-11-26T17:29:17.822|6.2 in_world settling 30 s
+2026-11-26T17:29:48.033|36.2 note time lock: GetGameTimeStamp=5493903
+2026-11-26T17:29:48.035|36.2 sweep_begin savestall: 2 saves + control, 20 s cycles (request at 3 s), 0 plan variants x 2 reps
+2026-11-26T17:29:48.463|36.7 measuring save_00_none_-
+2026-11-26T17:30:09.343|57.7 measuring save_01_forced_-
+2026-11-26T17:30:12.334|60.8 note save_01_forced_-: request returned true
+2026-11-26T17:30:30.284|78.8 measuring save_02_forced_-
+2026-11-26T17:30:33.280|81.8 note save_02_forced_-: request returned true
+2026-11-26T17:30:50.785|99.3 sweep_done savestall 2 saves

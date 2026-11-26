@@ -1,0 +1,2 @@
+# all three shadow systems off together vs on (live FeatureToggles), to resolve "single toggles ~0.8 ms vs all-off ~4.7 ms GPU"
+multi|toggle,Developer/FeatureToggles,CascadeShadows,false;toggle,Developer/FeatureToggles,LocalShadows,false;toggle,Developer/FeatureToggles,DistantShadows,false|AllShadowsOff|-|settle=5

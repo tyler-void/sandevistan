@@ -1,0 +1,9 @@
+red4ext\plugins\Codeware\Codeware.dll
+red4ext\plugins\Codeware\LICENSE
+red4ext\plugins\Codeware\THIRD_PARTY_LICENSES
+red4ext\plugins\Codeware\Data\KnownHashes.txt
+red4ext\plugins\Codeware\Scripts\Codeware.Global.reds
+red4ext\plugins\Codeware\Scripts\Codeware.Localization.reds
+red4ext\plugins\Codeware\Scripts\Codeware.reds
+red4ext\plugins\Codeware\Scripts\Codeware.UI.reds
+red4ext\plugins\Codeware\Scripts\Codeware.UI.TextInput.reds

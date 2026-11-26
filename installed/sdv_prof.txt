@@ -1,0 +1,2 @@
+red4ext\plugins\sdv_prof\sdv_prof.dll
+# own plugin (src/sdv_prof), built 2026-11-26 with MSVC 14.44 + RED4ext.SDK a34f0ad; inert unless prof.enable exists in the same folder at game start (then swaps script opcode handlers 0x24/0x25); prof_*.txt dumps are written there

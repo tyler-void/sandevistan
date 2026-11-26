@@ -1,0 +1,1 @@
+# no variants: a plain session (used with the memory census)

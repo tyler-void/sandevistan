@@ -1,0 +1,54 @@
+2026-11-26T19:19:30.901|0.0 armed run=sweep-20261126-191909
+2026-11-26T19:19:30.935|0.0 note sweep plan: 1 variants, 2 passes, measure 15 s
+2026-11-26T19:19:30.957|0.1 note saves offered: AutoSave-0,AutoSave-3,AutoSave-19,AutoSave-18,AutoSave-17,AutoSave-16,AutoSave-15,AutoSave-14,AutoSave-13,AutoSave-12,AutoSave-11,AutoSave-10,AutoSave-9,AutoSave-8,AutoSave-7,AutoSave-6,AutoSave-5,AutoSave-4,AutoSave-2,AutoSave-1,ManualSave-5,ManualSave-3,ManualSave-1,ManualSave-2,ManualSave-0
+2026-11-26T19:19:30.962|0.1 note runtime list DLSS|index=2|values=Auto,DLAA,Quality,Balanced,Performance,Ultra Performance,Dynamic
+2026-11-26T19:19:30.967|0.1 note runtime list DLSS_BackendPreset|index=0|values=Transformer,Transformer2,Legacy
+2026-11-26T19:19:30.974|0.1 note runtime list ResolutionScaling|index=0|values=Off,DLSS,FSR2,XeSS
+2026-11-26T19:19:31.016|0.1 note runtime list Resolution|index=20|values=1024x768,1152x864,1280x720,1280x768,1280x800,1280x960,1280x1024,1360x768,1366x768,1400x1050,1440x900,1440x1080,1600x900,1600x1024,1600x1200,1680x1050,1920x1080,1920x1200,1920x1440,2560x1440,3440x1440,3840x2160
+2026-11-26T19:19:31.043|0.1 note runtime list WindowMode|index=1|values=Windowed,BorderlessWindowed,Fullscreen
+2026-11-26T19:19:31.054|0.1 loading_save ManualSave-3 (index 21)
+2026-11-26T19:19:32.852|2.1 note load call issued: LoadModdedSave(21)
+2026-11-26T19:19:37.655|6.8 in_world settling 40 s
+2026-11-26T19:20:17.771|46.8 note time lock: GetGameTimeStamp=5494012
+2026-11-26T19:20:17.775|46.8 note loading-screen detector self-check: nothing detected in gameplay (ok)
+2026-11-26T19:20:17.778|46.8 sweep_begin 1 variants, 3 location(s)
+2026-11-26T19:20:17.781|46.8 location 1 jp_jigjig_street (hopping)
+2026-11-26T19:20:17.783|46.8 note hop to jp_jigjig_street: 1727 m at 40 m/s (~43 s)
+2026-11-26T19:21:00.733|90.0 location 1 jp_jigjig_street (settling 40 s)
+2026-11-26T19:21:40.785|130.0 note at jp_jigjig_street: player -641.4 858.1 18.9
+2026-11-26T19:21:40.786|130.0 shot p0_001_world_jp_jigjig_street
+2026-11-26T19:21:46.251|135.5 measuring L1_p1_001_baseline_Bloom
+2026-11-26T19:22:01.344|150.5 shot L1_p1_001_baseline_Bloom
+2026-11-26T19:22:04.067|153.1 note applied toggle:Bloom=true -> engine now true
+2026-11-26T19:22:07.093|156.1 measuring L1_p1_001_variant_Bloom
+2026-11-26T19:22:21.756|171.1 shot L1_p1_001_variant_Bloom
+2026-11-26T19:22:27.578|176.6 measuring L1_p2_001_variant_Bloom
+2026-11-26T19:22:46.081|195.3 measuring L1_p2_001_baseline_Bloom
+2026-11-26T19:23:04.678|213.9 measuring L1_p2_000_baseline_final
+2026-11-26T19:23:20.224|229.5 location 2 cc_arasaka_tower_ft (hopping)
+2026-11-26T19:23:20.226|229.5 note hop to cc_arasaka_tower_ft: 1149 m at 40 m/s (~29 s)
+2026-11-26T19:23:49.129|258.3 location 2 cc_arasaka_tower_ft (settling 40 s)
+2026-11-26T19:24:29.311|298.3 note at cc_arasaka_tower_ft: player -1444.6 36.3 16.1
+2026-11-26T19:24:29.313|298.3 shot p0_002_world_cc_arasaka_tower_ft
+2026-11-26T19:24:34.662|303.8 measuring L2_p1_001_baseline_Bloom
+2026-11-26T19:24:49.705|318.8 shot L2_p1_001_baseline_Bloom
+2026-11-26T19:24:52.066|321.3 note applied toggle:Bloom=true -> engine now true
+2026-11-26T19:24:55.121|324.3 measuring L2_p1_001_variant_Bloom
+2026-11-26T19:25:10.227|339.4 shot L2_p1_001_variant_Bloom
+2026-11-26T19:25:15.535|344.9 measuring L2_p2_001_variant_Bloom
+2026-11-26T19:25:34.460|363.5 measuring L2_p2_001_baseline_Bloom
+2026-11-26T19:25:52.980|382.2 measuring L2_p2_000_baseline_final
+2026-11-26T19:26:08.514|397.8 location 3 kb_kabuki_market_ft (hopping)
+2026-11-26T19:26:08.517|397.8 note hop to kb_kabuki_market_ft: 1995 m at 40 m/s (~50 s)
+2026-11-26T19:26:58.626|447.7 location 3 kb_kabuki_market_ft (settling 40 s)
+2026-11-26T19:27:38.712|487.7 note at kb_kabuki_market_ft: player -1159.1 2010.5 12.1
+2026-11-26T19:27:38.713|487.7 shot p0_003_world_kb_kabuki_market_ft
+2026-11-26T19:27:44.241|493.3 measuring L3_p1_001_baseline_Bloom
+2026-11-26T19:27:58.921|508.3 shot L3_p1_001_baseline_Bloom
+2026-11-26T19:28:01.769|510.8 note applied toggle:Bloom=true -> engine now true
+2026-11-26T19:28:04.845|513.8 measuring L3_p1_001_variant_Bloom
+2026-11-26T19:28:19.493|528.9 shot L3_p1_001_variant_Bloom
+2026-11-26T19:28:25.351|534.4 measuring L3_p2_001_variant_Bloom
+2026-11-26T19:28:43.953|553.0 measuring L3_p2_001_baseline_Bloom
+2026-11-26T19:29:02.536|571.7 measuring L3_p2_000_baseline_final
+2026-11-26T19:29:18.082|587.3 sweep_done 18 blocks

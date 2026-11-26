@@ -1,0 +1,13 @@
+block|tag|ms|vram(unixMs|localMB|budgetMB|nonLocalMB|nonLocalBudgetMB|maxLocalMB|n)
+0|save_01_baseline_CheckSkipPreReserialisation|135.6|1795663945948;4758.4;5128.0;705.7;15505.7;4951.1;1766
+0|save_02_variant_CheckSkipPreReserialisation|138.3|1795663971447;4757.1;5128.0;706.7;15505.7;4951.1;2269
+0|save_03_variant_CheckSkipPreReserialisation|134.4|1795663996985;4770.4;5128.0;706.7;15505.7;4951.1;2773
+0|save_04_baseline_CheckSkipPreReserialisation|135.4|1795664022528;4732.8;5128.0;706.7;15505.7;4951.1;3277
+0|save_05_baseline_CheckSkipPostReserialisation|153.0|1795664048047;4770.4;5128.0;706.7;15505.7;4951.1;3780
+0|save_06_variant_CheckSkipPostReserialisation|141.7|1795664073542;4710.1;5125.3;706.7;15505.7;4951.1;4283
+0|save_07_variant_CheckSkipPostReserialisation|137.3|1795664099078;4726.8;5128.0;706.7;15505.7;4951.1;4787
+0|save_08_baseline_CheckSkipPostReserialisation|135.3|1795664124605;4708.2;5125.3;707.7;15505.7;4951.1;5291
+0|save_09_baseline_CrowdDensity|136.6|1795664170131;4735.0;5128.0;707.7;15505.7;4951.1;6189
+0|save_10_variant_CrowdDensity|139.1|1795664215661;4764.1;5128.0;708.7;15505.7;4951.1;7087
+0|save_11_variant_CrowdDensity|139.8|1795664261191;4938.9;5128.0;708.7;15505.7;4951.1;7985
+0|save_12_baseline_CrowdDensity|137.0|1795664306731;4853.0;5128.0;708.7;15505.7;4978.7;8883

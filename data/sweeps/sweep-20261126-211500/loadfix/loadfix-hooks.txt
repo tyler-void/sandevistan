@@ -1,0 +1,1 @@
+make 0x7b2368 alloc 0x7b245c handle 0x7b23f0 descriptor 0x3059ff8 (rva); hook attached; ready 1; fix at start 1

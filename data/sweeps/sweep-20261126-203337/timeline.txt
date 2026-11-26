@@ -1,0 +1,78 @@
+2026-11-26T20:33:58.397|0.0 armed run=sweep-20261126-203337
+2026-11-26T20:33:58.439|0.0 note sweep plan: 1 variants, 6 passes, measure 20 s
+2026-11-26T20:33:58.462|0.1 note saves offered: AutoSave-9,AutoSave-8,AutoSave-7,AutoSave-6,AutoSave-5,AutoSave-4,AutoSave-2,AutoSave-1,AutoSave-0,AutoSave-3,AutoSave-19,AutoSave-18,AutoSave-17,AutoSave-16,AutoSave-15,AutoSave-14,AutoSave-13,AutoSave-12,AutoSave-11,AutoSave-10,ManualSave-5,ManualSave-3,ManualSave-1,ManualSave-2,ManualSave-0
+2026-11-26T20:33:58.499|0.1 note runtime list DLSS|index=5|values=Auto,DLAA,Quality,Balanced,Performance,Ultra Performance,Dynamic
+2026-11-26T20:33:58.501|0.1 note runtime list DLSS_BackendPreset|index=0|values=Transformer,Transformer2,Legacy
+2026-11-26T20:33:58.504|0.1 note runtime list ResolutionScaling|index=1|values=Off,DLSS,FSR2,XeSS
+2026-11-26T20:33:58.553|0.1 note runtime list Resolution|index=20|values=1024x768,1152x864,1280x720,1280x768,1280x800,1280x960,1280x1024,1360x768,1366x768,1400x1050,1440x900,1440x1080,1600x900,1600x1024,1600x1200,1680x1050,1920x1080,1920x1200,1920x1440,2560x1440,3440x1440,3840x2160
+2026-11-26T20:33:58.557|0.1 note runtime list WindowMode|index=1|values=Windowed,BorderlessWindowed,Fullscreen
+2026-11-26T20:33:58.561|0.1 loading_save ManualSave-3 (index 21)
+2026-11-26T20:34:00.325|2.1 note load call issued: LoadModdedSave(21)
+2026-11-26T20:34:05.123|6.9 in_world settling 40 s
+2026-11-26T20:34:44.813|46.9 note time lock: GetGameTimeStamp=5494008
+2026-11-26T20:34:44.819|46.9 note loading-screen detector self-check: nothing detected in gameplay (ok)
+2026-11-26T20:34:44.823|46.9 sweep_begin 1 variants, 3 location(s)
+2026-11-26T20:34:44.828|46.9 location 1 jp_jigjig_street (hopping)
+2026-11-26T20:34:44.834|46.9 note hop to jp_jigjig_street: 1727 m at 40 m/s (~43 s)
+2026-11-26T20:35:28.279|90.1 location 1 jp_jigjig_street (settling 40 s)
+2026-11-26T20:36:07.949|130.1 note at jp_jigjig_street: player -641.4 858.1 18.9
+2026-11-26T20:36:07.952|130.1 shot p0_001_world_jp_jigjig_street
+2026-11-26T20:36:13.716|135.6 measuring L1_p1_001_baseline_SdvLoadFixMode
+2026-11-26T20:36:33.793|155.6 shot L1_p1_001_baseline_SdvLoadFixMode
+2026-11-26T20:36:36.060|158.1 note applied native:SdvLoadFixMode=1 -> engine now 1
+2026-11-26T20:36:39.073|161.1 measuring L1_p1_001_variant_SdvLoadFixMode
+2026-11-26T20:36:59.182|181.1 shot L1_p1_001_variant_SdvLoadFixMode
+2026-11-26T20:37:04.896|186.6 measuring L1_p2_001_variant_SdvLoadFixMode
+2026-11-26T20:37:28.508|210.3 measuring L1_p2_001_baseline_SdvLoadFixMode
+2026-11-26T20:37:52.070|233.9 measuring L1_p3_001_baseline_SdvLoadFixMode
+2026-11-26T20:38:15.774|257.5 measuring L1_p3_001_variant_SdvLoadFixMode
+2026-11-26T20:38:39.309|281.2 measuring L1_p4_001_variant_SdvLoadFixMode
+2026-11-26T20:39:02.980|304.8 measuring L1_p4_001_baseline_SdvLoadFixMode
+2026-11-26T20:39:26.461|328.4 measuring L1_p5_001_baseline_SdvLoadFixMode
+2026-11-26T20:39:50.093|352.0 measuring L1_p5_001_variant_SdvLoadFixMode
+2026-11-26T20:40:13.800|375.7 measuring L1_p6_001_variant_SdvLoadFixMode
+2026-11-26T20:40:37.357|399.3 measuring L1_p6_001_baseline_SdvLoadFixMode
+2026-11-26T20:41:00.957|422.9 measuring L1_p6_000_baseline_final
+2026-11-26T20:41:21.535|443.6 location 2 cc_arasaka_tower_ft (hopping)
+2026-11-26T20:41:21.540|443.6 note hop to cc_arasaka_tower_ft: 1149 m at 40 m/s (~29 s)
+2026-11-26T20:41:50.238|472.3 location 2 cc_arasaka_tower_ft (settling 40 s)
+2026-11-26T20:42:30.211|512.3 note at cc_arasaka_tower_ft: player -1444.6 36.3 16.1
+2026-11-26T20:42:30.215|512.3 shot p0_002_world_cc_arasaka_tower_ft
+2026-11-26T20:42:35.877|517.9 measuring L2_p1_001_baseline_SdvLoadFixMode
+2026-11-26T20:42:55.983|537.9 shot L2_p1_001_baseline_SdvLoadFixMode
+2026-11-26T20:42:58.614|540.4 note applied native:SdvLoadFixMode=1 -> engine now 1
+2026-11-26T20:43:01.252|543.4 measuring L2_p1_001_variant_SdvLoadFixMode
+2026-11-26T20:43:21.392|563.4 shot L2_p1_001_variant_SdvLoadFixMode
+2026-11-26T20:43:27.079|568.9 measuring L2_p2_001_variant_SdvLoadFixMode
+2026-11-26T20:43:50.614|592.6 measuring L2_p2_001_baseline_SdvLoadFixMode
+2026-11-26T20:44:14.324|616.2 measuring L2_p3_001_baseline_SdvLoadFixMode
+2026-11-26T20:44:37.894|639.8 measuring L2_p3_001_variant_SdvLoadFixMode
+2026-11-26T20:45:01.555|663.5 measuring L2_p4_001_variant_SdvLoadFixMode
+2026-11-26T20:45:25.262|687.1 measuring L2_p4_001_baseline_SdvLoadFixMode
+2026-11-26T20:45:48.905|710.7 measuring L2_p5_001_baseline_SdvLoadFixMode
+2026-11-26T20:46:12.240|734.3 measuring L2_p5_001_variant_SdvLoadFixMode
+2026-11-26T20:46:35.864|758.0 measuring L2_p6_001_variant_SdvLoadFixMode
+2026-11-26T20:46:59.487|781.6 measuring L2_p6_001_baseline_SdvLoadFixMode
+2026-11-26T20:47:23.218|805.2 measuring L2_p6_000_baseline_final
+2026-11-26T20:47:43.748|825.9 location 3 kb_kabuki_market_ft (hopping)
+2026-11-26T20:47:43.752|825.9 note hop to kb_kabuki_market_ft: 1995 m at 40 m/s (~50 s)
+2026-11-26T20:48:33.680|875.7 location 3 kb_kabuki_market_ft (settling 40 s)
+2026-11-26T20:49:13.628|915.8 note at kb_kabuki_market_ft: player -1159.1 2010.5 12.1
+2026-11-26T20:49:13.633|915.8 shot p0_003_world_kb_kabuki_market_ft
+2026-11-26T20:49:19.423|921.3 measuring L3_p1_001_baseline_SdvLoadFixMode
+2026-11-26T20:49:39.156|941.3 shot L3_p1_001_baseline_SdvLoadFixMode
+2026-11-26T20:49:41.860|943.8 note applied native:SdvLoadFixMode=1 -> engine now 1
+2026-11-26T20:49:44.962|946.8 measuring L3_p1_001_variant_SdvLoadFixMode
+2026-11-26T20:50:04.873|966.8 shot L3_p1_001_variant_SdvLoadFixMode
+2026-11-26T20:50:10.235|972.3 measuring L3_p2_001_variant_SdvLoadFixMode
+2026-11-26T20:50:34.077|996.0 measuring L3_p2_001_baseline_SdvLoadFixMode
+2026-11-26T20:50:57.880|1019.6 measuring L3_p3_001_baseline_SdvLoadFixMode
+2026-11-26T20:51:21.216|1043.2 measuring L3_p3_001_variant_SdvLoadFixMode
+2026-11-26T20:51:45.064|1066.9 measuring L3_p4_001_variant_SdvLoadFixMode
+2026-11-26T20:52:08.412|1090.5 measuring L3_p4_001_baseline_SdvLoadFixMode
+2026-11-26T20:52:32.183|1114.1 measuring L3_p5_001_baseline_SdvLoadFixMode
+2026-11-26T20:52:55.907|1137.7 measuring L3_p5_001_variant_SdvLoadFixMode
+2026-11-26T20:53:19.165|1161.3 measuring L3_p6_001_variant_SdvLoadFixMode
+2026-11-26T20:53:43.074|1185.0 measuring L3_p6_001_baseline_SdvLoadFixMode
+2026-11-26T20:54:06.822|1208.6 measuring L3_p6_000_baseline_final
+2026-11-26T20:54:27.239|1229.2 sweep_done 42 blocks

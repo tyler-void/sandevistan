@@ -1,0 +1,22 @@
+0.0 armed run=sweep-20261126-131621
+0.0 note sweep plan: 1 variants, 1 passes, measure 8 s
+0.1 note saves offered: AutoSave-8,AutoSave-7,AutoSave-6,AutoSave-5,AutoSave-4,AutoSave-2,AutoSave-1,AutoSave-0,AutoSave-3,AutoSave-19,AutoSave-18,AutoSave-17,AutoSave-16,AutoSave-15,AutoSave-14,AutoSave-13,AutoSave-12,AutoSave-11,AutoSave-10,AutoSave-9,ManualSave-5,ManualSave-3,ManualSave-1,ManualSave-2,ManualSave-0
+0.1 loading_save ManualSave-3 (index 21)
+2.1 note load call issued: LoadModdedSave(21)
+6.7 in_world settling 30 s
+36.7 note time lock: GetGameTimeStamp=5493898
+36.7 note loading-screen detector self-check: nothing detected in gameplay (ok)
+36.7 sweep_begin 1 variants, 1 location(s)
+36.7 location 1 jp_jigjig_street (hopping)
+36.7 note hop to jp_jigjig_street: 1727 m at 40 m/s (~43 s)
+79.9 location 1 jp_jigjig_street (settling 30 s)
+109.9 note at jp_jigjig_street: player -641.4 858.1 18.9
+109.9 shot p0_001_world_jp_jigjig_street
+115.5 measuring p1_001_baseline_Bloom
+123.5 shot p1_001_baseline_Bloom
+126.0 note applied toggle:Bloom=true -> engine now true
+129.0 measuring p1_001_variant_Bloom
+137.0 shot p1_001_variant_Bloom
+142.5 measuring p1_000_baseline_final
+150.5 shot p1_000_baseline_final
+153.0 sweep_done 4 blocks

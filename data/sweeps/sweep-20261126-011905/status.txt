@@ -1,0 +1,18 @@
+0.0 armed run=sweep-20261126-011905
+0.0 note sweep plan: 4 variants, 3 passes, measure 10 s
+0.1 note saves offered: AutoSave-0,AutoSave-3,ManualSave-5,ManualSave-3,ManualSave-1,ManualSave-2,ManualSave-0
+0.1 loading_save ManualSave-3 (index 3)
+2.1 note load call issued: LoadModdedSave(3)
+5.7 in_world settling 30 s
+35.7 note time lock: GetGameTimeStamp=5493936.5
+35.7 sweep_begin 4 variants
+35.7 shot p0_000_world_start
+38.7 measuring p1_001_baseline_Bloom
+48.8 shot p1_001_baseline_Bloom
+51.3 note applied toggle:Bloom=true -> engine now true
+54.3 measuring p1_001_variant_Bloom
+64.3 shot p1_001_variant_Bloom
+72.8 measuring p1_002_baseline_DLSS
+82.8 shot p1_002_baseline_DLSS
+85.4 note settings apply path: hud controller -> RequestSaveUserSettings
+85.4 note applied setting:DLSS=Balanced -> engine now Balanced

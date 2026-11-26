@@ -1,0 +1,2 @@
+DLSS_BackendPreset=Legacy
+DLSS=Balanced

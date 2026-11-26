@@ -1,0 +1,74 @@
+2026-11-26T01:05:43.954|0.0 armed run=sweep-20261126-010524
+2026-11-26T01:05:43.960|0.0 note sweep plan: 9 variants, 2 passes, measure 8 s
+2026-11-26T01:05:43.962|0.1 note saves offered: AutoSave-3,ManualSave-5,ManualSave-3,ManualSave-1,ManualSave-2,ManualSave-0
+2026-11-26T01:05:43.964|0.1 loading_save ManualSave-3 (index 2)
+2026-11-26T01:05:46.078|2.1 note load call issued: LoadModdedSave(2)
+2026-11-26T01:05:49.574|5.7 in_world settling 30 s
+2026-11-26T01:06:19.692|35.7 note time lock: GetGameTimeStamp=5493943.5
+2026-11-26T01:06:19.694|35.7 sweep_begin 9 variants
+2026-11-26T01:06:19.697|35.7 shot p0_000_world_start
+2026-11-26T01:06:22.404|38.7 measuring p1_001_baseline_Bloom
+2026-11-26T01:06:30.476|46.8 shot p1_001_baseline_Bloom
+2026-11-26T01:06:33.108|49.3 note applied toggle:Bloom=true -> engine now true
+2026-11-26T01:06:36.062|52.3 measuring p1_001_variant_Bloom
+2026-11-26T01:06:44.135|60.3 shot p1_001_variant_Bloom
+2026-11-26T01:06:49.755|65.8 measuring p1_002_baseline_VolumetricFog
+2026-11-26T01:06:57.394|73.8 shot p1_002_baseline_VolumetricFog
+2026-11-26T01:07:00.043|76.3 note applied toggle:VolumetricFog=false -> engine now false
+2026-11-26T01:07:02.999|79.3 measuring p1_002_variant_VolumetricFog
+2026-11-26T01:07:11.031|87.3 shot p1_002_variant_VolumetricFog
+2026-11-26T01:07:16.622|92.8 measuring p1_003_baseline_SSAO
+2026-11-26T01:07:24.670|100.8 shot p1_003_baseline_SSAO
+2026-11-26T01:07:27.289|103.3 note applied toggle:SSAO=false -> engine now false
+2026-11-26T01:07:30.254|106.3 measuring p1_003_variant_SSAO
+2026-11-26T01:07:38.325|114.3 shot p1_003_variant_SSAO
+2026-11-26T01:07:44.770|120.9 measuring p1_004_baseline_VolumetricFogResolution
+2026-11-26T01:07:52.825|128.9 shot p1_004_baseline_VolumetricFogResolution
+2026-11-26T01:07:55.045|131.4 note applied setting:VolumetricFogResolution=Low -> engine now Low
+2026-11-26T01:07:59.281|135.4 measuring p1_004_variant_VolumetricFogResolution
+2026-11-26T01:08:07.288|143.4 shot p1_004_variant_VolumetricFogResolution
+2026-11-26T01:08:13.740|149.9 measuring p1_005_baseline_ScreenSpaceReflectionsQuality
+2026-11-26T01:08:21.777|157.9 shot p1_005_baseline_ScreenSpaceReflectionsQuality
+2026-11-26T01:08:24.426|160.5 note applied setting:ScreenSpaceReflectionsQuality=Off -> engine now Off
+2026-11-26T01:08:28.228|164.5 measuring p1_005_variant_ScreenSpaceReflectionsQuality
+2026-11-26T01:08:36.267|172.5 shot p1_005_variant_ScreenSpaceReflectionsQuality
+2026-11-26T01:08:42.737|179.0 measuring p1_006_baseline_CascadedShadowsResolution
+2026-11-26T01:08:50.751|187.0 shot p1_006_baseline_CascadedShadowsResolution
+2026-11-26T01:08:53.386|189.5 note applied setting:CascadedShadowsResolution=Low -> engine now Low
+2026-11-26T01:08:57.179|193.5 measuring p1_006_variant_CascadedShadowsResolution
+2026-11-26T01:09:05.200|201.5 shot p1_006_variant_CascadedShadowsResolution
+2026-11-26T01:09:13.759|210.0 measuring p1_007_baseline_DLSS
+2026-11-26T01:09:21.785|218.0 shot p1_007_baseline_DLSS
+2026-11-26T01:09:24.422|220.6 note applied setting:DLSS=Balanced -> engine now Balanced
+2026-11-26T01:09:30.356|226.6 measuring p1_007_variant_DLSS
+2026-11-26T01:09:38.371|234.6 shot p1_007_variant_DLSS
+2026-11-26T01:10:05.970|262.1 measuring p1_008_baseline_CrowdDensity
+2026-11-26T01:10:13.989|270.1 shot p1_008_baseline_CrowdDensity
+2026-11-26T01:10:16.213|272.6 note applied setting:CrowdDensity=High -> engine now High
+2026-11-26T01:10:41.264|297.6 measuring p1_008_variant_CrowdDensity
+2026-11-26T01:10:49.325|305.6 shot p1_008_variant_CrowdDensity
+2026-11-26T01:10:54.957|311.2 measuring p1_009_baseline_Hair
+2026-11-26T01:11:02.961|319.2 shot p1_009_baseline_Hair
+2026-11-26T01:11:05.589|321.7 note applied toggle:Hair=true -> engine now true
+2026-11-26T01:11:08.540|324.7 measuring p1_009_variant_Hair
+2026-11-26T01:11:16.589|332.7 shot p1_009_variant_Hair
+2026-11-26T01:11:21.784|338.2 measuring p2_009_baseline_Hair
+2026-11-26T01:11:33.631|349.8 measuring p2_009_variant_Hair
+2026-11-26T01:12:07.111|383.4 measuring p2_008_baseline_CrowdDensity
+2026-11-26T01:12:41.017|417.1 measuring p2_008_variant_CrowdDensity
+2026-11-26T01:12:55.406|431.7 measuring p2_007_baseline_DLSS
+2026-11-26T01:13:10.248|446.3 measuring p2_007_variant_DLSS
+2026-11-26T01:13:22.539|458.9 measuring p2_006_baseline_CascadedShadowsResolution
+2026-11-26T01:13:35.239|471.5 measuring p2_006_variant_CascadedShadowsResolution
+2026-11-26T01:13:47.967|484.2 measuring p2_005_baseline_ScreenSpaceReflectionsQuality
+2026-11-26T01:14:00.665|496.8 measuring p2_005_variant_ScreenSpaceReflectionsQuality
+2026-11-26T01:14:13.345|509.5 measuring p2_004_baseline_VolumetricFogResolution
+2026-11-26T01:14:26.016|522.1 measuring p2_004_variant_VolumetricFogResolution
+2026-11-26T01:14:37.485|533.7 measuring p2_003_baseline_SSAO
+2026-11-26T01:14:48.925|545.3 measuring p2_003_variant_SSAO
+2026-11-26T01:15:00.806|557.0 measuring p2_002_baseline_VolumetricFog
+2026-11-26T01:15:12.309|568.6 measuring p2_002_variant_VolumetricFog
+2026-11-26T01:15:24.209|580.2 measuring p2_001_baseline_Bloom
+2026-11-26T01:15:35.629|591.8 measuring p2_001_variant_Bloom
+2026-11-26T01:15:47.432|603.5 measuring p2_000_baseline_final
+2026-11-26T01:15:55.932|612.1 sweep_done 37 blocks

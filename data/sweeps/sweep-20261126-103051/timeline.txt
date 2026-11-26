@@ -1,0 +1,35 @@
+2026-11-26T10:31:11.114|0.0 armed run=sweep-20261126-103051
+2026-11-26T10:31:11.207|0.0 note sweep plan: 3 variants, 3 passes, measure 8 s
+2026-11-26T10:31:11.295|0.1 note saves offered: AutoSave-15,AutoSave-14,AutoSave-13,AutoSave-12,AutoSave-11,AutoSave-10,AutoSave-9,AutoSave-8,AutoSave-7,AutoSave-6,AutoSave-5,AutoSave-4,AutoSave-2,AutoSave-1,AutoSave-0,AutoSave-3,AutoSave-19,AutoSave-18,AutoSave-17,AutoSave-16,ManualSave-5,ManualSave-3,ManualSave-1,ManualSave-2,ManualSave-0
+2026-11-26T10:31:11.337|0.1 loading_save ManualSave-3 (index 21)
+2026-11-26T10:31:13.082|2.1 note load call issued: LoadModdedSave(21)
+2026-11-26T10:31:16.965|6.0 in_world settling 40 s
+2026-11-26T10:31:57.013|46.0 note time lock: GetGameTimeStamp=5494016.5
+2026-11-26T10:31:57.016|46.0 sweep_begin savestall: 12 saves + control, 20 s cycles (request at 3 s), 3 plan variants x 2 reps
+2026-11-26T10:31:57.446|46.5 measuring save_00_none_-
+2026-11-26T10:32:22.863|72.0 measuring save_01_baseline_CheckSkipPreReserialisation
+2026-11-26T10:32:25.839|75.0 note save_01_baseline_CheckSkipPreReserialisation: request returned true (CheckSkipPreReserialisation = false)
+2026-11-26T10:32:48.719|97.5 measuring save_02_variant_CheckSkipPreReserialisation
+2026-11-26T10:32:51.684|100.6 note save_02_variant_CheckSkipPreReserialisation: request returned true (CheckSkipPreReserialisation = true)
+2026-11-26T10:33:14.147|123.1 measuring save_03_variant_CheckSkipPreReserialisation
+2026-11-26T10:33:17.109|126.1 note save_03_variant_CheckSkipPreReserialisation: request returned true (CheckSkipPreReserialisation = true)
+2026-11-26T10:33:39.507|148.6 measuring save_04_baseline_CheckSkipPreReserialisation
+2026-11-26T10:33:42.438|151.6 note save_04_baseline_CheckSkipPreReserialisation: request returned true (CheckSkipPreReserialisation = false)
+2026-11-26T10:34:05.221|174.1 measuring save_05_baseline_CheckSkipPostReserialisation
+2026-11-26T10:34:08.168|177.1 note save_05_baseline_CheckSkipPostReserialisation: request returned true (CheckSkipPostReserialisation = false)
+2026-11-26T10:34:30.634|199.6 measuring save_06_variant_CheckSkipPostReserialisation
+2026-11-26T10:34:33.584|202.7 note save_06_variant_CheckSkipPostReserialisation: request returned true (CheckSkipPostReserialisation = true)
+2026-11-26T10:34:55.978|225.2 measuring save_07_variant_CheckSkipPostReserialisation
+2026-11-26T10:34:59.358|228.2 note save_07_variant_CheckSkipPostReserialisation: request returned true (CheckSkipPostReserialisation = true)
+2026-11-26T10:35:21.759|250.7 measuring save_08_baseline_CheckSkipPostReserialisation
+2026-11-26T10:35:24.733|253.7 note save_08_baseline_CheckSkipPostReserialisation: request returned true (CheckSkipPostReserialisation = false)
+2026-11-26T10:36:07.083|296.2 measuring save_09_baseline_CrowdDensity
+2026-11-26T10:36:10.073|299.2 note save_09_baseline_CrowdDensity: request returned true (CrowdDensity = Medium)
+2026-11-26T10:36:27.869|316.7 note settings apply path: hud controller -> RequestSaveUserSettings
+2026-11-26T10:36:52.639|341.8 measuring save_10_variant_CrowdDensity
+2026-11-26T10:36:55.606|344.8 note save_10_variant_CrowdDensity: request returned true (CrowdDensity = High)
+2026-11-26T10:37:38.084|387.3 measuring save_11_variant_CrowdDensity
+2026-11-26T10:37:41.074|390.3 note save_11_variant_CrowdDensity: request returned true (CrowdDensity = High)
+2026-11-26T10:38:23.841|432.8 measuring save_12_baseline_CrowdDensity
+2026-11-26T10:38:26.800|435.8 note save_12_baseline_CrowdDensity: request returned true (CrowdDensity = Medium)
+2026-11-26T10:38:44.132|453.3 sweep_done savestall 12 saves

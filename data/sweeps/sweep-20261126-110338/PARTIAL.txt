@@ -1,0 +1,1 @@
+Run cut short: Claude Code stopped the series job under system memory pressure (Ghidra JVM suspended with ~10 GB resident + the game). sweep.ps1 cleanup did not run; data copied by hand afterwards.

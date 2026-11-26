@@ -1,0 +1,101 @@
+2026-11-26T04:07:03.448|0.0 armed run=sweep-20261126-040644
+2026-11-26T04:07:03.481|0.0 note sweep plan: 2 variants, 2 passes, measure 8 s
+2026-11-26T04:07:03.483|0.1 note saves offered: AutoSave-2,AutoSave-1,AutoSave-0,AutoSave-3,AutoSave-19,AutoSave-18,AutoSave-17,AutoSave-16,AutoSave-15,AutoSave-14,AutoSave-13,AutoSave-12,AutoSave-11,AutoSave-10,AutoSave-9,AutoSave-8,AutoSave-7,AutoSave-6,AutoSave-5,AutoSave-4,ManualSave-5,ManualSave-3,ManualSave-1,ManualSave-2,ManualSave-0
+2026-11-26T04:07:03.486|0.1 loading_save ManualSave-3 (index 21)
+2026-11-26T04:07:05.646|2.1 note load call issued: LoadModdedSave(21)
+2026-11-26T04:07:10.027|6.2 in_world settling 30 s
+2026-11-26T04:07:39.791|36.2 note time lock: GetGameTimeStamp=5493927.5
+2026-11-26T04:07:39.794|36.2 note loading-screen detector self-check: nothing detected in gameplay (ok)
+2026-11-26T04:07:39.796|36.2 sweep_begin 2 variants, 5 location(s)
+2026-11-26T04:07:39.798|36.2 location 1 start_save (hopping)
+2026-11-26T04:07:39.799|36.2 note hop to start_save: 0 m at 40 m/s (~0 s)
+2026-11-26T04:07:39.802|36.3 location 1 start_save (settling 45 s)
+2026-11-26T04:08:24.746|81.3 note route probe rot 0: 18.0 m clear
+2026-11-26T04:08:24.749|81.3 note route probe rot 180: 3.5 m clear
+2026-11-26T04:08:24.751|81.3 note route probe rot 90: 110.5 m clear
+2026-11-26T04:08:24.752|81.3 note route probe rot -90: 117.5 m clear
+2026-11-26T04:08:24.754|81.3 note route at start_save: 117.5 m, yaw -90.0, speed 15.0 m/s -> 16 s per trip
+2026-11-26T04:08:24.757|81.3 note at start_save: player -1522.3 -627.9 7.6
+2026-11-26T04:08:24.759|81.3 shot p0_001_world_start_save
+2026-11-26T04:08:30.174|86.8 measuring L1_p1_001_baseline_Bloom
+2026-11-26T04:08:45.923|102.5 shot L1_p1_001_baseline_Bloom
+2026-11-26T04:08:48.321|105.0 note applied toggle:Bloom=true -> engine now true
+2026-11-26T04:08:51.320|108.0 measuring L1_p1_001_variant_Bloom
+2026-11-26T04:09:07.021|123.7 shot L1_p1_001_variant_Bloom
+2026-11-26T04:09:12.440|129.2 measuring L1_p1_002_baseline_Hair
+2026-11-26T04:09:28.491|144.9 shot L1_p1_002_baseline_Hair
+2026-11-26T04:09:30.866|147.4 note applied toggle:Hair=true -> engine now true
+2026-11-26T04:09:33.821|150.4 measuring L1_p1_002_variant_Hair
+2026-11-26T04:09:49.543|166.1 shot L1_p1_002_variant_Hair
+2026-11-26T04:09:54.915|171.6 measuring L1_p2_002_baseline_Hair
+2026-11-26T04:10:14.402|190.9 measuring L1_p2_002_variant_Hair
+2026-11-26T04:10:33.550|210.2 measuring L1_p2_001_baseline_Bloom
+2026-11-26T04:10:53.068|229.5 measuring L1_p2_001_variant_Bloom
+2026-11-26T04:11:12.136|248.9 measuring L1_p2_000_baseline_final
+2026-11-26T04:11:28.685|265.2 location 2 jp_jigjig_street (hopping)
+2026-11-26T04:11:28.687|265.2 note hop to jp_jigjig_street: 1727 m at 40 m/s (~43 s)
+2026-11-26T04:12:11.963|308.4 location 2 jp_jigjig_street (settling 45 s)
+2026-11-26T04:12:56.869|353.4 note route probe rot 0: 19.5 m clear
+2026-11-26T04:12:56.872|353.4 note route probe rot 180: 8.5 m clear
+2026-11-26T04:12:56.876|353.4 note route probe rot 90: 4.0 m clear
+2026-11-26T04:12:56.878|353.4 note route probe rot -90: 23.0 m clear
+2026-11-26T04:12:56.879|353.4 note no usable traversal route at jp_jigjig_street (longest 23.0 m): location skipped
+2026-11-26T04:12:56.881|353.4 location 3 kb_kabuki_market_ft (hopping)
+2026-11-26T04:12:56.882|353.4 note hop to kb_kabuki_market_ft: 1263 m at 40 m/s (~32 s)
+2026-11-26T04:13:28.367|385.0 location 3 kb_kabuki_market_ft (settling 45 s)
+2026-11-26T04:14:13.377|430.0 note route probe rot 0: 3.5 m clear
+2026-11-26T04:14:13.380|430.0 note route probe rot 180: 18.0 m clear
+2026-11-26T04:14:13.383|430.0 note route probe rot 90: 46.0 m clear
+2026-11-26T04:14:13.385|430.0 note route probe rot -90: 42.5 m clear
+2026-11-26T04:14:13.387|430.0 note route at kb_kabuki_market_ft: 46.0 m, yaw 118.5, speed 15.0 m/s -> 6 s per trip
+2026-11-26T04:14:13.389|430.0 note at kb_kabuki_market_ft: player -1159.1 2010.5 12.1
+2026-11-26T04:14:13.390|430.0 shot p0_003_world_kb_kabuki_market_ft
+2026-11-26T04:14:18.851|435.5 measuring L3_p1_001_baseline_Bloom
+2026-11-26T04:14:25.256|441.7 shot L3_p1_001_baseline_Bloom
+2026-11-26T04:14:27.655|444.2 note applied toggle:Bloom=true -> engine now true
+2026-11-26T04:14:30.644|447.2 measuring L3_p1_001_variant_Bloom
+2026-11-26T04:14:36.597|453.4 shot L3_p1_001_variant_Bloom
+2026-11-26T04:14:42.444|458.9 measuring L3_p1_002_baseline_Hair
+2026-11-26T04:14:48.413|465.1 shot L3_p1_002_baseline_Hair
+2026-11-26T04:14:50.887|467.6 note applied toggle:Hair=true -> engine now true
+2026-11-26T04:14:53.856|470.6 measuring L3_p1_002_variant_Hair
+2026-11-26T04:15:00.232|476.7 shot L3_p1_002_variant_Hair
+2026-11-26T04:15:05.608|482.2 measuring L3_p2_002_baseline_Hair
+2026-11-26T04:15:15.375|492.0 measuring L3_p2_002_variant_Hair
+2026-11-26T04:15:25.165|501.8 measuring L3_p2_001_baseline_Bloom
+2026-11-26T04:15:34.934|511.5 measuring L3_p2_001_variant_Bloom
+2026-11-26T04:15:44.713|521.3 measuring L3_p2_000_baseline_final
+2026-11-26T04:15:51.569|528.1 location 4 dt_eden_plaza (hopping)
+2026-11-26T04:15:51.572|528.1 note hop to dt_eden_plaza: 4555 m at 40 m/s (~114 s)
+2026-11-26T04:17:45.690|642.1 location 4 dt_eden_plaza (settling 45 s)
+2026-11-26T04:18:30.538|687.1 note route probe rot 0: 37.0 m clear
+2026-11-26T04:18:30.542|687.1 note route probe rot 180: 17.5 m clear
+2026-11-26T04:18:30.545|687.1 note route probe rot 90: 5.0 m clear
+2026-11-26T04:18:30.548|687.1 note route probe rot -90: 6.5 m clear
+2026-11-26T04:18:30.551|687.1 note no usable traversal route at dt_eden_plaza (longest 37.0 m): location skipped
+2026-11-26T04:18:30.564|687.1 location 5 bl_sunset_motel_ext (hopping)
+2026-11-26T04:18:30.566|687.1 note hop to bl_sunset_motel_ext: 3779 m at 40 m/s (~94 s)
+2026-11-26T04:20:04.928|781.6 location 5 bl_sunset_motel_ext (settling 45 s)
+2026-11-26T04:20:50.153|826.6 note route probe rot 0: 8.5 m clear
+2026-11-26T04:20:50.155|826.6 note route probe rot 180: 77.0 m clear
+2026-11-26T04:20:50.157|826.6 note route probe rot 90: 4.0 m clear
+2026-11-26T04:20:50.159|826.6 note route probe rot -90: 6.5 m clear
+2026-11-26T04:20:50.160|826.6 note route at bl_sunset_motel_ext: 77.0 m, yaw -43.6, speed 15.0 m/s -> 10 s per trip
+2026-11-26T04:20:50.163|826.6 note at bl_sunset_motel_ext: player 1659.9 -769.4 49.9
+2026-11-26T04:20:50.164|826.6 shot p0_005_world_bl_sunset_motel_ext
+2026-11-26T04:20:55.398|832.1 measuring L5_p1_001_baseline_Bloom
+2026-11-26T04:21:05.960|842.4 shot L5_p1_001_baseline_Bloom
+2026-11-26T04:21:08.249|844.9 note applied toggle:Bloom=true -> engine now true
+2026-11-26T04:21:11.233|847.9 measuring L5_p1_001_variant_Bloom
+2026-11-26T04:21:21.786|858.2 shot L5_p1_001_variant_Bloom
+2026-11-26T04:21:27.434|863.8 measuring L5_p1_002_baseline_Hair
+2026-11-26T04:21:37.592|874.1 shot L5_p1_002_baseline_Hair
+2026-11-26T04:21:39.839|876.6 note applied toggle:Hair=true -> engine now true
+2026-11-26T04:21:43.219|879.6 measuring L5_p1_002_variant_Hair
+2026-11-26T04:21:53.367|889.9 shot L5_p1_002_variant_Hair
+2026-11-26T04:21:59.005|895.4 measuring L5_p2_002_baseline_Hair
+2026-11-26T04:22:12.941|909.3 measuring L5_p2_002_variant_Hair
+2026-11-26T04:22:26.450|923.2 measuring L5_p2_001_baseline_Bloom
+2026-11-26T04:22:40.385|937.1 measuring L5_p2_001_variant_Bloom
+2026-11-26T04:22:54.325|951.0 measuring L5_p2_000_baseline_final
+2026-11-26T04:23:05.296|961.9 sweep_done 50 blocks

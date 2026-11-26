@@ -1,0 +1,6 @@
+probe adapter: NVIDIA GeForce RTX 3060 Laptop GPU
+command list interface up to version 10, 77 methods, 0 shared addresses
+attached 77 of 77
+mem census: resource Release 00007FFB9BF506F0, heap Release 00007FFB9BF506F0 (shared)
+mem census: attached 10 of 10 hooks
+install complete, start mode 0

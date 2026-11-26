@@ -1,0 +1,2 @@
+# difference trace: volumetric fog off in the variant block (GPU Trace timed into it)
+toggle|Developer/FeatureToggles|VolumetricFog|false|settle=5

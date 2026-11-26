@@ -1,0 +1,4 @@
+probe adapter: NVIDIA GeForce RTX 3060 Laptop GPU
+command list interface up to version 10, 77 methods, 0 shared addresses
+attached 77 of 77
+install complete, start mode 1

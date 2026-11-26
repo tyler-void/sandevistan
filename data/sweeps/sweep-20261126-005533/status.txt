@@ -1,0 +1,9 @@
+0.0 armed run=sweep-20261126-005533
+0.0 note sweep plan: 9 variants, 2 passes, measure 8 s
+0.1 note saves offered: AutoSave-3,ManualSave-5,ManualSave-3,ManualSave-1,ManualSave-2,ManualSave-0
+0.1 loading_save ManualSave-3 (index 2)
+2.1 note load call issued: LoadModdedSave(2)
+5.9 in_world settling 30 s
+35.9 note time lock: GetGameTimeStamp=5493932.5
+35.9 sweep_begin 9 variants
+38.9 measuring p1_001_baseline_Bloom

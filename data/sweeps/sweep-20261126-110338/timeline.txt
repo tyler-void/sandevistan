@@ -1,0 +1,11 @@
+2026-11-26T11:04:00.883|0.0 armed run=sweep-20261126-110338
+2026-11-26T11:04:00.957|0.0 note sweep plan: 2 variants, 2 passes, measure 10 s
+2026-11-26T11:04:00.963|0.1 note saves offered: AutoSave-7,AutoSave-6,AutoSave-5,AutoSave-4,AutoSave-2,AutoSave-1,AutoSave-0,AutoSave-3,AutoSave-19,AutoSave-18,AutoSave-17,AutoSave-16,AutoSave-15,AutoSave-14,AutoSave-13,AutoSave-12,AutoSave-11,AutoSave-10,AutoSave-9,AutoSave-8,ManualSave-5,ManualSave-3,ManualSave-1,ManualSave-2,ManualSave-0
+2026-11-26T11:04:00.968|0.1 loading_save ManualSave-3 (index 21)
+2026-11-26T11:04:03.094|2.1 note load call issued: LoadModdedSave(21)
+2026-11-26T11:04:07.763|6.9 in_world settling 40 s
+2026-11-26T11:04:47.663|46.9 note time lock: GetGameTimeStamp=5494011
+2026-11-26T11:04:47.665|46.9 note loading-screen detector self-check: nothing detected in gameplay (ok)
+2026-11-26T11:04:47.668|46.9 sweep_begin 2 variants, 3 location(s)
+2026-11-26T11:04:47.669|46.9 location 1 jp_jigjig_street (hopping)
+2026-11-26T11:04:47.670|46.9 note hop to jp_jigjig_street: 1727 m at 40 m/s (~43 s)

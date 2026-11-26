@@ -1,0 +1,8 @@
+16:13:25 start LB-Med settings: DLSS_BackendPreset=Legacy, DLSS=Balanced
+16:30:39 LB-Med -> RESULT done sweep-20261126-161325
+16:30:39 start LB-High settings: DLSS_BackendPreset=Legacy, DLSS=Balanced, CrowdDensity=High
+16:47:52 LB-High -> RESULT done sweep-20261126-163039
+16:47:52 start UP-Med settings: DLSS=Ultra Performance
+17:05:07 UP-Med -> RESULT done sweep-20261126-164752
+17:05:07 start UP-High settings: CrowdDensity=High, DLSS=Ultra Performance
+17:22:23 UP-High -> RESULT done sweep-20261126-170507

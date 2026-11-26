@@ -1,0 +1,11 @@
+# Per-location cost map: the passes that mattered at the save spot + shadows/AO/clouds, 2 placebos.
+toggle|Developer/FeatureToggles|Bloom|true
+toggle|Developer/FeatureToggles|VolumetricFog|false
+toggle|Developer/FeatureToggles|ScreenSpaceReflection|false
+toggle|Developer/FeatureToggles|GlobalIllumination|false
+toggle|Developer/FeatureToggles|LocalShadows|false
+toggle|Developer/FeatureToggles|CascadeShadows|false
+toggle|Developer/FeatureToggles|DistantShadows|false
+toggle|Developer/FeatureToggles|SSAO|false
+toggle|Developer/FeatureToggles|VolumetricClouds|false
+toggle|Developer/FeatureToggles|Hair|true

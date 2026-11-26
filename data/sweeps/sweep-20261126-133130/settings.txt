@@ -1,0 +1,2 @@
+action_buttons=False
+input_hints=False

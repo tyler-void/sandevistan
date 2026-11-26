@@ -1,0 +1,2 @@
+CrowdDensity=High
+DLSS=Ultra Performance

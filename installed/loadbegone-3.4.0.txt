@@ -1,0 +1,8 @@
+archive\pc\mod\LoadBegone.archive
+r6\scripts\LoadBegone\Config.reds
+r6\scripts\LoadBegone\LoadingScreen.reds
+r6\scripts\LoadBegone\MainMenu.reds
+r6\scripts\LoadBegone\StartScreen.reds
+red4ext\plugins\LoadBegone\LoadBegone.dll
+red4ext\plugins\LoadBegone\scripts\Native.reds
+red4ext\plugins\mod_settings\user.ini

@@ -1,0 +1,2 @@
+"Idx","Name","From","To","Applied","Passes","Deltas","MedD","MedD95","BaseMs","VarMs","BaseUtil","VarUtil","BasePow","VarPow","Verdict"
+"1","toggle:Bloom=true","true","true","False","1","0.374","0.373999999999999","0.709","18.446","18.82","99.2222222222222","99.125","79.3311111111111","79.85625","placebo"

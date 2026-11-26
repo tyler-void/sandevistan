@@ -1,0 +1,74 @@
+2026-11-26T22:00:01.881|0.0 armed run=sweep-20261126-215941
+2026-11-26T22:00:01.885|0.0 note sweep plan: 0 variants, 1 passes, measure 5 s
+2026-11-26T22:00:02.349|0.1 note saves offered: AutoSave-6,AutoSave-5,AutoSave-4,AutoSave-2,AutoSave-1,AutoSave-0,AutoSave-3,AutoSave-19,AutoSave-18,AutoSave-17,AutoSave-16,AutoSave-15,AutoSave-14,AutoSave-13,AutoSave-12,AutoSave-11,AutoSave-10,AutoSave-9,AutoSave-8,AutoSave-7,ManualSave-5,ManualSave-3,ManualSave-1,ManualSave-2,ManualSave-0
+2026-11-26T22:00:02.352|0.1 note runtime list DLSS|index=5|values=Auto,DLAA,Quality,Balanced,Performance,Ultra Performance,Dynamic
+2026-11-26T22:00:02.355|0.1 note runtime list DLSS_BackendPreset|index=0|values=Transformer,Transformer2,Legacy
+2026-11-26T22:00:02.361|0.1 note runtime list ResolutionScaling|index=1|values=Off,DLSS,FSR2,XeSS
+2026-11-26T22:00:02.365|0.1 note runtime list Resolution|index=20|values=1024x768,1152x864,1280x720,1280x768,1280x800,1280x960,1280x1024,1360x768,1366x768,1400x1050,1440x900,1440x1080,1600x900,1600x1024,1600x1200,1680x1050,1920x1080,1920x1200,1920x1440,2560x1440,3440x1440,3840x2160
+2026-11-26T22:00:02.369|0.1 note runtime list WindowMode|index=1|values=Windowed,BorderlessWindowed,Fullscreen
+2026-11-26T22:00:02.374|0.1 loading_save ManualSave-3 (index 21)
+2026-11-26T22:00:04.099|2.1 note load call issued: LoadModdedSave(21)
+2026-11-26T22:00:09.599|7.4 in_world settling 30 s
+2026-11-26T22:00:39.617|37.4 note time lock: GetGameTimeStamp=5493935.5
+2026-11-26T22:00:39.619|37.4 note hold option:AutoSavePeriod=3600 -> applied (was 300, engine now 3600)
+2026-11-26T22:00:39.624|37.4 note loading-screen detector self-check: nothing detected in gameplay (ok)
+2026-11-26T22:00:39.628|37.4 sweep_begin 0 variants, 7 location(s)
+2026-11-26T22:00:39.630|37.4 location 1 start_save (hopping)
+2026-11-26T22:00:39.631|37.4 measuring L1_hop_start_save
+2026-11-26T22:00:39.633|37.4 note hop to start_save: 0 m at 40 m/s (~0 s)
+2026-11-26T22:00:39.635|37.5 location 1 start_save (settling 15 s)
+2026-11-26T22:00:54.693|52.5 note at start_save: player -1522.3 -627.9 7.6
+2026-11-26T22:00:54.696|52.5 shot p0_001_world_start_save
+2026-11-26T22:01:00.237|58.0 measuring L1_p1_000_baseline_final
+2026-11-26T22:01:05.146|63.0 shot L1_p1_000_baseline_final
+2026-11-26T22:01:07.496|65.5 location 2 jp_jigjig_street (hopping)
+2026-11-26T22:01:07.499|65.5 measuring L2_hop_jp_jigjig_street
+2026-11-26T22:01:07.502|65.5 note hop to jp_jigjig_street: 1727 m at 40 m/s (~43 s)
+2026-11-26T22:01:50.565|108.7 location 2 jp_jigjig_street (settling 15 s)
+2026-11-26T22:02:05.862|123.7 note at jp_jigjig_street: player -641.4 858.1 18.9
+2026-11-26T22:02:05.864|123.7 shot p0_002_world_jp_jigjig_street
+2026-11-26T22:02:11.149|129.3 measuring L2_p1_000_baseline_final
+2026-11-26T22:02:16.430|134.3 shot L2_p1_000_baseline_final
+2026-11-26T22:02:18.645|136.8 location 3 kb_kabuki_market_ft (hopping)
+2026-11-26T22:02:18.653|136.8 measuring L3_hop_kb_kabuki_market_ft
+2026-11-26T22:02:18.655|136.8 note hop to kb_kabuki_market_ft: 1263 m at 40 m/s (~32 s)
+2026-11-26T22:02:19.543|137.4 note savereq +100 s: RequestCheckpoint -> true (unixMs 1795705339211)
+2026-11-26T22:02:50.514|168.4 location 3 kb_kabuki_market_ft (settling 15 s)
+2026-11-26T22:03:05.542|183.4 note at kb_kabuki_market_ft: player -1159.1 2010.5 12.1
+2026-11-26T22:03:05.544|183.4 shot p0_003_world_kb_kabuki_market_ft
+2026-11-26T22:03:10.819|188.9 measuring L3_p1_000_baseline_final
+2026-11-26T22:03:16.094|193.9 shot L3_p1_000_baseline_final
+2026-11-26T22:03:18.387|196.5 location 4 dt_eden_plaza (hopping)
+2026-11-26T22:03:18.389|196.5 measuring L4_hop_dt_eden_plaza
+2026-11-26T22:03:18.390|196.5 note hop to dt_eden_plaza: 4555 m at 40 m/s (~114 s)
+2026-11-26T22:03:19.693|197.5 note savereq +160 s: RequestForcedCheckpoint -> true (unixMs 1795705399246)
+2026-11-26T22:05:12.388|310.4 location 4 dt_eden_plaza (settling 15 s)
+2026-11-26T22:05:27.275|325.4 note at dt_eden_plaza: player -1693.0 -2513.3 39.7
+2026-11-26T22:05:27.276|325.4 shot p0_004_world_dt_eden_plaza
+2026-11-26T22:05:33.017|330.9 measuring L4_p1_000_baseline_final
+2026-11-26T22:05:37.820|335.9 shot L4_p1_000_baseline_final
+2026-11-26T22:05:40.488|338.4 location 5 bl_sunset_motel_ext (hopping)
+2026-11-26T22:05:40.491|338.4 measuring L5_hop_bl_sunset_motel_ext
+2026-11-26T22:05:40.495|338.4 note hop to bl_sunset_motel_ext: 3779 m at 40 m/s (~94 s)
+2026-11-26T22:07:14.980|432.9 location 5 bl_sunset_motel_ext (settling 15 s)
+2026-11-26T22:07:30.093|448.0 note at bl_sunset_motel_ext: player 1659.9 -769.4 49.9
+2026-11-26T22:07:30.095|448.0 shot p0_005_world_bl_sunset_motel_ext
+2026-11-26T22:07:35.600|453.5 measuring L5_p1_000_baseline_final
+2026-11-26T22:07:40.365|458.5 shot L5_p1_000_baseline_final
+2026-11-26T22:07:42.814|461.0 location 6 kb_kabuki_market_ft_2 (hopping)
+2026-11-26T22:07:42.817|461.0 measuring L6_hop_kb_kabuki_market_ft_2
+2026-11-26T22:07:42.818|461.0 note hop to kb_kabuki_market_ft_2: 3959 m at 40 m/s (~99 s)
+2026-11-26T22:09:22.201|560.0 location 6 kb_kabuki_market_ft_2 (settling 15 s)
+2026-11-26T22:09:37.111|575.0 note at kb_kabuki_market_ft_2: player -1159.1 2010.5 12.1
+2026-11-26T22:09:37.118|575.0 shot p0_006_world_kb_kabuki_market_ft_2
+2026-11-26T22:09:42.503|580.5 measuring L6_p1_000_baseline_final
+2026-11-26T22:09:47.393|585.5 shot L6_p1_000_baseline_final
+2026-11-26T22:09:50.056|588.0 location 7 jp_jigjig_street_2 (hopping)
+2026-11-26T22:09:50.059|588.0 measuring L7_hop_jp_jigjig_street_2
+2026-11-26T22:09:50.062|588.0 note hop to jp_jigjig_street_2: 1263 m at 40 m/s (~32 s)
+2026-11-26T22:10:21.564|619.6 location 7 jp_jigjig_street_2 (settling 15 s)
+2026-11-26T22:10:36.476|634.6 note at jp_jigjig_street_2: player -641.4 858.1 18.9
+2026-11-26T22:10:36.480|634.6 shot p0_007_world_jp_jigjig_street_2
+2026-11-26T22:10:42.247|640.1 measuring L7_p1_000_baseline_final
+2026-11-26T22:10:47.059|645.1 shot L7_p1_000_baseline_final
+2026-11-26T22:10:49.653|647.6 sweep_done 14 blocks

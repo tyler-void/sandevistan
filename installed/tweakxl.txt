@@ -1,0 +1,7 @@
+red4ext\plugins\TweakXL\LICENSE
+red4ext\plugins\TweakXL\THIRD_PARTY_LICENSES
+red4ext\plugins\TweakXL\TweakXL.dll
+red4ext\plugins\TweakXL\Data\ExtraFlats.dat
+red4ext\plugins\TweakXL\Data\InheritanceMap.dat
+red4ext\plugins\TweakXL\Scripts\TweakXL.Global.reds
+red4ext\plugins\TweakXL\Scripts\TweakXL.reds

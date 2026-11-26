@@ -1,0 +1,2 @@
+# Nsight GPU Trace spot: Jig-Jig Street (from tonight.txt)
+jp_jigjig_street|-641.3923|858.1155|18.8521|97.2047|https://github.com/rfuzzo/cyberpunk-nexus-script-dump/blob/c481633c7f9a5195c77e0da59ad02f097d81df0b/mods/11996/UALC%20AMM%20Shares%20(json%20files)-11996-1-1-1704227206/WB-JT%20Jig-Jig%20Street.json

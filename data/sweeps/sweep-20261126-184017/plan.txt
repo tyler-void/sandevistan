@@ -1,0 +1,2 @@
+# fog on/off live A/B (FeatureToggles are live-safe); used with sdv_barrier tally=1 to name the fog pipelines
+toggle|Developer/FeatureToggles|VolumetricFog|false|settle=3

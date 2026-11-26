@@ -1,0 +1,6 @@
+﻿# sdv_barrier 0.1 (our RED4ext plugin, src\sdv_barrier): D3D12 ResourceBarrier coalescing, installed 2026-11-26 (testing)
+red4ext\plugins\sdv_barrier\sdv_barrier.dll  sha256 E49D506C2E90D334EA98ECA028473BCFA8238C7116D53DF91FB72E196011BBCD
+red4ext\plugins\sdv_barrier\barrier.enable  (mode=observe while testing; removed when not testing)
+# inert unless barrier.enable exists; runtime SdvBarrier(0 off | 1 observe | 2 coalesce), SdvBarrierMode()
+# writes (only while enabled): barrier-hooks.txt, barrier-log.txt, shaders\ (dumpcs=1: compute shader DXIL + index.txt)
+red4ext\plugins\sdv_barrier\shaders\replace\fc405c27754935d21b91934ddc40c72b.dxil  (fog fix 1 replacement, built by tools/py/fog_fix1.py + tools/dxil-asm; sha256 DEAE87DDF7DA22A6)

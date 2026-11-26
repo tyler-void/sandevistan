@@ -1,0 +1,3 @@
+AutoSave-8|metadata.9.json|5929|1795670816599
+AutoSave-8|sav.dat|5014750|1795670816597
+AutoSave-8|screenshot.png|77357|1795670816678

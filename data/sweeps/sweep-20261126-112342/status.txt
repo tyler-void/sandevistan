@@ -1,0 +1,71 @@
+0.0 armed run=sweep-20261126-112342
+0.0 note sweep plan: 2 variants, 2 passes, measure 10 s
+0.1 note saves offered: AutoSave-10,AutoSave-9,AutoSave-8,AutoSave-7,AutoSave-6,AutoSave-5,AutoSave-4,AutoSave-2,AutoSave-1,AutoSave-0,AutoSave-3,AutoSave-19,AutoSave-18,AutoSave-17,AutoSave-16,AutoSave-15,AutoSave-14,AutoSave-13,AutoSave-12,AutoSave-11,ManualSave-5,ManualSave-3,ManualSave-1,ManualSave-2,ManualSave-0
+0.1 loading_save ManualSave-3 (index 21)
+2.1 note load call issued: LoadModdedSave(21)
+6.7 in_world settling 40 s
+46.8 note time lock: GetGameTimeStamp=5494002
+46.8 note loading-screen detector self-check: nothing detected in gameplay (ok)
+46.8 sweep_begin 2 variants, 3 location(s)
+46.8 location 1 jp_jigjig_street (hopping)
+46.8 note hop to jp_jigjig_street: 1727 m at 40 m/s (~43 s)
+89.9 location 1 jp_jigjig_street (settling 45 s)
+135.0 note at jp_jigjig_street: player -641.4 858.1 18.9
+135.0 shot p0_001_world_jp_jigjig_street
+140.5 measuring L1_p1_001_baseline_Bloom
+150.5 shot L1_p1_001_baseline_Bloom
+153.0 note applied toggle:Bloom=true -> engine now true
+156.0 measuring L1_p1_001_variant_Bloom
+166.0 shot L1_p1_001_variant_Bloom
+193.5 measuring L1_p1_002_baseline_CrowdDensity
+203.5 shot L1_p1_002_baseline_CrowdDensity
+206.0 note settings apply path: hud controller -> RequestSaveUserSettings
+206.0 note applied setting:CrowdDensity=High -> engine now High
+231.0 measuring L1_p1_002_variant_CrowdDensity
+241.1 shot L1_p1_002_variant_CrowdDensity
+268.6 measuring L1_p2_002_baseline_CrowdDensity
+304.2 measuring L1_p2_002_variant_CrowdDensity
+317.9 measuring L1_p2_001_baseline_Bloom
+331.5 measuring L1_p2_001_variant_Bloom
+345.1 measuring L1_p2_000_baseline_final
+355.7 location 2 cc_arasaka_tower_ft (hopping)
+355.7 note hop to cc_arasaka_tower_ft: 1149 m at 40 m/s (~29 s)
+384.5 location 2 cc_arasaka_tower_ft (settling 45 s)
+429.5 note at cc_arasaka_tower_ft: player -1444.6 36.3 16.1
+429.5 shot p0_002_world_cc_arasaka_tower_ft
+435.0 measuring L2_p1_001_baseline_Bloom
+445.0 shot L2_p1_001_baseline_Bloom
+447.5 note applied toggle:Bloom=true -> engine now true
+450.5 measuring L2_p1_001_variant_Bloom
+460.6 shot L2_p1_001_variant_Bloom
+488.1 measuring L2_p1_002_baseline_CrowdDensity
+498.1 shot L2_p1_002_baseline_CrowdDensity
+500.6 note applied setting:CrowdDensity=High -> engine now High
+525.6 measuring L2_p1_002_variant_CrowdDensity
+535.6 shot L2_p1_002_variant_CrowdDensity
+563.1 measuring L2_p2_002_baseline_CrowdDensity
+598.7 measuring L2_p2_002_variant_CrowdDensity
+612.3 measuring L2_p2_001_baseline_Bloom
+626.0 measuring L2_p2_001_variant_Bloom
+639.6 measuring L2_p2_000_baseline_final
+650.2 location 3 kb_kabuki_market_ft (hopping)
+650.2 note hop to kb_kabuki_market_ft: 1995 m at 40 m/s (~50 s)
+700.1 location 3 kb_kabuki_market_ft (settling 45 s)
+745.1 note at kb_kabuki_market_ft: player -1159.1 2010.5 12.1
+745.1 shot p0_003_world_kb_kabuki_market_ft
+750.6 measuring L3_p1_001_baseline_Bloom
+760.6 shot L3_p1_001_baseline_Bloom
+763.1 note applied toggle:Bloom=true -> engine now true
+766.2 measuring L3_p1_001_variant_Bloom
+776.2 shot L3_p1_001_variant_Bloom
+803.7 measuring L3_p1_002_baseline_CrowdDensity
+813.7 shot L3_p1_002_baseline_CrowdDensity
+816.2 note applied setting:CrowdDensity=High -> engine now High
+841.2 measuring L3_p1_002_variant_CrowdDensity
+851.2 shot L3_p1_002_variant_CrowdDensity
+878.7 measuring L3_p2_002_baseline_CrowdDensity
+914.4 measuring L3_p2_002_variant_CrowdDensity
+928.0 measuring L3_p2_001_baseline_Bloom
+941.6 measuring L3_p2_001_variant_Bloom
+955.2 measuring L3_p2_000_baseline_final
+965.9 sweep_done 30 blocks

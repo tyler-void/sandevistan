@@ -1,0 +1,2 @@
+bin\x64\plugins\cyber_engine_tweaks\mods\autobench\init.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\autobench\sweep.lua

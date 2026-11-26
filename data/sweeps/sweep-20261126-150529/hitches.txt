@@ -1,0 +1,4 @@
+block|tag|ms|vram(unixMs|localMB|budgetMB|nonLocalMB|nonLocalBudgetMB|maxLocalMB|n)
+7|L1_p2_002_baseline_CrowdDensity|78.1|1795680657342;4946.1;5070.4;730.9;15505.7;5114.6;6359
+9|L1_p2_001_baseline_Bloom|168.7|1795680685926;4960.6;5070.4;730.9;15505.7;5114.6;6922
+28|L3_p2_001_variant_Bloom|184.7|1795681286730;4925.1;5070.4;738.9;15505.7;5114.6;18736

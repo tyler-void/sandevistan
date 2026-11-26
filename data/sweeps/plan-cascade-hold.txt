@@ -1,0 +1,7 @@
+# CascadeShadows restore stall: hold experiment (2026-11-26). Run with -Measure 30 at a stall-prone spot.
+# Pair 1: cascades off, then restored by the pair-2 baseline. The pair-2 baseline measures 30 s after the restore with no other change:
+#   stall lasts ~10 s and then ends   -> fixed-length rebuild
+#   stall lasts the whole 30 s        -> stuck until something else changes the render state
+# Pair-2 variant: a no-op toggle (Bloom already true). If the stall survives it, a no-op does not unstick it.
+toggle|Developer/FeatureToggles|CascadeShadows|false
+toggle|Developer/FeatureToggles|Bloom|true

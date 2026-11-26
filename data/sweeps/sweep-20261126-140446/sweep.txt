@@ -1,0 +1,5 @@
+block|pass|idx|kind|name|state|actual|frames|mean_ms|p50_ms|p95_ms|p99_ms|max_ms|rain|gametime|h50|h100|loc|vram
+# t0=5494745.5 variants=1 passes=1 measure=15 settle=3 locations=1 traverse=false
+2|1|1|toggle|toggle:Bloom=true|baseline|true|780|19.246|19.229|19.896|20.049|20.419|0.000|5494891|0|0|save|1795676765338;4685.5;5020.8;712.0;15505.7;4964.2;1455
+3|1|1|toggle|toggle:Bloom=true|variant|true|761|19.730|19.700|20.574|21.140|21.548|0.000|5494891|0|0|save|1795676785887;4810.4;5000.6;712.0;15505.7;4964.2;1860
+4|1|0|-|final|baseline|-|777|19.317|19.306|19.957|20.252|20.408|0.000|5494891|0|0|save|1795676806382;4723.5;5021.6;712.0;15505.7;4964.2;2264

@@ -1,0 +1,3 @@
+14:14:55 start T-Q settings: 
+14:31:24 T-Q -> RESULT done sweep-20261126-141455
+14:31:24 start T-B settings: DLSS=Balanced

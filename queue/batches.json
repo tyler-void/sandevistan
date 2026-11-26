@@ -1,0 +1,21 @@
+[
+  {
+    "id": "noise",
+    "goal": "Noise floor (3 identical baseline runs, stock power). Needed to judge every later engine change; not an experiment in itself.",
+    "repeats": 3,
+    "shots": false,
+    "variants": [],
+    "status": "pending"
+  },
+  {
+    "id": "hidden",
+    "goal": "Engine finding check: do the dormant settings vars (LocalShadowsMapUpdatesPerFrame, LocalShadowsResolution, StaticResolutionScaling) get read by the renderer once defined? StaticResolutionScaling 50 is the detector (big fps jump + blur = live). Decides whether 'unlock hidden graphics settings' becomes a community mod.",
+    "repeats": 1,
+    "shots": true,
+    "variants": [
+      { "label": "StaticResScaling 50", "inject": "data/experiments/hidden-srs50.json" },
+      { "label": "LocalShadows min 1/128", "inject": "data/experiments/hidden-lsmin.json" }
+    ],
+    "status": "pending"
+  }
+]

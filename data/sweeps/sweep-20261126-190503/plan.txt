@@ -1,0 +1,2 @@
+# fog fix 1 (last-thread-out) live A/B: baseline = game shader, variant = replacement PSO (sdv_barrier shader swap)
+native|SdvShaderSwap|SdvShaderSwapMode|1|settle=3

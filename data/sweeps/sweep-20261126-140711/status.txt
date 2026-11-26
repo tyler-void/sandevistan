@@ -1,0 +1,31 @@
+0.0 armed run=sweep-20261126-140711
+0.0 note sweep plan: 0 variants, 3 passes, measure 8 s
+0.1 note saves offered: AutoSave-3,AutoSave-19,AutoSave-18,AutoSave-17,AutoSave-16,AutoSave-15,AutoSave-14,AutoSave-13,AutoSave-12,AutoSave-11,AutoSave-10,AutoSave-9,AutoSave-8,AutoSave-7,AutoSave-6,AutoSave-5,AutoSave-4,AutoSave-2,AutoSave-1,AutoSave-0,ManualSave-5,ManualSave-3,ManualSave-1,ManualSave-2,ManualSave-0
+0.1 note runtime list DLSS|index=2|values=Auto,DLAA,Quality,Balanced,Performance,Ultra Performance,Dynamic
+0.1 note runtime list DLSS_BackendPreset|index=0|values=Transformer,Transformer2,Legacy
+0.1 loading_save ManualSave-3 (index 21)
+2.1 note load call issued: LoadModdedSave(21)
+6.6 in_world settling 40 s
+46.6 note time lock: GetGameTimeStamp=5493994
+46.6 note time dilation 0.01: set
+46.6 sweep_begin savestall: 6 saves + control, 20 s cycles (request at 3 s), 0 plan variants x 2 reps
+47.1 measuring save_00_none_-
+67.7 note fix A false -> true
+68.2 measuring save_01_forced_fixA_false
+71.2 note save_01_forced_fixA_false: request returned true
+88.7 note fix A false -> true
+89.2 measuring save_02_forced_fixA_false
+92.2 note save_02_forced_fixA_false: request returned true
+109.7 note fix A true -> true
+110.2 measuring save_03_forced_fixA_true
+113.2 note save_03_forced_fixA_true: request returned true
+130.7 note fix A true -> true
+131.2 measuring save_04_forced_fixA_true
+134.2 note save_04_forced_fixA_true: request returned true
+151.7 note fix A false -> true
+152.2 measuring save_05_forced_fixA_false
+155.2 note save_05_forced_fixA_false: request returned true
+172.7 note fix A true -> true
+173.2 measuring save_06_forced_fixA_true
+176.3 note save_06_forced_fixA_true: request returned true
+193.8 sweep_done savestall 6 saves

@@ -1,0 +1,30 @@
+2026-11-26T10:13:08.635|0.0 armed run=sweep-20261126-101249
+2026-11-26T10:13:08.639|0.0 note sweep plan: 0 variants, 3 passes, measure 8 s
+2026-11-26T10:13:09.062|0.1 note saves offered: AutoSave-10,AutoSave-9,AutoSave-8,AutoSave-7,AutoSave-6,AutoSave-5,AutoSave-4,AutoSave-2,AutoSave-1,AutoSave-0,AutoSave-3,AutoSave-19,AutoSave-18,AutoSave-17,AutoSave-16,AutoSave-15,AutoSave-14,AutoSave-13,AutoSave-12,AutoSave-11,ManualSave-5,ManualSave-3,ManualSave-1,ManualSave-2,ManualSave-0
+2026-11-26T10:13:09.064|0.1 loading_save ManualSave-3 (index 21)
+2026-11-26T10:13:10.758|2.1 note load call issued: LoadModdedSave(21)
+2026-11-26T10:13:15.083|6.0 in_world settling 40 s
+2026-11-26T10:13:54.752|46.1 note time lock: GetGameTimeStamp=5494007
+2026-11-26T10:13:54.755|46.1 sweep_begin savestall: 10 cycles of 20 s (request at 3 s)
+2026-11-26T10:13:54.756|46.1 measuring save_00_none
+2026-11-26T10:14:15.559|66.6 measuring save_01_forced
+2026-11-26T10:14:18.508|69.6 note save_01_forced: request returned true
+2026-11-26T10:14:35.921|87.1 measuring save_02_normal
+2026-11-26T10:14:38.893|90.1 note save_02_normal: request returned true
+2026-11-26T10:14:56.210|107.6 measuring save_03_forced
+2026-11-26T10:14:59.205|110.6 note save_03_forced: request returned true
+2026-11-26T10:15:16.967|128.1 measuring save_04_normal
+2026-11-26T10:15:19.921|131.1 note save_04_normal: request returned true
+2026-11-26T10:15:37.261|148.6 measuring save_05_forced
+2026-11-26T10:15:40.231|151.6 note save_05_forced: request returned true
+2026-11-26T10:15:57.938|169.1 measuring save_06_normal
+2026-11-26T10:16:00.896|172.1 note save_06_normal: request returned true
+2026-11-26T10:16:18.271|189.7 measuring save_07_forced
+2026-11-26T10:16:21.675|192.7 note save_07_forced: request returned true
+2026-11-26T10:16:38.994|210.2 measuring save_08_normal
+2026-11-26T10:16:41.963|213.2 note save_08_normal: request returned true
+2026-11-26T10:16:59.297|230.7 measuring save_09_forced
+2026-11-26T10:17:02.691|233.7 note save_09_forced: request returned true
+2026-11-26T10:17:20.053|251.2 measuring save_10_normal
+2026-11-26T10:17:23.011|254.3 note save_10_normal: request returned true
+2026-11-26T10:17:40.343|271.8 sweep_done savestall 10 cycles

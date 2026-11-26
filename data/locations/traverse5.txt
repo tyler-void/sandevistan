@@ -1,0 +1,6 @@
+# Streaming/traversal set (2026-11-26): 5 districts, street spots with room to move; used for A3 traversal and A5 Texture High vs Medium.
+start_save|-1522.2555|-627.9085|7.5701|0|ManualSave-3 metadata playerPosition
+jp_jigjig_street|-641.3923|858.1155|18.8521|97.2047|https://github.com/rfuzzo/cyberpunk-nexus-script-dump/blob/c481633c7f9a5195c77e0da59ad02f097d81df0b/mods/11996/UALC%20AMM%20Shares%20(json%20files)-11996-1-1-1704227206/WB-JT%20Jig-Jig%20Street.json
+kb_kabuki_market_ft|-1159.1266|2010.4639|12.0507|28.4883|https://github.com/rfuzzo/cyberpunk-nexus-script-dump/blob/c481633c7f9a5195c77e0da59ad02f097d81df0b/mods/11996/UALC%20AMM%20Shares%20(json%20files)-11996-1-1-1704227206/WA%20FT%20Kabuki%20Market.json
+dt_eden_plaza|-1693.0447|-2513.2827|39.7115|39.7430|https://github.com/rfuzzo/cyberpunk-nexus-script-dump/blob/c481633c7f9a5195c77e0da59ad02f097d81df0b/mods/11996/UALC%20AMM%20Shares%20(json%20files)-11996-1-1-1704227206/PC-DG%20Eden%20Plaza.json
+bl_sunset_motel_ext|1659.9304|-769.4006|49.8717|136.3597|https://github.com/rfuzzo/cyberpunk-nexus-script-dump/blob/c481633c7f9a5195c77e0da59ad02f097d81df0b/mods/11996/UALC%20AMM%20Shares%20(json%20files)-11996-1-1-1704227206/BL-EW-RP%20Sunset%20Motel%20EXT.json

@@ -1,0 +1,4 @@
+"Loc","Idx","Name","From","To","Applied","Passes","Deltas","MedD","MedD95","BaseMs","VarMs","BaseUtil","VarUtil","BasePow","VarPow","BaseH50","VarH50","BaseVram","VarVram","BaseLocal","VarLocal","Flip","Verdict"
+"jp_jigjig_street","1","multi:AllShadowsOff=-","true+true+true","false+false+false","True","2","-1.348;-0.651","-0.999500000000001","-1.142","29.642","28.6425","99.0714285714286","98.9285714285714","79.1899107142857","80.4371428571429","0","0","5791","5729","5271.7","5124.25",,"REAL (2 pair storm-excluded)"
+"cc_arasaka_tower_ft","1","multi:AllShadowsOff=-","true+true+true","false+false+false","True","0","","NaN","NaN",,,,,,,"12.5","6.5",,,,,,"storm (all pairs excluded)"
+"kb_kabuki_market_ft","1","multi:AllShadowsOff=-","true+true+true","false+false+false","True","0","","NaN","NaN",,,,,,,"10.5","10.5",,,,,,"storm (all pairs excluded)"
