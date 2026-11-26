@@ -1396,3 +1396,12 @@ Plus 255 MB of upload buffers (system memory).
 **Hypothesis falsified (third):** "a forced request always saves at once". It can be held by a save lock.
 
 **Status of the idea (move the timed autosave to a moment where its freeze cannot be seen):** not built. A scheduler draft exists in the working tree only; it was written against the `AutoSavePeriod` lever that probe 2 ruled out and must be rewritten once the timer is understood.
+
+## Dense-combat test, first run: no combat was created (sweep-20261127-025539)
+
+**Setup:** three crowded spots, the owner's play settings at that moment (DLSS Balanced, crowd Medium, fog Medium), 2 calm + 6 "combat" windows of 10 s each, stack sampler on (threshold 40 ms).
+
+- **The test failed at its own premise.** The wanted-level request was queued without error at all three spots, but the read-back shows heat 0 and "not chasing" in every window. No police response was triggered, so there is no combat data.
+- The request is built as `SetWantedLevel` with `m_wantedLevel` and queued on the PreventionSystem. Why it has no effect is not known yet; the request path has to be re-read in the decompiled scripts before another launch.
+- **Unexplained, to be checked without the sampler:** at Jig-Jig Street every window (calm ones included) has p50 24.8 ms but p95 47 ms, with 27-28 frames over 33 ms per 10 s. The other two spots are flat (p95 23-24 ms). Earlier Jig-Jig runs did not show this; the sampler's own cost or the settings difference cannot be excluded.
+- **Launcher bug found:** PresentMon's stop command printed a warning on stderr and ended `sweep.ps1` before its cleanup. Results were copied and the sampler disarmed by hand. Not fixed yet.

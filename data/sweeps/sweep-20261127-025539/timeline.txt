@@ -1,0 +1,49 @@
+2026-11-27T02:56:02.235|0.0 armed run=sweep-20261127-025539
+2026-11-27T02:56:02.241|0.0 note sweep plan: 0 variants, 3 passes, measure 10 s
+2026-11-27T02:56:02.242|0.1 note saves offered: AutoSave-13,AutoSave-12,AutoSave-11,AutoSave-10,AutoSave-9,AutoSave-8,AutoSave-7,AutoSave-6,AutoSave-5,AutoSave-4,AutoSave-2,AutoSave-1,AutoSave-0,AutoSave-3,AutoSave-19,AutoSave-18,AutoSave-17,AutoSave-16,AutoSave-15,AutoSave-14,ManualSave-5,ManualSave-3,ManualSave-1,ManualSave-2,ManualSave-0
+2026-11-27T02:56:02.244|0.1 note runtime list DLSS|index=3|values=Auto,DLAA,Quality,Balanced,Performance,Ultra Performance,Dynamic
+2026-11-27T02:56:02.246|0.1 note runtime list DLSS_BackendPreset|index=0|values=Transformer,Transformer2,Legacy
+2026-11-27T02:56:02.247|0.1 note runtime list ResolutionScaling|index=1|values=Off,DLSS,FSR2,XeSS
+2026-11-27T02:56:02.249|0.1 note runtime list Resolution|index=20|values=1024x768,1152x864,1280x720,1280x768,1280x800,1280x960,1280x1024,1360x768,1366x768,1400x1050,1440x900,1440x1080,1600x900,1600x1024,1600x1200,1680x1050,1920x1080,1920x1200,1920x1440,2560x1440,3440x1440,3840x2160
+2026-11-27T02:56:02.249|0.1 note runtime list WindowMode|index=1|values=Windowed,BorderlessWindowed
+2026-11-27T02:56:02.250|0.1 loading_save ManualSave-3 (index 21)
+2026-11-27T02:56:04.444|2.1 note load call issued: LoadModdedSave(21)
+2026-11-27T02:56:08.306|6.1 in_world settling 30 s
+2026-11-27T02:56:38.084|36.1 note time lock: GetGameTimeStamp=5493965
+2026-11-27T02:56:38.086|36.1 note combat: god mode on
+2026-11-27T02:56:38.087|36.1 sweep_begin combat: heat 4, 3 location(s), 2 calm + 6 combat windows of 10 s
+2026-11-27T02:56:38.089|36.1 note hop to jp_jigjig_street: 1727 m at 40 m/s (~43 s)
+2026-11-27T02:57:51.367|109.3 measuring combat_jp_jigjig_street_calm_1
+2026-11-27T02:58:01.257|119.3 measuring combat_jp_jigjig_street_calm_2
+2026-11-27T02:58:11.596|129.3 note combat at jp_jigjig_street: SetWantedLevel Heat_4 queued
+2026-11-27T02:58:11.598|129.3 measuring combat_jp_jigjig_street_combat_1
+2026-11-27T02:58:21.424|139.3 measuring combat_jp_jigjig_street_combat_2
+2026-11-27T02:58:31.327|149.3 measuring combat_jp_jigjig_street_combat_3
+2026-11-27T02:58:41.631|159.4 measuring combat_jp_jigjig_street_combat_4
+2026-11-27T02:58:51.462|169.4 measuring combat_jp_jigjig_street_combat_5
+2026-11-27T02:59:01.772|179.4 measuring combat_jp_jigjig_street_combat_6
+2026-11-27T02:59:11.666|189.4 note combat at jp_jigjig_street: wanted level reset
+2026-11-27T02:59:31.579|209.4 note hop to cc_arasaka_tower_ft: 1149 m at 40 m/s (~29 s)
+2026-11-27T03:00:30.386|268.2 measuring combat_cc_arasaka_tower_ft_calm_1
+2026-11-27T03:00:40.363|278.3 measuring combat_cc_arasaka_tower_ft_calm_2
+2026-11-27T03:00:50.662|288.3 note combat at cc_arasaka_tower_ft: SetWantedLevel Heat_4 queued
+2026-11-27T03:00:50.665|288.3 measuring combat_cc_arasaka_tower_ft_combat_1
+2026-11-27T03:01:00.567|298.3 measuring combat_cc_arasaka_tower_ft_combat_2
+2026-11-27T03:01:10.513|308.3 measuring combat_cc_arasaka_tower_ft_combat_3
+2026-11-27T03:01:20.430|318.3 measuring combat_cc_arasaka_tower_ft_combat_4
+2026-11-27T03:01:30.403|328.3 measuring combat_cc_arasaka_tower_ft_combat_5
+2026-11-27T03:01:40.340|338.3 measuring combat_cc_arasaka_tower_ft_combat_6
+2026-11-27T03:01:50.704|348.4 note combat at cc_arasaka_tower_ft: wanted level reset
+2026-11-27T03:02:10.537|368.4 note hop to kb_kabuki_market_ft: 1995 m at 40 m/s (~50 s)
+2026-11-27T03:03:30.356|448.3 measuring combat_kb_kabuki_market_ft_calm_1
+2026-11-27T03:03:40.327|458.3 measuring combat_kb_kabuki_market_ft_calm_2
+2026-11-27T03:03:50.693|468.3 note combat at kb_kabuki_market_ft: SetWantedLevel Heat_4 queued
+2026-11-27T03:03:50.695|468.3 measuring combat_kb_kabuki_market_ft_combat_1
+2026-11-27T03:04:00.635|478.3 measuring combat_kb_kabuki_market_ft_combat_2
+2026-11-27T03:04:10.605|488.3 measuring combat_kb_kabuki_market_ft_combat_3
+2026-11-27T03:04:20.617|498.4 measuring combat_kb_kabuki_market_ft_combat_4
+2026-11-27T03:04:30.691|508.4 measuring combat_kb_kabuki_market_ft_combat_5
+2026-11-27T03:04:40.772|518.4 measuring combat_kb_kabuki_market_ft_combat_6
+2026-11-27T03:04:50.418|528.4 note combat at kb_kabuki_market_ft: wanted level reset
+2026-11-27T03:05:15.649|553.4 note combat: wanted level reset, god mode removed
+2026-11-27T03:05:15.650|553.4 sweep_done combat 3 location(s)
