@@ -1417,3 +1417,14 @@ Plus 255 MB of upload buffers (system memory).
 - Heat still 0 and "not chasing" 3 s after the request at all three spots.
 - The Codeware reflection read failed for every private field, and the diagnostic cut its own error message to the script path, so the reason is not recorded. The heat cap (`m_maxHeatLevel` with `m_defaultHeatLevels` false), the remaining candidate in `ChangeHeatStage`, is still unread.
 - Calm windows at the three spots: p50 23.4-24.7 ms, p99 25.2-27.0 ms, no frame over 33 ms.
+
+## A recorded play session at native resolution with FSR 3 frame generation (data/play/play-20261127-134123)
+
+Recorders were passive (PresentMon, GPU log, the in-game VRAM log); the owner played. Settings: native 3440x1440 (upscaling off), FSR 3 frame generation on, crowd High, textures High, fog Medium, V-Sync off, borderless window. 16.7 min recorded, 15.3 min of play.
+
+- **Rendered frames: 21-23 fps** (the NVIDIA overlay's counter). **Shown frames: 45-48 per second** (PresentMon, generated frames included), so frame generation doubled a base of about 22 fps.
+- **GPU at its limit the whole time:** 100 % busy, 79.5 W, power cap active in 97 % of samples, up to 81 C.
+- **VRAM over budget for most of the session:** usage p50 6.18 GB, max 6.90 GB, against a DXGI budget of 4.8-4.9 GB (over budget in 80 % of samples). The budget is also lower than in earlier runs (5.1-5.2 GB): other processes were using video memory. Earlier, at DLSS Quality without frame generation, the game sat at 98.5 % of its budget.
+- **Stutter:** 806 shown-frame gaps over 33.3 ms and 243 over 50 ms in 15 minutes (about 16 a minute), in every minute of play, with a burst in minute 13 (203 over 33 ms).
+- The over-budget VRAM is the prime suspect for the stutter, because spilled allocations are read over PCIe. **Not proven:** the game was over budget most of the time, so stuttering and non-stuttering stretches cannot be compared.
+- Windows composed the game only in the menu (first minute); during play it flipped directly, so the compositor is not involved.
