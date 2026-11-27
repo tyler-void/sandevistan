@@ -29,10 +29,10 @@ def pct(v: list[float], q: float) -> float:
     return s[min(len(s) - 1, int(q * (len(s) - 1) + 0.5))]
 
 
-def fnum(x: str) -> float | None:
+def fnum(x: str | None) -> float | None:
     try:
         return float(x)
-    except ValueError:
+    except (TypeError, ValueError):   # NA cells, and a last row cut short when PresentMon stops
         return None
 
 

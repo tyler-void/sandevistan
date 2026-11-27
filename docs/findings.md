@@ -1435,3 +1435,16 @@ Recorders were passive (PresentMon, GPU log, the in-game VRAM log); the owner pl
 - Read-back before and after: default limit 80 W, maximum 105 W, **enforced limit 95 W** with the PC idle. Module power readings are all N/A.
 - So the limit is owned by the laptop platform (Dynamic Boost and the vendor's power modes), not the driver's user setting.
 - The enforced limit already rises to 95 W when the CPU is lightly loaded. In the recorded play session the GPU drew 79.5 W (p50) with the power cap active 97 % of the time, so the CPU's share of the common budget is what holds the GPU at 80 W in game.
+
+**Second recorded session** (data/play/play-20261127-141210, 3.5 min of play): DLSS Balanced, crowd Medium, FSR 3 frame generation on, otherwise the same.
+
+| | native, crowd High, FG (first session) | DLSS Balanced, crowd Medium, FG |
+|---|---|---|
+| frames shown per second | 48 | 83 |
+| shown-frame interval p50 / p99 | 20.9 / 40.2 ms | 11.4 / 31.1 ms |
+| gaps over 50 ms per minute of play | 16 | 11 (0 in minutes 2-3; bursts in minute 1, loading in, and minute 4) |
+| VRAM usage / budget (p50) | 6.18 / 4.83 GB (128 %) | 5.30 / 4.94 GB (107 %) |
+| GPU power p50 | 79.5 W | 89.2 W |
+
+- With less CPU and GPU load, Dynamic Boost gave the GPU about 89 W instead of 80 W.
+- **The drop in minute 4** (shown frames 32-40 per second for about 15 s): the GPU log shows utilisation falling to 32-61 % while frames took 25-31 ms, so the GPU was waiting on the game, not the other way round. VRAM usage peaked at the same time (5.68 GB against a 4.91 GB budget). A CPU-side or streaming stall, cause not identified.
