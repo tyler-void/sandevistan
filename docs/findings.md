@@ -1470,3 +1470,11 @@ Every play session since 13:39 ended in a GPU crash, not a normal exit:
 - **Frame generation off** (14:35-14:40, data/play/play-20261127-143529; DLSS Performance, crowd Medium, overlay still on): 4.6 min, **ended normally**, no engine GPU-crash message, no driver error. Three of the four crashing sessions ended within 3-5 min, so this supports frame generation as the cause, but one session is not proof.
   - 50.7 frames shown per s (all rendered), interval p50 19.5 ms / p99 37.9 ms, 33 gaps over 50 ms in 3.5 min of play (9 a minute), VRAM 5.17 GB p50 against a 5.23 GB budget.
   - The owner reports it felt smoother than with frame generation, and a short hitch when opening the scanner (quickhack view). The scanner hitch is a target for the stack-sampler session.
+
+## DLSS preset L at Ultra Performance (2026-11-27 23:45, data/play/play-20261127-234507)
+
+Grass and leaves flickered at Ultra Performance with the game's own model (preset K). The NVIDIA App's per-game override (Graphics -> Cyberpunk 2077 -> DLSS Override - Model Presets -> Custom -> Super Resolution: Preset L) was set through UI Automation and read back. The game menu still says "Transformer"; the driver substitutes the preset.
+- **Confirmed in game:** the NGX indicator read "Render Preset L" (owner, on screen; screenshots in data/play/preset-check-20261127-234455, indicator switched off afterwards, read back 0x0).
+- **Session** (Ultra Performance + preset L, frame generation off, crowd Medium, 4.2 min of play, no crash): 56.3 frames per s, interval p50 17.2 ms / p99 33.1 ms, 33 gaps over 50 ms (8 a minute). GPU busy 14.1 ms of a 17.2 ms frame (80 %): the frame is now mostly limited by the CPU side. VRAM 5.00 GB p50 against a 5.23 GB budget.
+- Against the last DLSS Performance session (preset K, frame generation off): 50.7 -> 56.3 frames per s, p99 37.9 -> 33.1 ms, gaps over 50 ms 9 -> 8 a minute. Preset L's own cost was not isolated (the DLSS mode changed too).
+- The owner reports the foliage flicker is fixed and calls it one of the best-performing sessions they have had.
