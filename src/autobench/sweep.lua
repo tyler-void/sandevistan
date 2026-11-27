@@ -69,7 +69,7 @@ function Sweep.init(AB, req, status, note, after)
         pcall(function()
             local ss = Game.GetSettingsSystem()
             local out = io.open("dlss-values.txt", "w")
-            for _, gk in ipairs({ { "/graphics/presets", "DLSS" }, { "/graphics/presets", "DLSS_BackendPreset" }, { "/graphics/presets", "ResolutionScaling" }, { "/video/display", "Resolution" }, { "/video/display", "WindowMode" } }) do
+            for _, gk in ipairs({ { "/graphics/presets", "DLSS" }, { "/graphics/presets", "DLSS_BackendPreset" }, { "/graphics/presets", "ResolutionScaling" }, { "/video/display", "Resolution" }, { "/video/display", "WindowMode" }, { "/video/display", "VSync" } }) do
                 local group, key = gk[1], gk[2]
                 if ss:HasVar(group, key) then
                     local var = ss:GetVar(group, key)
@@ -849,14 +849,15 @@ function Sweep.combat()
         local okL, l = pcall(function() return ps:IsSystemLocked() end)
         table.insert(out, "IsSystemEnabled=" .. (okE and tostring(e) or "?") .. " IsSystemLocked=" .. (okL and tostring(l) or "?"))
         local okC, cls = pcall(function() return Reflection.GetClass("PreventionSystem") end)
-        for _, f in ipairs({ "m_heatStage", "m_systemEnabled", "m_systemLocked", "m_defaultHeatLevels", "m_minHeatLevel", "m_maxHeatLevel",
-                             "m_playerIsInPreventionFreeArea", "m_ignoreSecurityAreasByQuest" }) do
-            local okF, v = false, "no class"
-            if okC and cls then
-                okF, v = pcall(function() return FromVariant(cls:GetProperty(f):GetValue(ToVariant(ps))) end)
-            end
-            table.insert(out, f:gsub("^m_", "") .. "=" .. (okF and tostring(v) or ("? " .. tostring(v):sub(1, 60))))
+        if not okC or not cls then table.insert(out, "reflection class: " .. tostring(cls)); return table.concat(out, " ") end
+        local firstErr = nil
+        for _, f in ipairs({ "m_heatStage", "m_defaultHeatLevels", "m_minHeatLevel", "m_maxHeatLevel", "m_playerIsInPreventionFreeArea" }) do
+            local okF, v = pcall(function() return FromVariant(cls:GetProperty(f):GetValue(ToVariant(ps))) end)
+            if okF then table.insert(out, (f:gsub("^m_", "")) .. "=" .. tostring(v))
+            else table.insert(out, (f:gsub("^m_", "")) .. "=?"); firstErr = firstErr or tostring(v) end
         end
+        -- the first error in full (minus the script path), so a failed read explains itself
+        if firstErr then table.insert(out, "| reflection error: " .. (firstErr:gsub("^.-sweep%.lua:%d+: ", ""))) end
         return table.concat(out, " ")
     end
     local function readHeat()
@@ -888,42 +889,79 @@ function Sweep.combat()
             done()
         end)
     end
-    local function runLoc(li)
-        if li > #locs then
-            setWanted(0)
-            after(5, function()
-                local okR = god(false)
-                note("combat: wanted level reset, god mode " .. (okR and "removed" or "REMOVE FAILED"))
-                cf:close(); status("sweep_done", "combat " .. #locs .. " location(s)")
+    -- crime fallback (owner, 2026-11-27): V invulnerable, a crime is reported, then V runs with the police on it.
+    -- The scripted equivalent of a bystander reporting gunfire is PreventionSystem.CrimeWitnessRequestToPreventionSystem
+    -- (preventionSystem.script 3595): it queues PreventionCrimeWitnessRequest, handled by OnCrimeWitnessRequest (2756),
+    -- which raises heat by one through HeatPipeline when V is not being chased yet. No input is simulated.
+    local function crimeWitness()
+        return pcall(function()
+            local r = PreventionCrimeWitnessRequest.new()
+            r.criminalPosition = Game.GetPlayer():GetWorldPosition()
+            prevention():QueueRequest(r)
+        end)
+    end
+    -- raise heat with proof: SetWantedLevel first; if V is still not chased 3 s later, report a crime and try again
+    local function raise(li, done)
+        local name = locs[li].name
+        note("combat at " .. name .. ": before request: " .. internals())
+        local okW, rb = setWanted(heat)
+        note(string.format("combat at %s: SetWantedLevel %d %s", name, heat, okW and ("queued, request value " .. rb) or ("FAILED: " .. rb)))
+        after(3, function()
+            local h, c = readHeat()
+            note("combat at " .. name .. ": 3 s after SetWantedLevel: heat " .. h .. ", chasing " .. c .. "; " .. internals())
+            if c == "true" then return done(true, "SetWantedLevel") end
+            local okC, errC = crimeWitness()
+            note("combat at " .. name .. ": crime witness request " .. (okC and "queued" or ("FAILED: " .. tostring(errC))))
+            after(3, function()
+                local h2, c2 = readHeat()
+                note("combat at " .. name .. ": 3 s after crime witness: heat " .. h2 .. ", chasing " .. c2)
+                if c2 ~= "true" then return done(false, "neither") end
+                setWanted(heat)                                   -- already chased: lift it to the test's heat level
+                after(3, function()
+                    local h3, c3 = readHeat()
+                    note("combat at " .. name .. ": after lifting: heat " .. h3 .. ", chasing " .. c3)
+                    done(true, "crime witness")
+                end)
             end)
-            return
-        end
+        end)
+    end
+    local function finish()
+        setWanted(0)
+        after(5, function()
+            local okR = god(false)
+            note("combat: wanted level reset, god mode " .. (okR and "removed" or "REMOVE FAILED"))
+            cf:close(); status("sweep_done", "combat " .. #locs .. " location(s)")
+        end)
+    end
+    -- li: location index; chased: V arrives while the police are after it (the hop was the "run" and is measured)
+    local function runLoc(li, chased)
+        if li > #locs then return finish() end
         local function atLoc()
-            after(locSettle, function()
+            if chased then setWanted(0); note("combat at " .. locs[li].name .. ": arrived, wanted level reset") end
+            after(chased and math.max(locSettle, 20) or locSettle, function()
                 local w = 0
                 local function calm()
                     w = w + 1
                     if w <= calmWin then return window(li, "calm", w, calm) end
-                    note("combat at " .. locs[li].name .. ": before request: " .. internals())
-                    local okW, rb = setWanted(heat)
-                    note(string.format("combat at %s: SetWantedLevel %d %s", locs[li].name, heat, okW and ("queued, request value " .. rb) or ("FAILED: " .. rb)))
-                    w = 0
-                    local function fight()
-                        w = w + 1
-                        if w <= windows then return window(li, "combat", w, fight) end
-                        setWanted(0)
-                        note("combat at " .. locs[li].name .. ": wanted level reset")
-                        after(20, function() runLoc(li + 1) end)   -- let the fight wind down before the next hop
-                    end
-                    -- proof before measuring: the heat must actually have risen, or the windows would measure a calm street
-                    after(3, function()
-                        local h, c = readHeat()
-                        note("combat at " .. locs[li].name .. ": 3 s after request: heat " .. h .. ", chasing " .. c .. "; " .. internals())
-                        if c ~= "true" then
+                    raise(li, function(ok, how)
+                        if not ok then
+                            local h, c = readHeat()
                             cf:write(string.format("%s|no_effect|0|%s|%s|0|0|0|0|0|0|0|0\n", locs[li].name, h, c)); cf:flush()
                             note("combat at " .. locs[li].name .. ": NO EFFECT, combat windows skipped here")
                             setWanted(0)
-                            return after(5, function() runLoc(li + 1) end)
+                            return after(5, function() runLoc(li + 1, false) end)
+                        end
+                        note("combat at " .. locs[li].name .. ": chase started by " .. how)
+                        w = 0
+                        local function fight()
+                            w = w + 1
+                            if w <= windows then return window(li, "combat", w, fight) end
+                            if li < #locs then
+                                return runLoc(li + 1, true)            -- run: hop to the next spot with the police still on V
+                            end
+                            setWanted(0)
+                            note("combat at " .. locs[li].name .. ": wanted level reset")
+                            after(20, function() runLoc(li + 1, false) end)
                         end
                         fight()
                     end)
@@ -932,14 +970,27 @@ function Sweep.combat()
             end)
         end
         if locs[li].x then
+            if chased then
+                Sweep.frames = {}; Sweep.curTag = string.format("combat_%s_chase", locs[li].name)
+                status("measuring", Sweep.curTag)
+            end
             Sweep.hopTo(locs[li], function(ok, why)
                 if not ok then note("combat hop failed: " .. tostring(why)) end
+                if chased then
+                    local fr = Sweep.frames or {}; Sweep.frames = nil
+                    local n, mean, p50, p95, p99, mx = stats(fr)
+                    local h33, h50 = 0, 0
+                    for _, ms in ipairs(fr) do if ms > 33.4 then h33 = h33 + 1 end; if ms > 50 then h50 = h50 + 1 end end
+                    local h, c = readHeat()
+                    cf:write(string.format("%s|chase|1|%s|%s|%d|%.3f|%.3f|%.3f|%.3f|%.3f|%d|%d\n", locs[li].name, h, c, n, mean, p50, p95, p99, mx, h33, h50))
+                    cf:flush()
+                end
                 atLoc()
             end)
         else atLoc() end
     end
     status("sweep_begin", string.format("combat: heat %d, %d location(s), %d calm + %d combat windows of %d s", heat, #locs, calmWin, windows, measure))
-    runLoc(1)
+    runLoc(1, false)
 end
 
 function Sweep.saveStall()
