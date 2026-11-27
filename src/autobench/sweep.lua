@@ -839,16 +839,24 @@ function Sweep.combat()
         end)
         return ok, ok and readBack or tostring(err)
     end
+    -- Private fields: CET returns nil for ps.m_<name> (run 2026-11-27 12:32), so they are read through Codeware's
+    -- reflection (Codeware.Global.reds: Reflection.GetClass(CName) -> ReflectionClass.GetProperty(CName) ->
+    -- ReflectionProp.GetValue(owner: Variant) -> Variant). Public getters (preventionSystem.script 331/335) as a cross-check.
     local function internals()
         local ps = prevention()
         local out = {}
+        local okE, e = pcall(function() return ps:IsSystemEnabled() end)
+        local okL, l = pcall(function() return ps:IsSystemLocked() end)
+        table.insert(out, "IsSystemEnabled=" .. (okE and tostring(e) or "?") .. " IsSystemLocked=" .. (okL and tostring(l) or "?"))
+        local okC, cls = pcall(function() return Reflection.GetClass("PreventionSystem") end)
         for _, f in ipairs({ "m_heatStage", "m_systemEnabled", "m_systemLocked", "m_defaultHeatLevels", "m_minHeatLevel", "m_maxHeatLevel",
                              "m_playerIsInPreventionFreeArea", "m_ignoreSecurityAreasByQuest" }) do
-            local okF, v = pcall(function() return ps[f] end)
-            table.insert(out, f:gsub("^m_", "") .. "=" .. (okF and tostring(v) or "?"))
+            local okF, v = false, "no class"
+            if okC and cls then
+                okF, v = pcall(function() return FromVariant(cls:GetProperty(f):GetValue(ToVariant(ps))) end)
+            end
+            table.insert(out, f:gsub("^m_", "") .. "=" .. (okF and tostring(v) or ("? " .. tostring(v):sub(1, 60))))
         end
-        local okB, bb = pcall(function() return ps.m_wantedBarBlackboard ~= nil end)
-        table.insert(out, "wantedBarBlackboard=" .. (okB and tostring(bb) or "?"))
         return table.concat(out, " ")
     end
     local function readHeat()

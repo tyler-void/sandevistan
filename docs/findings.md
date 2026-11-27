@@ -1411,3 +1411,9 @@ Plus 255 MB of upload buffers (system memory).
 - Reading the PreventionSystem's private fields from CET as `ps.m_<name>` returns nil for every field, so this diagnostic did not work. Next step: Codeware reflection plus the public getters `IsSystemEnabled()` / `IsSystemLocked()`.
 - The Jig-Jig Street anomaly of the first run did not recur (calm p95 24.6 ms, with the stack sampler on), so the sampler was not its cause.
 - The launcher's cleanup fix worked: results copied, sampler and VRAM log disarmed, exit 0.
+
+**Third run** (sweep-20261127-124127), from an older save where V is free-roaming (no main-quest objective active; the earlier save sat inside a Phantom Liberty finale mission):
+- `IsSystemEnabled()` = true and `IsSystemLocked()` = false before every request. The police system is on and not locked by a quest, so the "mission lock" explanation is ruled out.
+- Heat still 0 and "not chasing" 3 s after the request at all three spots.
+- The Codeware reflection read failed for every private field, and the diagnostic cut its own error message to the script path, so the reason is not recorded. The heat cap (`m_maxHeatLevel` with `m_defaultHeatLevels` false), the remaining candidate in `ChangeHeatStage`, is still unread.
+- Calm windows at the three spots: p50 23.4-24.7 ms, p99 25.2-27.0 ms, no frame over 33 ms.
