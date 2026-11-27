@@ -1428,3 +1428,10 @@ Recorders were passive (PresentMon, GPU log, the in-game VRAM log); the owner pl
 - **Stutter:** 806 shown-frame gaps over 33.3 ms and 243 over 50 ms in 15 minutes (about 16 a minute), in every minute of play, with a burst in minute 13 (203 over 33 ms).
 - The over-budget VRAM is the prime suspect for the stutter, because spilled allocations are read over PCIe. **Not proven:** the game was over budget most of the time, so stuttering and non-stuttering stretches cannot be compared.
 - Windows composed the game only in the menu (first minute); during play it flipped directly, so the compositor is not involved.
+
+## GPU power limit: the driver refuses changes on this laptop (2026-11-27)
+
+- `nvidia-smi -pl 105`, run elevated (exit code 0), answered: "Changing power management limit is not supported in current scope". Nothing changed.
+- Read-back before and after: default limit 80 W, maximum 105 W, **enforced limit 95 W** with the PC idle. Module power readings are all N/A.
+- So the limit is owned by the laptop platform (Dynamic Boost and the vendor's power modes), not the driver's user setting.
+- The enforced limit already rises to 95 W when the CPU is lightly loaded. In the recorded play session the GPU drew 79.5 W (p50) with the power cap active 97 % of the time, so the CPU's share of the common budget is what holds the GPU at 80 W in game.
