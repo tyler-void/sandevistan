@@ -1467,3 +1467,6 @@ Every play session since 13:39 ended in a GPU crash, not a normal exit:
 - Not yet known which of the two is responsible. Next: one session with frame generation off and nothing else changed.
 - The live monitor started at 14:24 printed nothing (PresentMon to stdout through the shell pipe); not investigated yet.
 - **Fifth session** (14:31-14:33, data/play/play-20261127-143157): menus only, frame generation switched off in the menu, DLSS Performance. It ended normally: no engine GPU-crash message, no driver error. Too short to count as the frame-generation-off test.
+- **Frame generation off** (14:35-14:40, data/play/play-20261127-143529; DLSS Performance, crowd Medium, overlay still on): 4.6 min, **ended normally**, no engine GPU-crash message, no driver error. Three of the four crashing sessions ended within 3-5 min, so this supports frame generation as the cause, but one session is not proof.
+  - 50.7 frames shown per s (all rendered), interval p50 19.5 ms / p99 37.9 ms, 33 gaps over 50 ms in 3.5 min of play (9 a minute), VRAM 5.17 GB p50 against a 5.23 GB budget.
+  - The owner reports it felt smoother than with frame generation, and a short hitch when opening the scanner (quickhack view). The scanner hitch is a target for the stack-sampler session.
