@@ -1,0 +1,9 @@
+# Night City Interactions - Core 5519 4.1.1 2026-10-28T21-29Z IieOigHNB.zip (sha256 89161F7B07FB1D1702BF7AB63A21B240290F2E3A16A997A7132253C3F636150C), installed by tools/py/mod_install.py: 8 files copied, 0 skipped (already present)
+archive\pc\mod\NightCityInteractions.archive
+archive\pc\mod\NightCityInteractions.archive.xl
+r6\tweaks\NightCityInteractions\NightCityInteractions.yaml
+r6\scripts\NightCityInteractions\NightCityInteractions.reds
+bin\x64\plugins\cyber_engine_tweaks\mods\NightCityInteractions\GameUI.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\NightCityInteractions\init.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\NightCityInteractions\loc.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\NightCityInteractions\saving.lua

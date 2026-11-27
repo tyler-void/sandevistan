@@ -1,0 +1,2 @@
+# Crouch vignette effect remover 2.0-535-2-0-1695922344.zip (sha256 693F9FA94765C13CFFEE3A756F3546468CAD9611E9FD513D715C88F246C9E0EC), installed by tools/py/mod_install.py: 1 files copied, 0 skipped (already present)
+archive\pc\mod\remove_Crouch_effect.archive

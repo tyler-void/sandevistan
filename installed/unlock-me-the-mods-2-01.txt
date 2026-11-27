@@ -1,0 +1,5 @@
+# Unlock Me The Mods 2.01-9349-2-01-1696685983.zip (sha256 1F9FF8B6D289BAD2A7F9E3E35183B97526431616C8489C3E8AC14D5D47652A0E), installed by tools/py/mod_install.py: 4 files copied, 0 skipped (already present)
+r6\scripts\Tduality\unlock_me_the_mods.reds
+r6\tweaks\Tduality\retrievable_muzzle_brakes.tweak
+r6\tweaks\Tduality\retrievable_scopes.tweak
+r6\tweaks\Tduality\retrievable_weapon_mods.tweak

@@ -1,0 +1,13 @@
+# FreeFly 2.4-780-2-4-1752935671.zip (sha256 A03F2C685AEE13AFD001930333779929D98F845E626D615B56405B504855F115), installed by tools/py/mod_install.py: 12 files copied, 0 skipped (already present)
+bin\x64\plugins\cyber_engine_tweaks\mods\freefly\CPStyling\styles.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\freefly\CPStyling\theme.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\freefly\CPStyling\init.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\freefly\config\.keep
+bin\x64\plugins\cyber_engine_tweaks\mods\freefly\init.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\freefly\modules\ui\generalSettingsUI.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\freefly\modules\ui\settingsUI.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\freefly\modules\ui\tooltips.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\freefly\modules\utils\GameUI.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\freefly\modules\utils\config.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\freefly\modules\utils\logic.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\freefly\modules\utils\miscUtils.lua

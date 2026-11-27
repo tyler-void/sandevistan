@@ -1,0 +1,5 @@
+# Always First Equip 2557 2.2.2 2026-11-17T17-42Z UQrhQSmuk.zip (sha256 E42433221BEC8C71D8781BDA856199C7EA09224C9B8D5E967B61AE6B22580E93), installed by tools/py/mod_install.py: 4 files copied, 0 skipped (already present)
+archive\pc\mod\AlwaysFirstEquip.archive
+archive\pc\mod\AlwaysFirstEquip.archive.xl
+r6\input\AlwaysFirstEquip.xml
+r6\scripts\alwaysFirstEquip.reds

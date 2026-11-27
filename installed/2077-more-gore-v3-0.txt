@@ -1,0 +1,2 @@
+# 2077 More Gore V3.0.-3040-3-0-1724171105.rar (sha256 9A464A4117D24C2ACA3C550430BE362823E3DCB80B7BC4D926F12074E43B8A73), installed by tools/py/mod_install.py: 1 files copied, 0 skipped (already present)
+archive\pc\mod\More_Gore_V3.0.archive

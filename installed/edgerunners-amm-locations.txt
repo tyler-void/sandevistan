@@ -1,0 +1,12 @@
+# Edgerunners AMM Locations-5519-0-2-1664591058.zip (sha256 6BAD1F540C069641384B1CB6E4C6EA51D5B6B8968A6481146E23DD4B23E8BA22): AMM saved locations (json) copied into AppearanceMenuMod\User\Locations; 11 files copied, 0 skipped (already present)
+bin\x64\plugins\cyber_engine_tweaks\mods\AppearanceMenuMod\User\Locations\Edgerunners_-_Episode_1.json
+bin\x64\plugins\cyber_engine_tweaks\mods\AppearanceMenuMod\User\Locations\Edgerunners_-_Episode_10.json
+bin\x64\plugins\cyber_engine_tweaks\mods\AppearanceMenuMod\User\Locations\Edgerunners_-_Episode_1_-_Prompt.json
+bin\x64\plugins\cyber_engine_tweaks\mods\AppearanceMenuMod\User\Locations\Edgerunners_-_Episode_2.json
+bin\x64\plugins\cyber_engine_tweaks\mods\AppearanceMenuMod\User\Locations\Edgerunners_-_Episode_3.json
+bin\x64\plugins\cyber_engine_tweaks\mods\AppearanceMenuMod\User\Locations\Edgerunners_-_Episode_4.json
+bin\x64\plugins\cyber_engine_tweaks\mods\AppearanceMenuMod\User\Locations\Edgerunners_-_Episode_5.json
+bin\x64\plugins\cyber_engine_tweaks\mods\AppearanceMenuMod\User\Locations\Edgerunners_-_Episode_6.json
+bin\x64\plugins\cyber_engine_tweaks\mods\AppearanceMenuMod\User\Locations\Edgerunners_-_Episode_7.json
+bin\x64\plugins\cyber_engine_tweaks\mods\AppearanceMenuMod\User\Locations\Edgerunners_-_Episode_8.json
+bin\x64\plugins\cyber_engine_tweaks\mods\AppearanceMenuMod\User\Locations\Edgerunners_-_Episode_9.json

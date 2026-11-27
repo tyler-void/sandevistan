@@ -1,0 +1,10 @@
+# Simple Flashlight 2.6 2913 2.6 2026-10-26T21-27Z Q6xF6llju.zip (sha256 9928A1479DA4EC6B3FFF22FB708238FAE59C7728277B5C5DFA9E0D406FB05096), installed by tools/py/mod_install.py: 9 files copied, 0 skipped (already present)
+archive\pc\mod\flashlight.archive
+bin\x64\plugins\cyber_engine_tweaks\mods\flashlight\init.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\flashlight\modules\external\Cron.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\flashlight\modules\external\GameUI.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\flashlight\modules\logic.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\flashlight\modules\settingsUI.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\flashlight\modules\utils\color.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\flashlight\modules\utils\config.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\flashlight\modules\utils\utils.lua

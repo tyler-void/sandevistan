@@ -1,0 +1,11 @@
+# Skip Intros and Breaching - For 2.5 26352 2.5.2 2026-11-19T08-46Z bWY8WhwVJ.zip (sha256 2BA674FDB527353267B8D512EBC99368D5F6ADF7072C1B161D470D152FB93372): FOMOD installed by hand: required files + all five recommended options (logos, long logos, warnings, intro cinematic, breaching); 10 files copied, 0 skipped (already present)
+r6\scripts\Skip Intros and Breaching\skipIntrosAndBreaching_SkipIntros.reds
+red4ext\plugins\Skip Intros and Breaching\SkipIntrosAndBreaching_SkipBreaching.dll
+red4ext\plugins\Skip Intros and Breaching\Scripts\BreachingScreen.reds
+red4ext\plugins\Skip Intros and Breaching\Markers\ShowIntroCinematic.reds
+red4ext\plugins\Skip Intros and Breaching\Markers\ShowLogos.reds
+red4ext\plugins\Skip Intros and Breaching\Markers\ShowLongLogos.reds
+red4ext\plugins\Skip Intros and Breaching\Markers\ShowWarnings.reds
+red4ext\plugins\Skip Intros and Breaching\Native\NativeFunctions.reds
+red4ext\plugins\Skip Intros and Breaching\Native\NativeModule.reds
+red4ext\plugins\Skip Intros and Breaching\SkipIntrosAndBreaching.ini

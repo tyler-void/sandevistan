@@ -1,0 +1,22 @@
+# Let There Be Flight v0.4.7 for 2.50 5208 0.4.7 2026-11-25T12-36Z UQrhQSxzU.zip (sha256 188F5E628E6C03C2A6F00C0A614595D321B479588F6CA1423AF1D7801EA3B76C), installed by tools/py/mod_install.py: 21 files copied, 0 skipped (already present)
+red4ext\plugins\let_there_be_flight_uninstall.bat
+red4ext\plugins\let_there_be_flight\blockers.txt
+red4ext\plugins\let_there_be_flight\boundaries.tsv
+red4ext\plugins\let_there_be_flight\fmod.dll
+red4ext\plugins\let_there_be_flight\gates.tsv
+red4ext\plugins\let_there_be_flight\helipads.tsv
+red4ext\plugins\let_there_be_flight\hidden_nodes.txt
+red4ext\plugins\let_there_be_flight\inputs.xml
+red4ext\plugins\let_there_be_flight\let_there_be_flight.archive
+red4ext\plugins\let_there_be_flight\let_there_be_flight.archive.json
+red4ext\plugins\let_there_be_flight\let_there_be_flight.archive.xl
+red4ext\plugins\let_there_be_flight\let_there_be_flight.dll
+red4ext\plugins\let_there_be_flight\let_there_be_flight.tweak
+red4ext\plugins\let_there_be_flight\let_there_be_flight.yaml
+red4ext\plugins\let_there_be_flight\license.md
+red4ext\plugins\let_there_be_flight\module.reds
+red4ext\plugins\let_there_be_flight\packed.reds
+red4ext\plugins\let_there_be_flight\readme.md
+red4ext\plugins\let_there_be_flight\audio\brake-1.wav
+red4ext\plugins\let_there_be_flight\audio\vehicle3_off.wav
+red4ext\plugins\let_there_be_flight\audio\vehicle3_startup.wav

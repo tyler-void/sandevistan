@@ -1,0 +1,5 @@
+# Cyberware-EX 9429 1.7.1 2026-11-23T15-31Z Q6xF6lNxO.zip (sha256 9B35267D6AC15FBB269A778BE5829D54DBC0BB4A208B8484A1E351A79B839268), installed by tools/py/mod_install.py: 4 files copied, 0 skipped (already present)
+r6\config\redsUserHints\CyberwareEx.toml
+r6\scripts\CyberwareEx\CyberwareEx.Global.reds
+r6\scripts\CyberwareEx\CyberwareEx.reds
+r6\scripts\CyberwareEx\LICENSE

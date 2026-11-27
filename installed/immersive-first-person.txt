@@ -1,0 +1,15 @@
+# Immersive First Person 2675 2.2.0 2026-10-25T14-31Z D2ZS2nnWA.zip (sha256 F576D7FA67818F87E231F8AFC4C1840D0AFC82C0C1BE26C74646EFD478C15809), installed by tools/py/mod_install.py: 14 files copied, 0 skipped (already present)
+bin\x64\plugins\cyber_engine_tweaks\mods\ImmersiveFirstPerson\init.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\ImmersiveFirstPerson\Modules\GameSession.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\ImmersiveFirstPerson\Modules\Vars.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\ImmersiveFirstPerson\Modules\CameraCore.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\ImmersiveFirstPerson\Modules\NativeCameraCurve.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\ImmersiveFirstPerson\Modules\RuntimeHeight.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\ImmersiveFirstPerson\Modules\Helpers.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\ImmersiveFirstPerson\Modules\NativeCameraSampler.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\ImmersiveFirstPerson\Modules\Config.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\ImmersiveFirstPerson\Modules\HeightControl.lua
+red4ext\plugins\ImmersiveFirstPerson\ImmersiveFirstPerson.dll
+r6\scripts\ImmersiveFirstPerson\References.reds
+r6\scripts\ImmersiveFirstPerson\LookAt.reds
+archive\pc\mod\ImmersiveFirstPersonHeight.archive

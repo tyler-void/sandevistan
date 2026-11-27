@@ -1,0 +1,2 @@
+# Real Vendor Names 4941 2.1.1 2026-11-11T06-08Z PYMIYqWob.zip (sha256 28F538A2D067812264B9E5313ABAE50B3536B758A33C977AD6E6B10FA8D905CC), installed by tools/py/mod_install.py: 1 files copied, 0 skipped (already present)
+r6\scripts\realVendorNames.reds

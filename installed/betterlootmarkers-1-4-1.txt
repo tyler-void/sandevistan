@@ -1,0 +1,10 @@
+# BetterLootMarkers 1.4.1 3486 1.4.1 2026-10-31T18-43Z hF7PF4OTa.zip (sha256 E0F77B22E12F913929B31BAA0E442833AE9C9A196718D3BB5BF4A9CD15CB3D49), installed by tools/py/mod_install.py: 9 files copied, 0 skipped (already present)
+bin\x64\plugins\cyber_engine_tweaks\mods\BetterLootMarkers\init.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\BetterLootMarkers\Modules\ImmersiveMode.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\BetterLootMarkers\Modules\LootMarkerUI.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\BetterLootMarkers\Modules\ScannerFix.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\BetterLootMarkers\Modules\Settings.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\BetterLootMarkers\Modules\Types.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\BetterLootMarkers\Modules\Utils.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\BetterLootMarkers\README.md
+bin\x64\plugins\cyber_engine_tweaks\mods\BetterLootMarkers\version.txt

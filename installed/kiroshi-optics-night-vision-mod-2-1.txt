@@ -1,0 +1,13 @@
+# Kiroshi Optics Night Vision Mod 2.1 8326 2.1 2026-11-03T20-27Z vD6JDHVCK.zip (sha256 86ADEDF305665B86C2AD262DB26AF917967005B8265505C07700038BE11762DB), installed by tools/py/mod_install.py: 12 files copied, 0 skipped (already present)
+archive\pc\mod\nightVision.archive
+bin\x64\plugins\cyber_engine_tweaks\mods\nightVision\config\.keep
+bin\x64\plugins\cyber_engine_tweaks\mods\nightVision\init.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\nightVision\modules\config.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\nightVision\modules\external\Cron.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\nightVision\modules\external\GameUI.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\nightVision\modules\inputManager.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\nightVision\modules\item_data.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\nightVision\modules\settingsUI.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\nightVision\modules\tweaks.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\nightVision\modules\utils.lua
+r6\scripts\nightVision.reds

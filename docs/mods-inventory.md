@@ -92,3 +92,20 @@ perf_lab 0.2 features:
   - New in 0.3: the runtime switch refuses to turn a fix on if a helper did not resolve at load, and quiet logging writes 2 lines per save.
   - Files: installed/sdv_savefix.txt.
 - **sandevistan** (CET, src/sandevistan): an in-game page, Settings -> Sandevistan (through Native Settings UI), with live switches for each fix. The states are remembered in its settings.json. Every future fix gets a switch here. Files: installed/sandevistan.txt.
+## Installed 2026-11-27 (gameplay, UI and content)
+
+Installed with `tools/py/mod_install.py`: each archive listed and its scripts scanned first, extracted into a new temp folder, copied without overwriting anything, every file recorded in `installed/<mod>.txt` with the archive's SHA-256. No file conflicts. Afterwards every game script (204 `.reds` files from `r6\scripts` and the RED4ext plugins) was compiled offline with redscript-cli 0.5.32 against the game's own bundle: it builds, with warnings only.
+
+| Installed | Notes |
+|---|---|
+| 2077 More Gore 3.0, Always First Equip, Appearance Menu Mod, BetterLootMarkers, Blur Begone, Crouch vignette remover, Cyber Vehicle Overhaul, Cyberware-EX + its Override Mode switch, Deceptious Quest Core, FreeFly, Immersive First Person, Kiroshi Optics Night Vision, Let There Be Flight, Limited HUD, Night City Interactions, Preem Scanner, Real Vendor Names, Simple Flashlight, Time Dilation Overhaul, Unlock Me The Mods, V's Edgerunners Mansion, Virtual Atelier | as downloaded |
+| Skip Intros and Breaching 2.5.2 | FOMOD installed by hand: required files + all five recommended options |
+| Edgerunners AMM Locations | 11 saved locations copied into AMM's `User\Locations` |
+| AppearanceMenuMod, Immersive First Person | the scan flagged `loadstring`; every use was read: it only parses the mods' own saved data |
+| Blur Begone, Immersive First Person, Let There Be Flight, Skip Intros | contain native RED4ext plugins (DLLs), which cannot be read; Blur Begone (2026-11-22) and Immersive First Person (2026-10-25) predate game 2.5 |
+
+| Not installed | Why |
+|---|---|
+| Equipment-EX 1.3.2 | **removed again:** it does not compile against game 2.5 (`EquipmentEx.reds:3694`, "use of a temporary value is not allowed"). One failing script makes redscript drop every script mod at launch. Record kept as `installed/equipment-ex.removed.txt` |
+| NCA Standard Density | more NPCs and traffic cost CPU, against the smoothness goal; REDmod, needs deployment |
+| The optimisation packs (Engine Oil, OAI Tweaks, CPU Optimization Classic, NVMe Power Tweaks, Low-VRAM Suite, Stutter Fix, General AIO) | audited: mostly dead keys or harmful on this machine (see the audits) |

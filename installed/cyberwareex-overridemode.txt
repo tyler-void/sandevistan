@@ -1,0 +1,2 @@
+# CyberwareEx-OverrideMode-9429-1-0-0-1696161416.zip (sha256 D7B8346B7EDCEC0A45E5FFAE4CCF1F114D1064965C17DD72B5FB5DF211DF7212), installed by tools/py/mod_install.py: 1 files copied, 0 skipped (already present)
+r6\scripts\CyberwareEx\CyberwareEx.OverrideMode.reds

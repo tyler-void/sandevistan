@@ -1,0 +1,9 @@
+# REMOVED 2026-11-27: does not compile against game 2.5 (redscript 0.5.32: EquipmentEx.reds:3694 "use of a temporary value is not allowed"); would have disabled every script mod
+# Equipment-EX 6945 1.3.2 2026-11-23T15-35Z 8ViLVPuir.zip (sha256 693BE0D28FF4BEEFCB5339F9C6FEF12A1DFE0FE50C49095849298DCC6FC0A3BC), installed by tools/py/mod_install.py: 7 files copied, 0 skipped (already present)
+archive\pc\mod\EquipmentEx.archive
+archive\pc\mod\EquipmentEx.archive.xl
+r6\config\redsUserHints\EquipmentEx.toml
+r6\scripts\EquipmentEx\EquipmentEx.Global.reds
+r6\scripts\EquipmentEx\EquipmentEx.Localization.reds
+r6\scripts\EquipmentEx\EquipmentEx.reds
+r6\scripts\EquipmentEx\LICENSE

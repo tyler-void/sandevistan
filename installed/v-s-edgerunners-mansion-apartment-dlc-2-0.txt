@@ -1,0 +1,13 @@
+# V's Edgerunners Mansion - Apartment DLC 2.0 5437 2.0 2026-10-27T22-53Z SlR4l66So.zip (sha256 B171520D0445BCA019236C9701C2AD2D46C7DC8AF7508FB0745125BC11FD7169), installed by tools/py/mod_install.py: 12 files copied, 0 skipped (already present)
+archive\pc\mod\mansionDLC.archive
+archive\pc\mod\mansionDLC.xl
+archive\pc\mod\mansionDLCLoc.xl
+archive\pc\mod\mansionRemovals.xl
+bin\x64\plugins\cyber_engine_tweaks\mods\mansionDLC\init.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\mansionDLC\modules\external\Cron.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\mansionDLC\modules\external\GameUI.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\mansionDLC\modules\logic.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\mansionDLC\modules\utils\config.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\mansionDLC\modules\utils\utils.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\mansionDLC\modules\utils\workspotUtils.lua
+bin\x64\plugins\cyber_engine_tweaks\mods\nativeInteractions\projects\mansionDLC.json

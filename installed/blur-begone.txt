@@ -1,0 +1,4 @@
+# Blur Begone 8105 2.6.1 2026-11-22T04-17Z k8Iw8mi0W.zip (sha256 DB0F5F25FECA5F5258C6B8015972D7567D8958900CC01FDDD5571D580E21A153), installed by tools/py/mod_install.py: 3 files copied, 0 skipped (already present)
+red4ext\plugins\BlurBegone\BlurBegoneNative.dll
+red4ext\plugins\BlurBegone\scripts\BlurBegone.reds
+red4ext\plugins\BlurBegone\scripts\BlurBegoneMenu.reds
