@@ -820,12 +820,36 @@ function Sweep.combat()
     end
     if #locs == 0 then table.insert(locs, { name = "save_spot" }) end
     local function prevention() return Game.GetScriptableSystemsContainer():Get("PreventionSystem") end
+    -- SetWantedLevel (preventionSystem.script 4200) is handled by PreventionSystem.OnSetWantedLevel (3259), which calls
+    -- ChangeHeatStage (2141). That returns early when the UI_WantedBar blackboard is missing, and clamps the new heat to
+    -- [m_minHeatLevel, m_maxHeatLevel] unless m_defaultHeatLevels (quest-set limits). The first run (2026-11-27) queued
+    -- Heat_4 without error and read heat 0 back, so the request now carries the quest fields that widen where it
+    -- applies, the value is read back from the request itself, and the system's internals are logged after each request.
     local function setWanted(level)
-        return pcall(function()
+        local readBack = "?"
+        local ok, err = pcall(function()
             local r = SetWantedLevel.new()
-            r.m_wantedLevel = Enum.new("EPreventionHeatStage", "Heat_" .. level)
+            r.m_wantedLevel = Enum.new("EPreventionHeatStage", level)          -- by number: Heat_0..Heat_5 = 0..5 (orphans.script 9235)
+            if level > 0 then
+                r.m_forceIgnoreSecurityAreas = true                            -- request fields quests use (4211-4215)
+                r.m_forcePlayerPositionAsLastCrimePoint = true
+            end
+            readBack = tostring(r.m_wantedLevel)
             prevention():QueueRequest(r)
         end)
+        return ok, ok and readBack or tostring(err)
+    end
+    local function internals()
+        local ps = prevention()
+        local out = {}
+        for _, f in ipairs({ "m_heatStage", "m_systemEnabled", "m_systemLocked", "m_defaultHeatLevels", "m_minHeatLevel", "m_maxHeatLevel",
+                             "m_playerIsInPreventionFreeArea", "m_ignoreSecurityAreasByQuest" }) do
+            local okF, v = pcall(function() return ps[f] end)
+            table.insert(out, f:gsub("^m_", "") .. "=" .. (okF and tostring(v) or "?"))
+        end
+        local okB, bb = pcall(function() return ps.m_wantedBarBlackboard ~= nil end)
+        table.insert(out, "wantedBarBlackboard=" .. (okB and tostring(bb) or "?"))
+        return table.concat(out, " ")
     end
     local function readHeat()
         local okH, h = pcall(function() return prevention():GetHeatStageAsInt() end)
@@ -872,8 +896,9 @@ function Sweep.combat()
                 local function calm()
                     w = w + 1
                     if w <= calmWin then return window(li, "calm", w, calm) end
-                    local okW, errW = setWanted(heat)
-                    note(string.format("combat at %s: SetWantedLevel Heat_%d %s", locs[li].name, heat, okW and "queued" or ("FAILED: " .. tostring(errW))))
+                    note("combat at " .. locs[li].name .. ": before request: " .. internals())
+                    local okW, rb = setWanted(heat)
+                    note(string.format("combat at %s: SetWantedLevel %d %s", locs[li].name, heat, okW and ("queued, request value " .. rb) or ("FAILED: " .. rb)))
                     w = 0
                     local function fight()
                         w = w + 1
@@ -882,7 +907,18 @@ function Sweep.combat()
                         note("combat at " .. locs[li].name .. ": wanted level reset")
                         after(20, function() runLoc(li + 1) end)   -- let the fight wind down before the next hop
                     end
-                    fight()
+                    -- proof before measuring: the heat must actually have risen, or the windows would measure a calm street
+                    after(3, function()
+                        local h, c = readHeat()
+                        note("combat at " .. locs[li].name .. ": 3 s after request: heat " .. h .. ", chasing " .. c .. "; " .. internals())
+                        if c ~= "true" then
+                            cf:write(string.format("%s|no_effect|0|%s|%s|0|0|0|0|0|0|0|0\n", locs[li].name, h, c)); cf:flush()
+                            note("combat at " .. locs[li].name .. ": NO EFFECT, combat windows skipped here")
+                            setWanted(0)
+                            return after(5, function() runLoc(li + 1) end)
+                        end
+                        fight()
+                    end)
                 end
                 calm()
             end)

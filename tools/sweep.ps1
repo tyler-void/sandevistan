@@ -251,7 +251,12 @@ finally {
   if ($ngfxProc -and -not $ngfxProc.HasExited) { if (-not $ngfxProc.WaitForExit(15000)) { Stop-Process -Id $ngfxProc.Id -Force -ErrorAction SilentlyContinue } }
   if ($pmProc -and -not $pmProc.WaitForExit(8000)) {
     Stop-Process -Id $pmProc.Id -Force -ErrorAction SilentlyContinue
-    & "$env:USERPROFILE\Tools\PresentMon-2.6.0\PresentMon-2.6.0-x64.exe" --session_name sdv_sweep --stop_existing_session --timed 1 --terminate_after_timed --output_file (Join-Path $env:TEMP 'pm-stop.csv') --no_console_stats 2>$null | Out-Null   # make sure the ETW session is closed
+    # make sure the ETW session is closed. PresentMon prints a warning on stderr here; with ErrorActionPreference 'Stop'
+    # Windows PowerShell turns that into a terminating error, which once ended the script before this cleanup finished
+    # (2026-11-27: results left uncopied, the stack sampler left armed). The stop command must never be fatal.
+    $eapSaved = $ErrorActionPreference; $ErrorActionPreference = 'Continue'
+    try { & "$env:USERPROFILE\Tools\PresentMon-2.6.0\PresentMon-2.6.0-x64.exe" --session_name sdv_sweep --stop_existing_session --timed 1 --terminate_after_timed --output_file (Join-Path $env:TEMP 'pm-stop.csv') --no_console_stats 2>$null | Out-Null } catch { }
+    finally { $ErrorActionPreference = $eapSaved }
   }
   Copy-Item $usBackup $us -Force
   # NVIDIA App rewrote the file ~17 s after the game exited once: re-check after a delay and restore again if needed

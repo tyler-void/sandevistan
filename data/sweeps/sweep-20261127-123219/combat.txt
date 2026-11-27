@@ -1,0 +1,10 @@
+loc|phase|window|heat|chasing|frames|mean_ms|p50_ms|p95_ms|p99_ms|max_ms|h33|h50
+jp_jigjig_street|calm|1|0|false|425|23.530|23.434|24.572|25.295|25.487|0|0
+jp_jigjig_street|calm|2|0|false|427|23.451|23.364|24.588|25.110|26.022|0|0
+jp_jigjig_street|no_effect|0|0|false|0|0|0|0|0|0|0|0
+cc_arasaka_tower_ft|calm|1|0|false|455|21.983|21.870|23.083|23.786|28.251|0|0
+cc_arasaka_tower_ft|calm|2|0|false|459|21.827|21.696|23.160|24.036|25.890|0|0
+cc_arasaka_tower_ft|no_effect|0|0|false|0|0|0|0|0|0|0|0
+kb_kabuki_market_ft|calm|1|0|false|441|22.695|22.553|23.842|25.045|27.172|0|0
+kb_kabuki_market_ft|calm|2|0|false|441|22.715|22.594|24.050|24.861|28.796|0|0
+kb_kabuki_market_ft|no_effect|0|0|false|0|0|0|0|0|0|0|0
