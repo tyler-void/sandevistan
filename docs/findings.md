@@ -1448,3 +1448,21 @@ Recorders were passive (PresentMon, GPU log, the in-game VRAM log); the owner pl
 
 - With less CPU and GPU load, Dynamic Boost gave the GPU about 89 W instead of 80 W.
 - **The drop in minute 4** (shown frames 32-40 per second for about 15 s): the GPU log shows utilisation falling to 32-61 % while frames took 25-31 ms, so the GPU was waiting on the game, not the other way round. VRAM usage peaked at the same time (5.68 GB against a 4.91 GB budget). A CPU-side or streaming stall, cause not identified.
+
+## Four GPU crashes in a row with FSR 3 frame generation on (2026-11-27)
+
+Every play session since 13:39 ended in a GPU crash, not a normal exit:
+- RED4ext log of each session ends with the engine's own error: "Gpu Crash for unknown reasons!" (gpuApiDX12Error.cpp, line 42): the D3D12 device was lost.
+- Windows System log: NVIDIA driver event 153 ("Error occurred on GPUID: 100") 2-3 times at each of 13:58, 14:10, 14:17 and 14:28, matching the four session ends. One such event in the rest of the week (11-26 01:20).
+
+| session start | settings | ended | in what |
+|---|---|---|---|
+| 13:39 | native, crowd High, FSR 3 FG | 13:58 crash | gameplay, 41-48 frames shown/s |
+| 14:07 | DLSS Balanced, crowd Medium, FSR 3 FG (not recorded) | 14:10 crash | unknown |
+| 14:12 | DLSS Balanced, crowd Medium, FSR 3 FG | 14:17 crash | menu, ~255 frames/s |
+| 14:23 | DLSS Balanced, crowd Medium, FSR 3 FG | 14:28 crash | pause menu, ~285 frames/s |
+
+- In common: **FSR 3 frame generation on**, and the NVIDIA overlay on (its FrameView service was running). Neither was on in any earlier run; dozens of test launches without them never crashed.
+- **Ruled out as the cause:** our VRAM log (off in the 14:07 session, which crashed too); our PresentMon recorder (off in the 14:07 session); GPU power (80 W in the first session, 89-97 W in the others, all crashed); the menu (the first crash was in gameplay).
+- Not yet known which of the two is responsible. Next: one session with frame generation off and nothing else changed.
+- The live monitor started at 14:24 printed nothing (PresentMon to stdout through the shell pipe); not investigated yet.
