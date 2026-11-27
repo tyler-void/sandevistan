@@ -104,6 +104,10 @@ def main() -> None:
 
     menu_of = {int(w["window_s"] // W): w["menu"] for w in tl}
     play = [r for r in rows if not menu_of[int((r["t"] - t0) // W)]]
+    if not play:   # the whole session was menus or the pause screen (e.g. a settings change and quit)
+        msg = (f"# Play session {d.name}\n\n- Recorded {(rows[-1]['t'] - t0) / 60:.1f} min from {start_wall:%H:%M:%S}: "
+               "menus or pause only, no gameplay to analyse.\n")
+        (d / "summary.md").write_text(msg, encoding="utf-8"); print(msg); return
     disp = [r["disp"] for r in play if r["disp"] and r["disp"] > 0]
     pres = [r["present"] for r in play if r["present"]]
     gpub = [r["gpu"] for r in play if r["gpu"] is not None]

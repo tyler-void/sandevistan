@@ -1466,3 +1466,4 @@ Every play session since 13:39 ended in a GPU crash, not a normal exit:
 - **Ruled out as the cause:** our VRAM log (off in the 14:07 session, which crashed too); our PresentMon recorder (off in the 14:07 session); GPU power (80 W in the first session, 89-97 W in the others, all crashed); the menu (the first crash was in gameplay).
 - Not yet known which of the two is responsible. Next: one session with frame generation off and nothing else changed.
 - The live monitor started at 14:24 printed nothing (PresentMon to stdout through the shell pipe); not investigated yet.
+- **Fifth session** (14:31-14:33, data/play/play-20261127-143157): menus only, frame generation switched off in the menu, DLSS Performance. It ended normally: no engine GPU-crash message, no driver error. Too short to count as the frame-generation-off test.
